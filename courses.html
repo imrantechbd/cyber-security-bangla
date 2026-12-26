@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses | IMRAN CYBER ACADEMY</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#080d1c;
+ color:#e8f2ff;
+ font-family:Arial,sans-serif;
+ line-height:1.8;
+}
+header{
+ text-align:center;
+ padding:55px 18px;
+ background:linear-gradient(135deg,#101d3d,#182b50,#241746);
+ border-bottom:1px solid #42d9ff;
+}
+header h1{color:#55e7ff;font-size:30px}
+header p{color:#c3d8ef}
+nav{
+ display:flex;justify-content:center;flex-wrap:wrap;
+ gap:12px;padding:16px;background:#0d1428;
+ position:sticky;top:0;z-index:5;
+}
+nav a{
+ color:#60e5ff;text-decoration:none;
+ border:1px solid #245a79;padding:8px 14px;
+ border-radius:9px;
+}
+main{max-width:900px;margin:auto;padding:20px}
+h2{color:#65e8ff}
+.course{
+ background:linear-gradient(145deg,#111d35,#15172e);
+ border:1px solid #29496b;
+ border-radius:15px;padding:20px;
+ margin:22px 0;
+ box-shadow:0 8px 25px #0005;
+}
+.course h2{margin-top:0}
+.lesson{
+ background:#0b1427;
+ border:1px solid #273e5b;
+ border-radius:10px;
+ margin:12px 0;
+ overflow:hidden;
+}
+.lesson summary{
+ cursor:pointer;padding:14px;
+ color:#80eaff;font-weight:bold;
+}
+.lesson-content{padding:5px 16px 16px}
+.lesson-content h3{color:#a78bfa}
+button{
+ background:linear-gradient(90deg,#087fa5,#6846c7);
+ color:white;border:0;padding:11px 18px;
+ border-radius:8px;cursor:pointer;font-size:15px;
+}
+footer{
+ text-align:center;padding:30px;
+ background:#0d1428;color:#9db4cf;
+ margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>💎 IMRAN CYBER ACADEMY</h1>
+<h2>CYBER SECURITY COURSES</h2>
+<p>বাংলায় শিখুন • বুঝুন • নিরাপদ থাকুন</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="#basic">Basics</a>
+<a href="#ethical">Ethical Hacking</a>
+<a href="#network">Networking</a>
+<a href="#phishing">Phishing</a>
+<a href="#password">Password</a>
+</nav>
+
+<main>
+
+<h2>📚 আমাদের কোর্সসমূহ</h2>
+<p>প্রতিটি লেসন খুলে বিস্তারিত পড়ুন। Beginner শিক্ষার্থীদের জন্য সাজানো হয়েছে।</p>
+
+<section class="course" id="basic">
+<h2>01. Cyber Security Fundamentals</h2>
+<p>Cyber Security-এর প্রাথমিক ধারণা।</p>
+
+<details class="lesson">
+<summary>Lesson 1: Cyber Security কী?</summary>
+<div class="lesson-content">
+<h3>Cyber Security পরিচিতি</h3>
+<p>Cyber Security হলো কম্পিউটার, মোবাইল, নেটওয়ার্ক, সার্ভার এবং ডিজিটাল তথ্যকে অননুমোদিত প্রবেশ, ক্ষতি ও আক্রমণ থেকে রক্ষা করার পদ্ধতি।</p>
+<p>উদাহরণ: নিজের Facebook Account-এ শক্তিশালী Password ও 2FA ব্যবহার করা।</p>
+</div>
+</details>
+
+<details class="lesson">
+<summary>Lesson 2: কেন Cyber Security প্রয়োজন?</summary>
+<div class="lesson-content">
+<p>আমরা প্রতিদিন Internet ব্যবহার করি। ব্যক্তিগত ছবি, ব্যাংকিং তথ্য, ইমেইল ও গুরুত্বপূর্ণ ফাইল অনলাইনে থাকে। এগুলো নিরাপদ রাখতে Cyber Security প্রয়োজন।</p>
+</div>
+</details>
+
+<details class="lesson">
+<summary>Lesson 3: CIA Triad</summary>
+<div class="lesson-content">
+<h3>তিনটি গুরুত্বপূর্ণ নীতি</h3>
+<ul>
+<li>Confidentiality: তথ্য গোপন রাখা।</li>
+<li>Integrity: তথ্যের সঠিকতা বজায় রাখা।</li>
+<li>Availability: প্রয়োজনের সময় তথ্য পাওয়া।</li>
+</ul>
+</div>
+</details>
+</section>
+
+<section class="course" id="ethical">
+<h2>02. Ethical Hacking Introduction</h2>
+<p>অনুমতি নিয়ে নিরাপত্তা পরীক্ষা করার প্রাথমিক শিক্ষা।</p>
+
+<details class="lesson">
+<summary>Lesson 1: Ethical Hacking কী?</summary>
+<div class="lesson-content">
+<p>Ethical Hacking হলো মালিকের স্পষ্ট অনুমতি নিয়ে কোনো সিস্টেমের নিরাপত্তা দুর্বলতা খুঁজে বের করা, যাতে সেগুলো ঠিক করা যায়।</p>
+</div>
+</details>
+
+<details class="lesson">
+<summary>Lesson 2: Hacker-এর ধরন</summary>
+<div class="lesson-content">
+<ul>
+<li>White Hat: অনুমতি নিয়ে নিরাপত্তা পরীক্ষা করে।</li>
+<li>Black Hat: ক্ষতিকর বা বেআইনি উদ্দেশ্যে আক্রমণ করে।</li>
+<li>Grey Hat: অনুমতি ছাড়া পরীক্ষা করতে পারে, যা ঝুঁকিপূর্ণ ও অননুমোদিত হতে পারে।</li>
+</ul>
+</div>
+</details>
+
+<details class="lesson">
+<summary>Lesson 3: Ethical Rules</summary>
+<div class="lesson-content">
+<p>সবসময় লিখিত অনুমতি নাও। অন্যের Account, Website বা Network-এ অনুমতি ছাড়া প্রবেশের চেষ্টা করবে না।</p>
+</div>
+</details>
+</section>
+
+<section class="course" id="network">
+<h2>03. Computer Networking</h2>
+
+<details class="lesson">
+<summary>Lesson 1: Network কী?</summary>
+<div class="lesson-content">
+<p>একাধিক কম্পিউটার বা ডিভাইস একে অপরের সঙ্গে তথ্য আদান-প্রদান করলে তাকে Network বলা হয়।</p>
+</div>
+</details>
+
+<details class="lesson">
+<summary>Lesson 2: IP Address</summary>
+<div class="lesson-content">
+<p>IP Address হলো Network-এ কোনো ডিভাইসকে শনাক্ত করার একটি Address। যেমন: 192.168.1.1 একটি Private IPv4 Address-এর উদাহরণ।</p>
+</div>
+</details>
+
+<details class="lesson">
+<summary>Lesson 3: DNS কী?</summary>
+<div class="lesson-content">
+<p>DNS Domain Name-কে IP Address-এ রূপান্তর করতে সাহায্য করে। ফলে Website-এর নাম লিখে সহজে প্রবেশ করা যায়।</p>
+</div>
+</details>
+</section>
+
+<section class="course" id="phishing">
+<h2>04. Phishing Awareness</h2>
+
+<details class="lesson">
+<summary>Lesson 1: Phishing কী?</summary>
+<div class="lesson-content">
+<p>Phishing হলো ভুয়া Email, Message বা Website ব্যবহার করে Password, OTP বা ব্যক্তিগত তথ্য হাতিয়ে নেওয়ার প্রতারণামূলক চেষ্টা।</p>
+</div>
+</details>
+
+<details class="lesson">
+<summary>Lesson 2: Phishing চিনবে কীভাবে?</summary>
+<div class="lesson-content">
+<ul>
+<li>অচেনা Sender থেকে Message আসা।</li>
+<li>জরুরি ভয় দেখিয়ে Link-এ ক্লিক করতে বলা।</li>
+<li>Password বা OTP চাওয়া।</li>
+<li>ভুল বানানের Domain ব্যবহার করা।</li>
+</ul>
+</div>
+</details>
+
+<details class="lesson">
+<summary>Lesson 3: কীভাবে নিরাপদ থাকবে?</summary>
+<div class="lesson-content">
+<p>লিংকের ঠিকানা যাচাই করো। অচেনা ওয়েবসাইটে Login করো না। OTP ও Password কখনো কাউকে দেবে না।</p>
+</div>
+</details>
+</section>
+
+<section class="course" id="password">
+<h2>05. Password & Account Security</h2>
+
+<details class="lesson">
+<summary>Lesson 1: Strong Password</summary>
+<div class="lesson-content">
+<p>দীর্ঘ, ইউনিক এবং অনুমান করা কঠিন Password ব্যবহার করো। প্রতিটি Account-এর জন্য আলাদা Password রাখো।</p>
+</div>
+</details>
+
+<details class="lesson">
+<summary>Lesson 2: Two-Factor Authentication</summary>
+<div class="lesson-content">
+<p>2FA হলো Login করার সময় Password-এর পাশাপাশি আরেকটি যাচাইকরণ ধাপ। এটি Account-কে বাড়তি সুরক্ষা দেয়।</p>
+</div>
+</details>
+
+<details class="lesson">
+<summary>Lesson 3: Password Manager</summary>
+<div class="lesson-content">
+<p>Password Manager দিয়ে নিরাপদভাবে বিভিন্ন Account-এর Password সংরক্ষণ ও পরিচালনা করা যায়। একটি শক্তিশালী Master Password ব্যবহার করো।</p>
+</div>
+</details>
+</section>
+
+<section class="course" id="mobile">
+<h2>06. Mobile Security</h2>
+<details class="lesson">
+<summary>Lesson 1: Mobile নিরাপদ রাখার নিয়ম</summary>
+<div class="lesson-content">
+<p>Screen Lock ব্যবহার করো, নিয়মিত Update দাও এবং বিশ্বস্ত Source থেকে App Install করো।</p>
+</div>
+</details>
+</section>
+
+<section class="course" id="web">
+<h2>07. Web Security Fundamentals</h2>
+<details class="lesson">
+<summary>Lesson 1: HTTPS কী?</summary>
+<div class="lesson-content">
+<p>HTTPS Browser ও Website-এর মধ্যে তথ্য এনক্রিপ্ট করে আদান-প্রদানে সাহায্য করে। তবে HTTPS থাকলেই Website সম্পূর্ণ নিরাপদ—এমন নয়।</p>
+</div>
+</details>
+</section>
+
+<section class="course" id="fraud">
+<h2>08. Online Fraud Protection</h2>
+<details class="lesson">
+<summary>Lesson 1: Online Scam থেকে বাঁচার উপায়</summary>
+<div class="lesson-content">
+<p>অচেনা ব্যক্তিকে টাকা পাঠিও না। OTP, PIN বা ব্যাংকিং তথ্য শেয়ার করো না। সন্দেহজনক অফার যাচাই করো।</p>
+</div>
+</details>
+</section>
+
+<div class="course">
+<h2>🎯 তোমার শেখার লক্ষ্য</h2>
+<p>প্রতিদিন একটি Lesson পড়ো, নোট তৈরি করো এবং নিরাপদ অনুশীলনের মাধ্যমে জ্ঞান বাড়াও।</p>
+</div>
+
+</main>
+
+<footer>
+<h3>💎 IMRAN CYBER ACADEMY</h3>
+<p>Founder: Imran</p>
+<p>LEARN • SECURE • PROTECT</p>
+<p>© 2026 IMRAN CYBER ACADEMY</p>
+</footer>
+
+</body>
+</html>
