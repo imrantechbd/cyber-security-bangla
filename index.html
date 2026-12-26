@@ -1,167 +1,256 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>সাইবার সিকিউরিটি শিখুন | ইমরান</title>
-  <meta name="description" content="সহজ ভাষায় সাইবার সিকিউরিটি শিখুন এবং নিজেকে অনলাইন হুমকি থেকে রক্ষা করুন।">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: "Segoe UI", "Noto Sans Bengali", Arial, sans-serif;
-      background: #0f172a;
-      color: #e2e8f0;
-      line-height: 1.7;
-    }
-    header {
-      background: linear-gradient(135deg, #1e3a8a, #0f172a);
-      padding: 60px 20px;
-      text-align: center;
-      border-bottom: 2px solid #22d3ee;
-    }
-    header h1 { font-size: 2.2rem; color: #22d3ee; margin-bottom: 10px; }
-    header p { font-size: 1.1rem; color: #cbd5e1; max-width: 700px; margin: 0 auto; }
-    main { max-width: 900px; margin: 0 auto; padding: 30px 20px; }
-    section {
-      background: #1e293b;
-      border-radius: 12px;
-      padding: 25px;
-      margin-bottom: 25px;
-      border-left: 4px solid #22d3ee;
-    }
-    h2 { color: #22d3ee; margin-bottom: 15px; font-size: 1.5rem; }
-    h3 { color: #f1f5f9; margin: 15px 0 8px; font-size: 1.1rem; }
-    ul { padding-left: 22px; }
-    li { margin-bottom: 8px; }
-    .tip {
-      background: #0f172a;
-      border-left: 3px solid #4ade80;
-      padding: 12px 15px;
-      border-radius: 6px;
-      margin-top: 15px;
-      color: #bbf7d0;
-    }
-    .warn {
-      background: #0f172a;
-      border-left: 3px solid #f87171;
-      padding: 12px 15px;
-      border-radius: 6px;
-      margin-top: 15px;
-      color: #fecaca;
-    }
-    details {
-      background: #0f172a;
-      border-radius: 8px;
-      padding: 12px 15px;
-      margin-bottom: 10px;
-      cursor: pointer;
-    }
-    summary { font-weight: bold; color: #f1f5f9; font-size: 1.05rem; }
-    details p { margin-top: 10px; }
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #94a3b8;
-      border-top: 1px solid #334155;
-      font-size: 0.95rem;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>সাইবার সিকিউরিটি শিখুন | ইমরান</title>
+<meta name="description" content="মজার গেম, কুইজ ও সহজ পাঠের মাধ্যমে সাইবার সিকিউরিটি শিখুন।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b1120;
+    --card: #162033;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #22d3ee;
+    --good: #4ade80;
+    --bad: #f87171;
+    --warn: #fbbf24;
+    --border: #22314d;
+  }
+  body.light {
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: #0e7490;
+    --good: #15803d;
+    --bad: #b91c1c;
+    --warn: #b45309;
+    --border: #cbd5e1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  body {
+    font-family: "Hind Siliguri", "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    transition: background .3s, color .3s;
+  }
+  button { font-family: inherit; cursor: pointer; border: none; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header */
+  header {
+    background: linear-gradient(135deg, #1e3a8a, #0b1120);
+    padding: 50px 0 40px;
+    text-align: center;
+    border-bottom: 2px solid var(--accent);
+    position: relative;
+  }
+  body.light header { background: linear-gradient(135deg, #bae6fd, #f1f5f9); }
+  header h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); color: var(--accent); }
+  header p { color: var(--muted); max-width: 700px; margin: 10px auto 0; }
+  .xp-box { max-width: 420px; margin: 24px auto 0; }
+  .xp-label { display: flex; justify-content: space-between; font-size: .95rem; color: var(--muted); margin-bottom: 6px; }
+  .xp-bar { height: 12px; background: var(--border); border-radius: 99px; overflow: hidden; }
+  .xp-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--good)); transition: width .6s; border-radius: 99px; }
+  .theme-btn {
+    position: absolute; top: 16px; right: 16px;
+    background: var(--card); color: var(--text);
+    border: 1px solid var(--border); padding: 8px 14px; border-radius: 99px;
+  }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--card); border-bottom: 1px solid var(--border);
+  }
+  nav .wrap { display: flex; gap: 8px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; }
+  nav a {
+    color: var(--text); text-decoration: none; white-space: nowrap;
+    padding: 8px 14px; border-radius: 99px; font-size: .95rem; border: 1px solid var(--border);
+  }
+  nav a:hover { border-color: var(--accent); color: var(--accent); }
+
+  section { padding: 50px 0 10px; }
+  h2 { font-size: 1.6rem; color: var(--accent); margin-bottom: 6px; }
+  .sub { color: var(--muted); margin-bottom: 22px; }
+
+  /* Reveal animation */
+  .reveal { opacity: 0; transform: translateY(24px); transition: all .6s ease; }
+  .reveal.show { opacity: 1; transform: none; }
+
+  /* Lessons */
+  .grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+  @media (min-width: 640px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 960px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 22px; display: flex; flex-direction: column;
+    transition: transform .2s, border-color .2s;
+  }
+  .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+  .card .icon { font-size: 2rem; }
+  .card h3 { font-size: 1.15rem; margin: 8px 0; }
+  .card p, .card li { color: var(--muted); font-size: .97rem; }
+  .card ul { padding-left: 20px; margin: 8px 0 14px; }
+  .btn {
+    margin-top: auto; background: var(--accent); color: #0b1120;
+    padding: 10px 14px; border-radius: 10px; font-weight: 700;
+  }
+  .btn.done { background: var(--good); color: #052e16; }
+  .btn.ghost { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+  .btn:disabled { opacity: .6; cursor: default; }
+
+  /* Quiz */
+  .panel {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 24px;
+  }
+  .q-title { font-size: 1.1rem; font-weight: 600; margin-bottom: 14px; }
+  .opt {
+    display: block; width: 100%; text-align: left;
+    background: var(--bg); color: var(--text);
+    border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px 14px; margin-bottom: 10px; font-size: 1rem;
+  }
+  .opt:hover { border-color: var(--accent); }
+  .opt.selected { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent) inset; }
+  .opt.correct { border-color: var(--good); background: rgba(74,222,128,.15); }
+  .opt.wrong { border-color: var(--bad); background: rgba(248,113,113,.15); }
+  .explain { margin-top: 10px; padding: 12px; border-radius: 8px; background: var(--bg); color: var(--muted); }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 16px; }
+  .score-big { font-size: 2.2rem; color: var(--good); font-weight: 700; }
+  .hidden { display: none !important; }
+
+  /* Phishing */
+  .mail {
+    background: var(--bg); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; margin-bottom: 14px; font-size: .98rem;
+  }
+  .mail .from { color: var(--muted); font-size: .88rem; margin-bottom: 6px; }
+  .mail .subject { font-weight: 700; margin-bottom: 6px; }
+  .choices { display: flex; gap: 10px; flex-wrap: wrap; }
+  .choices button { flex: 1; min-width: 140px; padding: 12px; border-radius: 10px; font-weight: 700; color: #0b1120; }
+  .btn-phish { background: var(--bad); color: #fff !important; }
+  .btn-safe { background: var(--good); }
+  .feedback { margin-top: 12px; padding: 12px; border-radius: 8px; }
+  .feedback.ok { background: rgba(74,222,128,.15); border: 1px solid var(--good); }
+  .feedback.no { background: rgba(248,113,113,.15); border: 1px solid var(--bad); }
+
+  /* Password */
+  input[type="text"] {
+    width: 100%; padding: 12px 14px; border-radius: 10px;
+    border: 1px solid var(--border); background: var(--bg); color: var(--text);
+    font-size: 1rem; font-family: inherit;
+  }
+  .meter { height: 12px; border-radius: 99px; background: var(--border); overflow: hidden; margin: 14px 0 8px; }
+  .meter-fill { height: 100%; width: 0; transition: width .3s, background .3s; }
+  .pw-label { font-weight: 700; }
+  .pw-tips { margin-top: 12px; padding-left: 20px; color: var(--muted); }
+
+  /* Badges */
+  .badges { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+  .badge {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 18px; text-align: center; opacity: .4; filter: grayscale(1);
+    transition: all .4s;
+  }
+  .badge.unlocked { opacity: 1; filter: none; border-color: var(--warn); }
+  .badge .b-icon { font-size: 2.2rem; }
+  .badge h4 { margin: 6px 0 4px; }
+  .badge p { color: var(--muted); font-size: .9rem; }
+
+  .toast {
+    position: fixed; bottom: 80px; left: 50%; transform: translateX(-50%) translateY(40px);
+    background: var(--card); border: 1px solid var(--warn); color: var(--text);
+    padding: 12px 20px; border-radius: 12px; opacity: 0; transition: all .4s; z-index: 99;
+    box-shadow: 0 8px 24px rgba(0,0,0,.3);
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  .top-btn {
+    position: fixed; bottom: 20px; right: 20px; z-index: 60;
+    width: 46px; height: 46px; border-radius: 50%;
+    background: var(--accent); color: #0b1120; font-size: 1.3rem; font-weight: 700;
+    opacity: 0; pointer-events: none; transition: opacity .3s;
+    box-shadow: 0 6px 18px rgba(0,0,0,.3);
+  }
+  .top-btn.show { opacity: 1; pointer-events: auto; }
+
+  footer {
+    text-align: center; padding: 30px 20px; margin-top: 50px;
+    color: var(--muted); border-top: 1px solid var(--border);
+  }
+</style>
 </head>
 <body>
 
 <header>
+  <button class="theme-btn" id="themeBtn">🌓 থিম</button>
   <h1>🔐 সাইবার সিকিউরিটি শিখুন</h1>
-  <p>সহজ ভাষায় জানুন, কীভাবে নিজেকে অনলাইন প্রতারণা, হ্যাকিং ও ডিজিটাল ঝুঁকি থেকে রক্ষা করবেন।</p>
+  <p>পাঠ পড়ুন, কুইজ দিন, ফিশিং চেনার গেম খেলুন, আর পয়েন্ট জিতে ব্যাজ অর্জন করুন।</p>
+  <div class="xp-box">
+    <div class="xp-label"><span>⭐ মোট পয়েন্ট</span><span id="xpText">0 XP</span></div>
+    <div class="xp-bar"><div class="xp-fill" id="xpFill"></div></div>
+  </div>
 </header>
 
-<main>
+<nav>
+  <div class="wrap">
+    <a href="#lessons">📚 পাঠ</a>
+    <a href="#quiz">📝 কুইজ</a>
+    <a href="#phish">🎣 ফিশিং গেম</a>
+    <a href="#password">🔑 পাসওয়ার্ড</a>
+    <a href="#badges">🏅 ব্যাজ</a>
+  </div>
+</nav>
 
-  <section>
-    <h2>সাইবার সিকিউরিটি কী?</h2>
-    <p>সাইবার সিকিউরিটি মানে হলো আপনার কম্পিউটার, মোবাইল, অ্যাকাউন্ট ও ব্যক্তিগত তথ্যকে অনলাইন আক্রমণ থেকে রক্ষা করা। অনেক হ্যাকিং আসলে প্রযুক্তির চেয়ে মানুষের ভুলের সুযোগ নিয়েই হয়। তাই সচেতন থাকাই সবচেয়ে বড় সুরক্ষা।</p>
+<main class="wrap">
+
+  <!-- LESSONS -->
+  <section id="lessons">
+    <h2>📚 মূল পাঠসমূহ</h2>
+    <p class="sub">প্রতিটি পাঠ পড়ার পর "শিখে ফেলেছি" চাপলে ১০ XP পাবেন।</p>
+    <div class="grid" id="lessonGrid"></div>
   </section>
 
-  <section>
-    <h2>১. শক্তিশালী পাসওয়ার্ড</h2>
-    <ul>
-      <li>কমপক্ষে ১২ অক্ষরের পাসওয়ার্ড ব্যবহার করুন।</li>
-      <li>বড় হাতের, ছোট হাতের অক্ষর, সংখ্যা ও চিহ্ন মিশিয়ে নিন।</li>
-      <li>প্রতিটি অ্যাকাউন্টের জন্য আলাদা পাসওয়ার্ড দিন।</li>
-      <li>জন্মতারিখ, নাম বা "123456" এর মতো সহজ পাসওয়ার্ড এড়িয়ে চলুন।</li>
-      <li>পাসওয়ার্ড ম্যানেজার (যেমন Bitwarden) ব্যবহার করলে সুবিধা বেশি।</li>
-    </ul>
-    <div class="tip">💡 পরামর্শ: একাধিক অ্যাকাউন্টে একই পাসওয়ার্ড দিলে একটি সাইট হ্যাক হলে বাকিগুলোও ঝুঁকিতে পড়ে।</div>
+  <!-- QUIZ -->
+  <section id="quiz" class="reveal">
+    <h2>📝 সাইবার সিকিউরিটি কুইজ</h2>
+    <p class="sub">প্রতিটি সঠিক উত্তরে ১০ XP। সেরা স্কোর ব্রাউজারে সেভ থাকবে।</p>
+    <div class="panel" id="quizBox"></div>
   </section>
 
-  <section>
-    <h2>২. ফিশিং চেনার উপায়</h2>
-    <p>ফিশিং হলো ভুয়া ইমেইল, মেসেজ বা ওয়েবসাইটের মাধ্যমে আপনার তথ্য চুরি করার চেষ্টা। নিচের লক্ষণগুলো খেয়াল রাখুন:</p>
-    <ul>
-      <li>জরুরি ভাষায় লেখা থাকে, যেমন "আপনার অ্যাকাউন্ট ২৪ ঘণ্টার মধ্যে বন্ধ হবে"।</li>
-      <li>প্রেরকের ইমেইল ঠিকানা অদ্ভুত বা বানান ভুল থাকে।</li>
-      <li>লিংকে ক্লিক করতে বলে এবং পাসওয়ার্ড বা OTP চায়।</li>
-      <li>অপ্রত্যাশিত পুরস্কার, লটারি বা ফ্রি গিফটের প্রলোভন দেখায়।</li>
-    </ul>
-    <div class="warn">⚠️ মনে রাখবেন: কোনো ব্যাংক, সরকারি সংস্থা বা প্রতিষ্ঠান কখনো ফোনে বা মেসেজে আপনার OTP বা পাসওয়ার্ড চায় না।</div>
+  <!-- PHISHING GAME -->
+  <section id="phish" class="reveal">
+    <h2>🎣 ফিশিং ডিটেক্টর গেম</h2>
+    <p class="sub">মেসেজটি পড়ুন এবং বলুন এটি ফিশিং নাকি নিরাপদ। প্রতিটি সঠিক উত্তরে ১০ XP।</p>
+    <div class="panel">
+      <div id="phishBox"></div>
+    </div>
   </section>
 
-  <section>
-    <h2>৩. টু-ফ্যাক্টর অথেনটিকেশন (2FA)</h2>
-    <p>পাসওয়ার্ডের পাশাপাশি দ্বিতীয় একটি ধাপ যোগ করাকে 2FA বলে। এতে পাসওয়ার্ড জানা থাকলেও অন্য কেউ সহজে ঢুকতে পারে না। ইমেইল, ব্যাংকিং ও সোশ্যাল মিডিয়া অ্যাকাউন্টে অবশ্যই 2FA চালু রাখুন। SMS এর চেয়ে Authenticator অ্যাপ বেশি নিরাপদ।</p>
+  <!-- PASSWORD -->
+  <section id="password" class="reveal">
+    <h2>🔑 পাসওয়ার্ড শক্তি পরীক্ষক</h2>
+    <p class="sub">একটি পাসওয়ার্ড লিখুন। এটি কোথাও পাঠানো হয় না, সবকিছু আপনার ব্রাউজারেই হয়।</p>
+    <div class="panel">
+      <input type="text" id="pwInput" placeholder="এখানে পাসওয়ার্ড লিখুন..." autocomplete="off">
+      <div class="meter"><div class="meter-fill" id="pwFill"></div></div>
+      <div class="pw-label" id="pwLabel">অপেক্ষা করছি...</div>
+      <ul class="pw-tips" id="pwTips"></ul>
+    </div>
   </section>
 
-  <section>
-    <h2>৪. নিয়মিত আপডেট</h2>
-    <ul>
-      <li>মোবাইল, কম্পিউটার ও অ্যাপ নিয়মিত আপডেট করুন।</li>
-      <li>আপডেটে থাকা নিরাপত্তা সমস্যা (vulnerability) ঠিক করা হয়, তাই এগুলো গুরুত্বপূর্ণ।</li>
-      <li>অপ্রয়োজনীয় অ্যাপ মুছে ফেলুন।</li>
-      <li>অফিসিয়াল স্টোর (Play Store, App Store) ছাড়া অন্য উৎস থেকে অ্যাপ ইনস্টল করবেন না।</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>৫. পাবলিক Wi-Fi ব্যবহার</h2>
-    <p>বিমানবন্দর, কাফে বা শপিং মলের ফ্রি Wi-Fi-এ ব্যাংকিং, পাসওয়ার্ড দেওয়া বা গুরুত্বপূর্ণ কাজ থেকে বিরত থাকুন। প্রয়োজনে মোবাইল ডেটা বা ভরসাযোগ্য VPN ব্যবহার করুন।</p>
-  </section>
-
-  <section>
-    <h2>৬. সোশ্যাল মিডিয়ায় প্রাইভেসি</h2>
-    <ul>
-      <li>জন্মতারিখ, ঠিকানা, ফোন নম্বর ও পরিবারের তথ্য সবার সামনে প্রকাশ করবেন না।</li>
-      <li>অজানা ব্যক্তির ফ্রেন্ড রিকোয়েস্ট ও লিংক সাবধানে গ্রহণ করুন।</li>
-      <li>প্রোফাইলের প্রাইভেসি সেটিংস নিয়মিত দেখুন।</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>৭. ডেটা ব্যাকআপ</h2>
-    <p>গুরুত্বপূর্ণ ফাইলের নিয়মিত ব্যাকআপ রাখুন। "3-2-1" নিয়ম মেনে চলতে পারেন: ৩টি কপি, ২ ধরনের মাধ্যমে, ১টি আলাদা জায়গায়। র‍্যানসমওয়্যার আক্রমণে ব্যাকআপই সবচেয়ে বড় ভরসা।</p>
-  </section>
-
-  <section>
-    <h2>সাধারণ প্রশ্নোত্তর</h2>
-    <details>
-      <summary>আমি কি হ্যাক হয়েছি বুঝব কীভাবে?</summary>
-      <p>অচেনা লগইন অ্যালার্ট, নিজে না করা পোস্ট বা মেসেজ, পাসওয়ার্ড পরিবর্তনের নোটিফিকেশন, বা অপরিচিত ডিভাইসের তালিকা দেখলে সতর্ক হোন। দ্রুত পাসওয়ার্ড বদলান এবং 2FA চালু করুন।</p>
-    </details>
-    <details>
-      <summary>অ্যান্টিভাইরাস কি দরকার?</summary>
-      <p>হ্যাঁ, একটি ভরসাযোগ্য অ্যান্টিভাইরাস বা নিরাপত্তা অ্যাপ সাহায্য করে। তবে সবচেয়ে কার্যকর সুরক্ষা হলো সচেতনতা ও নিয়মিত আপডেট।</p>
-    </details>
-    <details>
-      <summary>কোনো সাইট নিরাপদ কি না বুঝব কীভাবে?</summary>
-      <p>ঠিকানায় https:// এবং প্যাডলক চিহ্ন আছে কি না দেখুন। তবে শুধু এটুকু দেখেই নিশ্চিত হবেন না, ডোমেইন নামও ভালোভাবে যাচাই করুন।</p>
-    </details>
-  </section>
-
-  <section>
-    <h2>শেখা চালিয়ে যান</h2>
-    <ul>
-      <li>Have I Been Pwned (haveibeenpwned.com): আপনার ইমেইল কোনো ডেটা লিক-এ আছে কি না দেখুন।</li>
-      <li>Cybersecurity and Infrastructure Security Agency (CISA) এর সহজ গাইডগুলো পড়ুন।</li>
-      <li>Google Safety Center ও Microsoft Security-এর নিরাপত্তা টিপস অনুসরণ করুন।</li>
-    </ul>
+  <!-- BADGES -->
+  <section id="badges" class="reveal">
+    <h2>🏅 ব্যাজ ও অর্জন</h2>
+    <p class="sub">পয়েন্ট বাড়লে ব্যাজ আনলক হবে।</p>
+    <div class="badges" id="badgeGrid"></div>
   </section>
 
 </main>
@@ -171,5 +260,364 @@
   <p>তৈরি করেছেন: ইমরান</p>
 </footer>
 
+<div class="toast" id="toast"></div>
+<button class="top-btn" id="topBtn" title="উপরে যান">↑</button>
+
+<script>
+/* ---------- State (browser-এ সেভ থাকে) ---------- */
+const DEFAULT_STATE = { xp: 0, done: [], quizBest: 0, phishBest: 0, theme: "dark" };
+let state;
+try {
+  state = Object.assign({}, DEFAULT_STATE, JSON.parse(localStorage.getItem("csbd") || "{}"));
+} catch (e) {
+  state = Object.assign({}, DEFAULT_STATE);
+}
+
+function saveState() {
+  try { localStorage.setItem("csbd", JSON.stringify(state)); } catch (e) {}
+  renderXP();
+  renderBadges();
+}
+
+function addXP(amount, msg) {
+  state.xp += amount;
+  saveState();
+  if (msg) showToast(msg);
+}
+
+function showToast(text) {
+  const t = document.getElementById("toast");
+  t.textContent = text;
+  t.classList.add("show");
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+/* ---------- XP bar ---------- */
+const LEVEL_STEP = 100;
+function renderXP() {
+  const level = Math.floor(state.xp / LEVEL_STEP) + 1;
+  const into = state.xp % LEVEL_STEP;
+  document.getElementById("xpText").textContent = `লেভেল ${level} • ${state.xp} XP`;
+  document.getElementById("xpFill").style.width = (into / LEVEL_STEP * 100) + "%";
+}
+
+/* ---------- Theme ---------- */
+function applyTheme() {
+  document.body.classList.toggle("light", state.theme === "light");
+}
+document.getElementById("themeBtn").addEventListener("click", () => {
+  state.theme = state.theme === "light" ? "dark" : "light";
+  applyTheme();
+  saveState();
+});
+
+/* ---------- Lessons ---------- */
+const LESSONS = [
+  { id: "pw", icon: "🔐", title: "শক্তিশালী পাসওয়ার্ড",
+    body: `<ul><li>কমপক্ষে ১২ অক্ষরের পাসওয়ার্ড দিন।</li><li>প্রতি অ্যাকাউন্টের জন্য আলাদা পাসওয়ার্ড দিন।</li><li>পাসওয়ার্ড ম্যানেজার (যেমন Bitwarden) ব্যবহার করুন।</li></ul>` },
+  { id: "phish", icon: "🎣", title: "ফিশিং চেনা",
+    body: `<ul><li>জরুরি ভাষা ও "২৪ ঘণ্টায় বন্ধ হবে" ধরনের ভয় দেখানো থাকলে সতর্ক হোন।</li><li>প্রেরকের ইমেইল ঠিকানা ভালোভাবে যাচাই করুন।</li><li>ব্যাংক কখনো OTP বা পাসওয়ার্ড চায় না।</li></ul>` },
+  { id: "2fa", icon: "📱", title: "টু-ফ্যাক্টর অথেনটিকেশন",
+    body: `<p>পাসওয়ার্ডের পাশে দ্বিতীয় ধাপ যোগ করুন। ইমেইল, ব্যাংকিং ও সোশ্যাল মিডিয়ায় 2FA চালু রাখুন। SMS এর চেয়ে Authenticator অ্যাপ বেশি নিরাপদ।</p>` },
+  { id: "wifi", icon: "📶", title: "পাবলিক Wi-Fi",
+    body: `<p>ফ্রি Wi-Fi-এ ব্যাংকিং বা পাসওয়ার্ড দেওয়া থেকে বিরত থাকুন। প্রয়োজনে মোবাইল ডেটা বা ভরসাযোগ্য VPN ব্যবহার করুন।</p>` },
+  { id: "update", icon: "🔄", title: "নিয়মিত আপডেট",
+    body: `<p>মোবাইল, কম্পিউটার ও অ্যাপ আপডেট রাখুন। আপডেটে নিরাপত্তা দুর্বলতা ঠিক করা হয়। অফিসিয়াল স্টোর ছাড়া অ্যাপ ইনস্টল করবেন না।</p>` },
+  { id: "backup", icon: "💾", title: "ব্যাকআপ (3-2-1 নিয়ম)",
+    body: `<p>৩টি কপি রাখুন, ২ ধরনের মাধ্যমে, এবং ১টি আলাদা জায়গায়। র‍্যানসমওয়্যারের বিরুদ্ধে ব্যাকআপই সবচেয়ে বড় ভরসা।</p>` }
+];
+
+function renderLessons() {
+  const grid = document.getElementById("lessonGrid");
+  grid.innerHTML = LESSONS.map(l => {
+    const done = state.done.includes(l.id);
+    return `
+      <div class="card reveal">
+        <div class="icon">${l.icon}</div>
+        <h3>${l.title}</h3>
+        ${l.body}
+        <button class="btn ${done ? "done" : ""}" data-lesson="${l.id}" ${done ? "disabled" : ""}>
+          ${done ? "✅ শেখা হয়েছে" : "শিখে ফেলেছি (+১০ XP)"}
+        </button>
+      </div>`;
+  }).join("");
+
+  grid.querySelectorAll("button[data-lesson]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const id = btn.dataset.lesson;
+      if (state.done.includes(id)) return;
+      state.done.push(id);
+      addXP(10, "🎉 পাঠ সম্পন্ন! +১০ XP");
+      renderLessons();
+    });
+  });
+  observeReveal();
+}
+
+/* ---------- Quiz ---------- */
+const QUIZ = [
+  { q: "সবচেয়ে নিরাপদ পাসওয়ার্ড কোনটি?",
+    o: ["password123", "জন্মতারিখ", "Tr!7vQ#pL9xz", "নিজের নাম"],
+    a: 2, e: "দৈর্ঘ্য, বড়/ছোট হাতের অক্ষর, সংখ্যা ও চিহ্ন মিশে থাকলে পাসওয়ার্ড শক্তিশালী হয়।" },
+  { q: "ব্যাংক থেকে ফোনে কল এসে OTP চাইলে আপনার কী করা উচিত?",
+    o: ["OTP দিয়ে দেওয়া", "কল কেটে দিয়ে ব্যাংকের অফিসিয়াল নম্বরে যোগাযোগ করা", "নিজের তথ্য বলে দেওয়া", "কলারকে আবার কল করতে বলা"],
+    a: 1, e: "ব্যাংক কখনো OTP চায় না। সন্দেহ হলে অফিসিয়াল নম্বরে নিজে ফোন দিন।" },
+  { q: "2FA (টু-ফ্যাক্টর অথেনটিকেশন) কী?",
+    o: ["দুইটি ইমেইল অ্যাকাউন্ট", "পাসওয়ার্ডের সাথে দ্বিতীয় যাচাই ধাপ", "দুবার লগইন করা", "দুটি ব্রাউজার ব্যবহার"],
+    a: 1, e: "পাসওয়ার্ড জানা থাকলেও দ্বিতীয় ধাপ ছাড়া কেউ ঢুকতে পারবে না।" },
+  { q: "অচেনা লিংকে ক্লিক করার আগে কী দেখা উচিত?",
+    o: ["লিংকের ডোমেইন নাম ও বানান", "লিংকটি বড় কিনা", "রঙ কেমন", "কে শেয়ার করেছে শুধু সেটা"],
+    a: 0, e: "ভুয়া সাইটের ডোমেইন প্রায়ই আসল নামের কাছাকাছি কিন্তু একটু ভিন্ন হয়।" },
+  { q: "ফ্রি Wi-Fi-এ কোন কাজটি এড়িয়ে চলা উচিত?",
+    o: ["সংবাদ পড়া", "ব্যাংকিং ও পাসওয়ার্ড দেওয়া", "গান শোনা", "ছবি দেখা"],
+    a: 1, e: "পাবলিক নেটওয়ার্কে গুরুত্বপূর্ণ তথ্য দেওয়া ঝুঁকিপূর্ণ। প্রয়োজনে VPN ব্যবহার করুন।" }
+];
+
+let quizAnswers = [];
+let quizSubmitted = false;
+
+function renderQuiz() {
+  quizAnswers = new Array(QUIZ.length).fill(-1);
+  quizSubmitted = false;
+  const box = document.getElementById("quizBox");
+  box.innerHTML = `
+    <div id="qList"></div>
+    <div class="row">
+      <button class="btn" id="submitQuiz">উত্তর জমা দিন</button>
+      <button class="btn ghost" id="resetQuiz">নতুন করে শুরু</button>
+      <span id="quizBest" style="color:var(--muted)"></span>
+    </div>
+    <div id="quizResult" class="hidden" style="margin-top:20px;text-align:center;">
+      <div class="score-big" id="scoreText"></div>
+      <p id="scoreMsg" style="color:var(--muted)"></p>
+    </div>`;
+
+  const list = document.getElementById("qList");
+  list.innerHTML = QUIZ.map((item, i) => `
+    <div class="q-block" style="margin-bottom:24px;">
+      <div class="q-title">${i + 1}. ${item.q}</div>
+      ${item.o.map((opt, j) => `<button class="opt" data-q="${i}" data-o="${j}">${opt}</button>`).join("")}
+      <div class="explain hidden" id="exp${i}">${item.e}</div>
+    </div>`).join("");
+
+  list.querySelectorAll(".opt").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (quizSubmitted) return;
+      const qi = +btn.dataset.q, oi = +btn.dataset.o;
+      quizAnswers[qi] = oi;
+      list.querySelectorAll(`.opt[data-q="${qi}"]`).forEach(b => b.classList.remove("selected"));
+      btn.classList.add("selected");
+    });
+  });
+
+  document.getElementById("submitQuiz").addEventListener("click", submitQuiz);
+  document.getElementById("resetQuiz").addEventListener("click", renderQuiz);
+  updateQuizBest();
+}
+
+function updateQuizBest() {
+  const el = document.getElementById("quizBest");
+  if (el) el.textContent = `সেরা স্কোর: ${state.quizBest}/${QUIZ.length}`;
+}
+
+function submitQuiz() {
+  if (quizSubmitted) return;
+  if (quizAnswers.includes(-1)) {
+    showToast("সব প্রশ্নের উত্তর দিন");
+    return;
+  }
+  quizSubmitted = true;
+  let score = 0;
+  QUIZ.forEach((item, i) => {
+    const opts = document.querySelectorAll(`.opt[data-q="${i}"]`);
+    opts.forEach((b, j) => {
+      if (j === item.a) b.classList.add("correct");
+      else if (j === quizAnswers[i]) b.classList.add("wrong");
+    });
+    if (quizAnswers[i] === item.a) score++;
+    document.getElementById("exp" + i).classList.remove("hidden");
+  });
+
+  const gained = score * 10;
+  state.quizBest = Math.max(state.quizBest, score);
+  addXP(gained, `কুইজ শেষ! +${gained} XP`);
+
+  const res = document.getElementById("quizResult");
+  res.classList.remove("hidden");
+  document.getElementById("scoreText").textContent = `${score} / ${QUIZ.length}`;
+  document.getElementById("scoreMsg").textContent =
+    score === QUIZ.length ? "দারুণ! আপনি সাইবার সিকিউরিটিতে দক্ষ হয়ে উঠছেন 🏆"
+    : score >= 3 ? "ভালো করেছেন! ভুলগুলোর ব্যাখ্যা পড়ে আবার চেষ্টা করুন।"
+    : "চিন্তা নেই, পাঠগুলো আবার পড়ে নতুন করে চেষ্টা করুন।";
+  updateQuizBest();
+}
+
+/* ---------- Phishing game ---------- */
+const MAILS = [
+  { from: "support@bkash-secure-help.com", subject: "আপনার অ্যাকাউন্ট ২৪ ঘণ্টায় বন্ধ হবে!",
+    text: "প্রিয় গ্রাহক, আপনার অ্যাকাউন্ট যাচাই করা হয়নি। এখনই লিংকে ক্লিক করে পাসওয়ার্ড দিন, নাহলে অ্যাকাউন্ট স্থায়ীভাবে বন্ধ হবে।",
+    phish: true, why: "ভয় দেখানো, জরুরি ভাষা ও অফিসিয়াল নয় এমন ডোমেইন। পাসওয়ার্ড চাওয়াই বড় লাল পতাকা।" },
+  { from: "noreply@google.com", subject: "নতুন ডিভাইসে সাইন-ইন হয়েছে",
+    text: "আপনার অ্যাকাউন্টে একটি নতুন ডিভাইস থেকে সাইন-ইন হয়েছে। যদি এটি আপনি না হন, তাহলে Google-এর সেটিংস থেকে নিরাপত্তা পরীক্ষা করুন। আপনার অ্যাপে গিয়ে সরাসরি দেখুন।",
+    phish: false, why: "সঠিক ডোমেইন, পাসওয়ার্ড চাওয়া হয়নি, এবং সরাসরি নিজের অ্যাপে গিয়ে যাচাইয়ের পরামর্শ দেওয়া হয়েছে।" },
+  { from: "lottery@win-prize-bd.net", subject: "অভিনন্দন! আপনি ১০ লাখ টাকা জিতেছেন",
+    text: "আপনার নম্বর লটারিতে নির্বাচিত হয়েছে। পুরস্কার পেতে নিচের ফর্মে ব্যাংক তথ্য ও OTP দিন।",
+    phish: true, why: "অচেনা পুরস্কার, ব্যাংক তথ্য ও OTP চাওয়া, এটা প্রতারণার সবচেয়ে পরিচিত ধরন।" },
+  { from: "hr@yourcompany.com", subject: "এই মাসের বেতনের স্লিপ",
+    text: "প্রিয় কর্মী, এই মাসের বেতনের স্লিপ HR পোর্টালে পাওয়া যাবে। পোর্টালে লগইন করে দেখুন।",
+    phish: false, why: "কোনো ফাইল বা লিংক জোর করে খুলতে বলা হয়নি, এবং সাধারণ তথ্য দেওয়া হয়েছে।" },
+  { from: "delivery-update@courier-track.xyz", subject: "আপনার পার্সেল আটকে আছে",
+    text: "শুল্ক পরিশোধের জন্য এখনই এই লিংকে গিয়ে কার্ডের তথ্য দিন, নাহলে পার্সেল ফেরত যাবে।",
+    phish: true, why: "অস্বাভাবিক .xyz ডোমেইন, শুল্কের নামে কার্ড তথ্য চাওয়া। অফিসিয়াল কুরিয়ার এমনটা করে না।" },
+  { from: "admin@school-portal.edu.bd", subject: "পরীক্ষার সময়সূচি",
+    text: "পরীক্ষার সময়সূচি স্কুলের ওয়েবসাইটের নোটিশ বোর্ডে দেওয়া হয়েছে। অনুগ্রহ করে সেখান থেকে দেখে নিন।",
+    phish: false, why: "কোনো চাপ বা তথ্য চাওয়া নেই, অফিসিয়াল নোটিশ বোর্ডের কথা বলা হয়েছে।" }
+];
+
+let mailIndex = 0;
+let phishScore = 0;
+
+function renderPhish() {
+  const box = document.getElementById("phishBox");
+  if (mailIndex >= MAILS.length) {
+    const best = Math.max(state.phishBest, phishScore);
+    state.phishBest = best;
+    saveState();
+    box.innerHTML = `
+      <div style="text-align:center;">
+        <div class="score-big">${phishScore} / ${MAILS.length}</div>
+        <p style="color:var(--muted);margin:8px 0 16px;">সেরা স্কোর: ${state.phishBest}/${MAILS.length}</p>
+        <button class="btn" id="restartPhish">আবার খেলুন</button>
+      </div>`;
+    document.getElementById("restartPhish").addEventListener("click", () => {
+      mailIndex = 0; phishScore = 0; renderPhish();
+    });
+    return;
+  }
+  const m = MAILS[mailIndex];
+  box.innerHTML = `
+    <div class="mail">
+      <div class="from">প্রেরক: ${m.from}</div>
+      <div class="subject">${m.subject}</div>
+      <div>${m.text}</div>
+    </div>
+    <div class="choices">
+      <button class="btn-phish" id="ansPhish">🎣 ফিশিং</button>
+      <button class="btn-safe" id="ansSafe">✅ নিরাপদ</button>
+    </div>
+    <div id="phishFeedback"></div>
+    <p style="color:var(--muted);margin-top:12px;font-size:.9rem;">প্রশ্ন ${mailIndex + 1} / ${MAILS.length}</p>`;
+
+  const answer = (guessPhish) => {
+    const correct = guessPhish === m.phish;
+    document.getElementById("ansPhish").disabled = true;
+    document.getElementById("ansSafe").disabled = true;
+    if (correct) { phishScore++; addXP(10, "সঠিক! +১০ XP"); }
+    document.getElementById("phishFeedback").innerHTML = `
+      <div class="feedback ${correct ? "ok" : "no"}">
+        <strong>${correct ? "সঠিক উত্তর!" : "ভুল হয়েছে।"}</strong>
+        এটি ${m.phish ? "একটি ফিশিং মেসেজ" : "নিরাপদ মেসেজ"}। ${m.why}
+      </div>
+      <div class="row"><button class="btn" id="nextMail">পরের মেসেজ</button></div>`;
+    document.getElementById("nextMail").addEventListener("click", () => {
+      mailIndex++; renderPhish();
+    });
+  };
+  document.getElementById("ansPhish").addEventListener("click", () => answer(true));
+  document.getElementById("ansSafe").addEventListener("click", () => answer(false));
+}
+
+/* ---------- Password checker ---------- */
+const COMMON = ["password", "123456", "qwerty", "admin", "letmein", "111111", "abc123"];
+
+function evaluatePassword(pw) {
+  if (!pw) return { score: 0, label: "অপেক্ষা করছি...", color: "transparent", pct: 0, tips: [] };
+  let score = 0;
+  const tips = [];
+  if (pw.length >= 8) score++; else tips.push("কমপক্ষে ৮ অক্ষর রাখুন।");
+  if (pw.length >= 12) score++; else tips.push("১২ অক্ষর বা তার বেশি হলে আরও ভালো।");
+  if (/[a-z]/.test(pw)) score++; else tips.push("ছোট হাতের অক্ষর যোগ করুন।");
+  if (/[A-Z]/.test(pw)) score++; else tips.push("বড় হাতের অক্ষর যোগ করুন।");
+  if (/[0-9]/.test(pw)) score++; else tips.push("সংখ্যা যোগ করুন।");
+  if (/[^A-Za-z0-9]/.test(pw)) score++; else tips.push("চিহ্ন (যেমন ! @ #) যোগ করুন।");
+  if (COMMON.some(c => pw.toLowerCase().includes(c))) {
+    score = Math.max(0, score - 3);
+    tips.unshift("এটি খুব প্রচলিত পাসওয়ার্ড, এড়িয়ে চলুন।");
+  }
+  let label, color;
+  if (score <= 2) { label = "দুর্বল 😟"; color = "var(--bad)"; }
+  else if (score <= 4) { label = "মাঝারি 😐"; color = "var(--warn)"; }
+  else { label = "শক্তিশালী 💪"; color = "var(--good)"; }
+  return { score, label, color, pct: Math.min(100, score / 6 * 100), tips };
+}
+
+document.getElementById("pwInput").addEventListener("input", e => {
+  const r = evaluatePassword(e.target.value);
+  const fill = document.getElementById("pwFill");
+  fill.style.width = r.pct + "%";
+  fill.style.background = r.color;
+  const label = document.getElementById("pwLabel");
+  label.textContent = e.target.value ? `শক্তি: ${r.label}` : r.label;
+  label.style.color = r.color;
+  document.getElementById("pwTips").innerHTML =
+    e.target.value && r.tips.length ? r.tips.map(t => `<li>${t}</li>`).join("") : "";
+  if (e.target.value && r.score >= 5 && !state.done.includes("pw-check")) {
+    state.done.push("pw-check");
+    addXP(15, "🔑 শক্তিশালী পাসওয়ার্ড! +১৫ XP");
+  }
+});
+
+/* ---------- Badges ---------- */
+const BADGES = [
+  { xp: 0, icon: "🌱", name: "নতুন শিক্ষার্থী", desc: "যাত্রা শুরু হলো!" },
+  { xp: 30, icon: "🛡️", name: "সচেতন ব্যবহারকারী", desc: "৩০ XP অর্জন" },
+  { xp: 60, icon: "🎣", name: "ফিশিং শিকারি", desc: "৬০ XP অর্জন" },
+  { xp: 100, icon: "🔐", name: "পাসওয়ার্ড প্রহরী", desc: "১০০ XP অর্জন" },
+  { xp: 150, icon: "🧠", name: "সাইবার জ্ঞানী", desc: "১৫০ XP অর্জন" },
+  { xp: 250, icon: "🏆", name: "সাইবার চ্যাম্পিয়ন", desc: "২৫০ XP অর্জন" }
+];
+
+function renderBadges() {
+  const grid = document.getElementById("badgeGrid");
+  grid.innerHTML = BADGES.map(b => `
+    <div class="badge ${state.xp >= b.xp ? "unlocked" : ""}">
+      <div class="b-icon">${b.icon}</div>
+      <h4>${b.name}</h4>
+      <p>${state.xp >= b.xp ? "✅ অর্জিত" : b.desc}</p>
+    </div>`).join("");
+}
+
+/* ---------- Reveal on scroll ---------- */
+function observeReveal() {
+  const items = document.querySelectorAll(".reveal:not(.show)");
+  if (!("IntersectionObserver" in window)) {
+    items.forEach(el => el.classList.add("show"));
+    return;
+  }
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add("show"); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12 });
+  items.forEach(el => io.observe(el));
+}
+
+/* ---------- Scroll to top ---------- */
+const topBtn = document.getElementById("topBtn");
+window.addEventListener("scroll", () => {
+  topBtn.classList.toggle("show", window.scrollY > 400);
+});
+topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+/* ---------- Start ---------- */
+applyTheme();
+renderLessons();
+renderQuiz();
+renderPhish();
+renderXP();
+renderBadges();
+observeReveal();
+</script>
 </body>
 </html>
