@@ -1,28 +1,29 @@
-💻 Matrix Cyber Security Academy
+💻 IMRAN CYBER ACADEMY
 
-A beginner-friendly Cyber Security learning website with a Matrix-style design.
+Founder: Imran
+
+Learn Cyber Security in Bangla.
+
+Our Courses
+
+- Cyber Security Basics
+- Ethical Hacking
+- Networking Basics
+- Phishing Awareness
+- Password Security
+- Mobile Security
+- Web Security
+- Online Scam Protection
 
 Features
 
-- Matrix falling code animation
-- Cyber Security lessons
-- Interactive quiz
-- Password strength checker
-- Phishing awareness game
-- Mobile-friendly design
+- Premium Cyber Theme
+- Interactive Quiz
+- Password Strength Checker
+- Phishing Awareness Test
 
-Live Website
+Mission
 
-https://imrantechbd.github.io/cyber-security-bangla/
+Cyber Security Education for Everyone.
 
-Technologies
-
-- HTML
-- CSS
-- JavaScript
-
-Purpose
-
-This project is created for educational purposes to promote cyber security awareness and safe internet usage.
-
-Learn Ethical Cyber Security Responsibly 💚
+Learn • Secure • Protect 💙
