@@ -1,387 +1,345 @@
-/* ==================================
+/* =========================================
    IMRAN CYBER ACADEMY
-   NEON FUTURE - ELITE DESIGN
-================================== */
+   PREMIUM JAVASCRIPT
+========================================= */
 
-:root {
-  --bg: #070a16;
-  --surface: #10172a;
-  --surface2: #151f36;
-  --cyan: #55e7ff;
-  --purple: #9e83ff;
-  --green: #63e8c0;
-  --white: #f4f7ff;
-  --muted: #a8b6d0;
-  --border: rgba(125,155,210,.20);
+
+/* =========================================
+   1. MATRIX BACKGROUND ANIMATION
+========================================= */
+
+const canvas = document.getElementById("matrix");
+
+if (canvas) {
+  const ctx = canvas.getContext("2d");
+
+  let width;
+  let height;
+  let drops = [];
+
+  const characters =
+    "01アイウエオカキクケコサシスセソABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+  function resizeMatrix() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+    width = window.innerWidth;
+    height = window.innerHeight;
+
+    canvas.width = width * dpr;
+    canvas.height = height * dpr;
+
+    canvas.style.width = width + "px";
+    canvas.style.height = height + "px";
+
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const columns = Math.floor(width / 20);
+
+    drops = Array.from(
+      { length: columns },
+      () => Math.random() * -30
+    );
+  }
+
+  function drawMatrix() {
+    ctx.fillStyle = "rgba(7, 10, 22, 0.12)";
+    ctx.fillRect(0, 0, width, height);
+
+    ctx.font = "15px monospace";
+    ctx.fillStyle = "#55e7ff";
+
+    drops.forEach((y, index) => {
+      const char =
+        characters[Math.floor(Math.random() * characters.length)];
+
+      ctx.fillText(char, index * 20, y * 20);
+
+      if (y * 20 > height && Math.random() > 0.975) {
+        drops[index] = 0;
+      } else {
+        drops[index]++;
+      }
+    });
+  }
+
+  resizeMatrix();
+
+  window.addEventListener("resize", resizeMatrix);
+
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    setInterval(drawMatrix, 65);
+  }
 }
 
-* {
-  box-sizing: border-box;
+
+/* =========================================
+   2. CYBER SECURITY QUIZ
+========================================= */
+
+const questions = [
+  {
+    question: "Phishing কী?",
+    options: [
+      "অনলাইন প্রতারণা",
+      "ছবি সম্পাদনা",
+      "গান শোনা"
+    ],
+    correct: 0,
+    explanation: "Phishing হলো প্রতারণার মাধ্যমে ব্যক্তিগত তথ্য চুরির চেষ্টা।"
+  },
+
+  {
+    question: "OTP কার সঙ্গে শেয়ার করা উচিত?",
+    options: [
+      "বন্ধুর সঙ্গে",
+      "কারও সঙ্গে নয়",
+      "অপরিচিত ব্যক্তির সঙ্গে"
+    ],
+    correct: 1,
+    explanation: "OTP গোপন রাখতে হয়। কাউকে OTP দেওয়া যাবে না।"
+  },
+
+  {
+    question: "HTTPS কী নির্দেশ করে?",
+    options: [
+      "Encrypted Connection",
+      "Computer Virus",
+      "একটি Game"
+    ],
+    correct: 0,
+    explanation: "HTTPS ওয়েবসাইটের সঙ্গে এনক্রিপ্টেড সংযোগ তৈরি করে।"
+  },
+
+  {
+    question: "Strong Password কেমন হওয়া উচিত?",
+    options: [
+      "123456",
+      "নিজের নাম",
+      "দীর্ঘ ও ইউনিক পাসওয়ার্ড"
+    ],
+    correct: 2,
+    explanation: "দীর্ঘ, ইউনিক এবং অনুমান করা কঠিন পাসওয়ার্ড ব্যবহার করো।"
+  },
+
+  {
+    question: "Two-Factor Authentication কেন ব্যবহার করা হয়?",
+    options: [
+      "অতিরিক্ত নিরাপত্তার জন্য",
+      "ইন্টারনেট দ্রুত করার জন্য",
+      "ছবি তোলার জন্য"
+    ],
+    correct: 0,
+    explanation: "2FA অ্যাকাউন্টে অতিরিক্ত নিরাপত্তার স্তর যোগ করে।"
+  },
+
+  {
+    question: "অপরিচিত লিংক পেলে কী করবে?",
+    options: [
+      "সঙ্গে সঙ্গে ক্লিক করবে",
+      "সতর্কভাবে যাচাই করবে",
+      "সবাইকে পাঠাবে"
+    ],
+    correct: 1,
+    explanation: "অপরিচিত লিংক যাচাই না করে ক্লিক করা উচিত নয়।"
+  },
+
+  {
+    question: "Ethical Hacking করতে কী প্রয়োজন?",
+    options: [
+      "অনুমতি",
+      "গোপনে প্রবেশ",
+      "অন্যের পাসওয়ার্ড"
+    ],
+    correct: 0,
+    explanation: "Ethical Hacking-এর জন্য সিস্টেম মালিকের অনুমতি প্রয়োজন।"
+  },
+
+  {
+    question: "Public Wi-Fi ব্যবহারে কী করা উচিত?",
+    options: [
+      "সব Password দেওয়া",
+      "সতর্ক থাকা",
+      "অজানা ফাইল খোলা"
+    ],
+    correct: 1,
+    explanation: "Public Wi-Fi-তে সংবেদনশীল কাজ করার সময় সতর্ক থাকতে হয়।"
+  }
+];
+
+let currentQuestion = 0;
+let score = 0;
+let quizAnswered = false;
+
+function showQuestion() {
+  const questionElement = document.getElementById("question");
+  const resultElement = document.getElementById("quizResult");
+  const scoreElement = document.getElementById("score");
+
+  if (!questionElement) return;
+
+  if (currentQuestion >= questions.length) {
+    questionElement.textContent = "🎉 Quiz Completed!";
+
+    document.querySelectorAll(".option").forEach(button => {
+      button.style.display = "none";
+    });
+
+    if (resultElement) {
+      resultElement.textContent =
+        "তোমার Final Score: " + score + " / " + questions.length;
+    }
+
+    return;
+  }
+
+  const q = questions[currentQuestion];
+
+  questionElement.textContent =
+    "Question " + (currentQuestion + 1) + ": " + q.question;
+
+  const optionButtons = document.querySelectorAll(".option");
+
+  optionButtons.forEach((button, index) => {
+    button.style.display = "block";
+    button.disabled = false;
+    button.textContent = q.options[index];
+  });
+
+  if (resultElement) resultElement.textContent = "";
+  if (scoreElement) scoreElement.textContent = score;
+
+  quizAnswered = false;
 }
 
-html {
-  scroll-behavior: smooth;
+function answer(selectedIndex) {
+  if (quizAnswered || currentQuestion >= questions.length) {
+    return;
+  }
+
+  const q = questions[currentQuestion];
+  const resultElement = document.getElementById("quizResult");
+
+  if (selectedIndex < 0 || selectedIndex >= q.options.length) {
+    return;
+  }
+
+  quizAnswered = true;
+
+  if (selectedIndex === q.correct) {
+    score++;
+
+    if (resultElement) {
+      resultElement.textContent =
+        "✅ Correct! " + q.explanation;
+    }
+  } else {
+    if (resultElement) {
+      resultElement.textContent =
+        "❌ Incorrect. " + q.explanation;
+    }
+  }
+
+  const scoreElement = document.getElementById("score");
+
+  if (scoreElement) {
+    scoreElement.textContent = score;
+  }
+
+  document.querySelectorAll(".option").forEach(button => {
+    button.disabled = true;
+  });
 }
 
-body {
-  margin: 0;
-  color: var(--white);
-  background:
-    radial-gradient(ellipse at 10% 5%, #242052 0%, transparent 32%),
-    radial-gradient(ellipse at 90% 35%, #07344a 0%, transparent 30%),
-    radial-gradient(ellipse at 50% 90%, #17123a 0%, transparent 35%),
-    var(--bg);
-  font-family: Arial, sans-serif;
-  overflow-x: hidden;
+function nextQuestion() {
+  if (currentQuestion >= questions.length) {
+    currentQuestion = 0;
+    score = 0;
+  } else if (quizAnswered) {
+    currentQuestion++;
+  } else {
+    const resultElement = document.getElementById("quizResult");
+
+    if (resultElement) {
+      resultElement.textContent = "আগে একটি উত্তর নির্বাচন করো।";
+    }
+
+    return;
+  }
+
+  showQuestion();
 }
 
-/* BACKGROUND EFFECT */
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(85,231,255,.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(85,231,255,.025) 1px, transparent 1px);
-  background-size: 38px 38px;
+/* =========================================
+   3. PASSWORD STRENGTH CHECKER
+========================================= */
+
+function checkPassword() {
+  const input = document.getElementById("pass");
+  const result = document.getElementById("passResult");
+
+  if (!input || !result) return;
+
+  const password = input.value;
+
+  if (!password) {
+    result.textContent = "⚠️ একটি Sample Password লিখো।";
+    return;
+  }
+
+  let points = 0;
+
+  if (password.length >= 8) points++;
+  if (password.length >= 12) points++;
+  if (/[A-Z]/.test(password)) points++;
+  if (/[a-z]/.test(password)) points++;
+  if (/[0-9]/.test(password)) points++;
+  if (/[^A-Za-z0-9]/.test(password)) points++;
+
+  if (password.length < 8) {
+    result.textContent =
+      "🔴 Weak Password — অন্তত ৮ অক্ষর ব্যবহার করো।";
+  } else if (points <= 3) {
+    result.textContent =
+      "🟠 Medium Password — আরও শক্তিশালী করো।";
+  } else if (points <= 5) {
+    result.textContent =
+      "🟡 Good Password — আরও উন্নত করা যায়।";
+  } else {
+    result.textContent =
+      "🟢 Strong Password — ভালো হয়েছে!";
+  }
 }
 
-#matrix {
-  position: fixed;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 0;
-  pointer-events: none;
-  opacity: .09;
+
+/* =========================================
+   4. PHISHING AWARENESS GAME
+========================================= */
+
+function phishingAnswer(isPhishing) {
+  const result = document.getElementById("phishingResult");
+
+  if (!result) return;
+
+  if (isPhishing === true) {
+    result.textContent =
+      "✅ Correct! এটি Phishing। অচেনা লিংকে Password দেওয়া বিপজ্জনক।";
+  } else {
+    result.textContent =
+      "❌ Incorrect! এটি Phishing Message। সতর্ক থাকো।";
+  }
 }
 
-header, nav, main, footer {
-  position: relative;
-  z-index: 1;
-}
 
-/* HERO */
+/* =========================================
+   5. INITIALIZE WEBSITE
+========================================= */
 
-header {
-  min-height: 440px;
-  padding: 85px 20px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  background:
-    linear-gradient(135deg,
-      rgba(24,24,61,.95),
-      rgba(8,27,47,.93),
-      rgba(24,13,55,.95));
-  border-bottom: 1px solid var(--border);
-  position: relative;
-  overflow: hidden;
-}
+document.addEventListener("DOMContentLoaded", function() {
+  showQuestion();
 
-header::before {
-  content: "";
-  position: absolute;
-  width: 280px;
-  height: 280px;
-  border-radius: 50%;
-  background: #55e7ff;
-  filter: blur(130px);
-  opacity: .16;
-  top: -130px;
-  left: 10%;
-}
-
-header::after {
-  content: "";
-  position: absolute;
-  width: 260px;
-  height: 260px;
-  border-radius: 50%;
-  background: #9e83ff;
-  filter: blur(120px);
-  opacity: .20;
-  bottom: -130px;
-  right: 8%;
-}
-
-header h1 {
-  position: relative;
-  z-index: 1;
-  font-size: clamp(27px, 6vw, 53px);
-  font-weight: 900;
-  letter-spacing: 1px;
-  color: white;
-  text-shadow: 0 0 25px #55e7ff55;
-}
-
-header p {
-  position: relative;
-  z-index: 1;
-  color: #c5d6f1;
-  line-height: 1.9;
-  font-size: 17px;
-}
-
-header button {
-  position: relative;
-  z-index: 1;
-  margin-top: 20px;
-}
-
-/* NAVIGATION */
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  padding: 17px 10px;
-  background: rgba(10,15,32,.91);
-  border-bottom: 1px solid var(--border);
-  position: sticky;
-  top: 0;
-  backdrop-filter: blur(18px);
-  z-index: 10;
-}
-
-nav a {
-  color: #dce9ff;
-  text-decoration: none;
-  padding: 11px 16px;
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  font-size: 14px;
-  transition: .3s;
-}
-
-nav a:hover {
-  color: #07111c;
-  background: var(--cyan);
-  border-color: var(--cyan);
-  box-shadow: 0 0 20px #55e7ff55;
-  transform: translateY(-2px);
-}
-
-/* MAIN */
-
-main {
-  max-width: 1100px;
-  margin: auto;
-  padding: 25px 20px;
-}
-
-section {
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(
-    145deg,
-    rgba(20,29,52,.96),
-    rgba(12,19,37,.96)
+  console.log(
+    "IMRAN CYBER ACADEMY is ready! 💙"
   );
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 30px;
-  margin: 26px 0;
-  box-shadow: 0 15px 45px rgba(0,0,0,.22);
-  transition: .35s;
-}
-
-section:hover {
-  border-color: #55e7ff66;
-  box-shadow: 0 15px 45px #55e7ff12;
-}
-
-h2 {
-  color: var(--cyan);
-  font-size: 26px;
-  letter-spacing: .3px;
-  padding-bottom: 15px;
-  border-bottom: 1px solid var(--border);
-}
-
-h3 {
-  color: var(--purple);
-  font-size: 20px;
-}
-
-p, li {
-  color: #d0dbed;
-  font-size: 16px;
-  line-height: 1.9;
-}
-
-/* CARDS */
-
-.card {
-  background: linear-gradient(
-    135deg,
-    rgba(30,44,73,.95),
-    rgba(17,26,47,.98)
-  );
-  border: 1px solid rgba(140,165,220,.20);
-  border-radius: 15px;
-  padding: 23px;
-  margin: 18px 0;
-  transition: .35s;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  border-color: var(--cyan);
-  box-shadow: 0 12px 28px #55e7ff16;
-}
-
-.card h3 {
-  color: var(--cyan);
-}
-
-/* BUTTONS */
-
-button {
-  color: #07111c;
-  background: linear-gradient(
-    110deg,
-    #55e7ff,
-    #9e83ff
-  );
-  border: none;
-  border-radius: 10px;
-  padding: 14px 22px;
-  font-size: 15px;
-  font-weight: 800;
-  cursor: pointer;
-  margin: 6px 3px;
-  transition: .3s;
-}
-
-button:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 25px #55e7ff55;
-  filter: brightness(1.12);
-}
-
-button:active {
-  transform: scale(.97);
-}
-
-/* INPUTS */
-
-input {
-  width: 100%;
-  padding: 16px;
-  background: #090f20;
-  color: white;
-  border: 1px solid #34466b;
-  border-radius: 10px;
-  margin: 12px 0;
-  outline: none;
-  font-size: 15px;
-}
-
-input:focus {
-  border-color: var(--cyan);
-  box-shadow: 0 0 18px #55e7ff22;
-}
-
-input::placeholder {
-  color: #8594b0;
-}
-
-.option {
-  display: block;
-  width: 100%;
-  text-align: left;
-  background: #202a45;
-  color: white;
-  border: 1px solid #3b4d70;
-}
-
-.result {
-  color: var(--green);
-  font-weight: bold;
-}
-
-/* FOOTER */
-
-footer {
-  text-align: center;
-  padding: 45px 20px;
-  background: linear-gradient(135deg,#11182d,#0a1020);
-  border-top: 1px solid var(--border);
-}
-
-footer h3 {
-  color: var(--cyan);
-  letter-spacing: 1px;
-}
-
-/* LINKS */
-
-a {
-  transition: .3s;
-}
-
-/* TEXT SELECTION */
-
-::selection {
-  background: var(--purple);
-  color: white;
-}
-
-/* MOBILE */
-
-@media(max-width:600px) {
-  header {
-    min-height: 380px;
-    padding: 55px 15px;
-  }
-
-  header h1 {
-    font-size: 29px;
-  }
-
-  header p {
-    font-size: 15px;
-  }
-
-  nav {
-    gap: 7px;
-    padding: 12px 7px;
-  }
-
-  nav a {
-    padding: 9px 11px;
-    font-size: 13px;
-  }
-
-  main {
-    padding: 12px;
-  }
-
-  section {
-    padding: 20px;
-    margin: 17px 0;
-    border-radius: 15px;
-  }
-
-  h2 {
-    font-size: 22px;
-  }
-
-  .card {
-    padding: 18px;
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  *, *::before, *::after {
-    scroll-behavior: auto !important;
-    transition: none !important;
-  }
-}
+});
