@@ -1,424 +1,462 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#070a16">
+<meta name="theme-color" content="#080d1c">
+<meta name="description" content="IMRAN CYBER ACADEMY - Learn Cyber Security in Bangla.">
+<title>IMRAN CYBER ACADEMY | Learn • Secure • Protect</title>
 
-<title>IMRAN CYBER ACADEMY | Learn Cyber Security</title>
-
-<meta name="description" content="IMRAN CYBER ACADEMY - Learn Cyber Security, Ethical Hacking, Networking and Online Safety in Bangla.">
-
-<link rel="stylesheet" href="style.css">
-
+<style>
+:root{
+  --bg:#080d1c;
+  --panel:#111a30;
+  --panel2:#151f39;
+  --cyan:#55e7ff;
+  --purple:#a78bfa;
+  --white:#edf5ff;
+  --muted:#a8b8d0;
+  --border:#294466;
+}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--white);
+  font-family:Arial,sans-serif;line-height:1.8;
+}
+#matrix{
+  position:fixed;inset:0;width:100%;height:100%;
+  z-index:0;pointer-events:none;opacity:.13;
+}
+header,nav,main,footer{position:relative;z-index:1}
+a{color:var(--cyan);text-decoration:none}
+.hero{
+  text-align:center;padding:75px 18px 65px;
+  background:radial-gradient(ellipse at top,#17345b 0%,#10152b 48%,#080d1c 100%);
+  border-bottom:1px solid #315b83;
+}
+.eyebrow{
+  color:var(--cyan);letter-spacing:3px;
+  font-size:12px;font-weight:bold;
+}
+.hero h1{
+  color:var(--cyan);font-size:clamp(27px,6vw,48px);
+  line-height:1.25;text-shadow:0 0 25px #20cfff55;
+}
+.hero h2{font-size:18px;letter-spacing:4px;color:#d7c7ff}
+.hero p{color:#d0deef;max-width:650px;margin:18px auto}
+.btn{
+  display:inline-block;background:linear-gradient(100deg,#087fa5,#6945bd);
+  color:white;border:0;padding:13px 23px;border-radius:10px;
+  font-weight:bold;margin:8px;cursor:pointer;
+}
+.btn.secondary{background:transparent;border:1px solid var(--cyan);color:var(--cyan)}
+nav{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:9px;
+  padding:15px;background:#0c1427ed;
+  border-bottom:1px solid var(--border);
+}
+nav a{
+  padding:8px 13px;border:1px solid #294466;
+  border-radius:8px;font-size:14px;
+}
+nav a:hover{background:#16314c}
+main{max-width:1050px;margin:auto;padding:20px}
+section{padding:38px 0;scroll-margin-top:80px}
+.section-title{text-align:center;margin-bottom:25px}
+.section-title h2{color:var(--cyan);font-size:27px}
+.section-title p{color:var(--muted)}
+.grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:16px;
+}
+.card{
+  background:linear-gradient(145deg,var(--panel),var(--panel2));
+  border:1px solid var(--border);border-radius:15px;
+  padding:21px;margin:12px 0;
+  box-shadow:0 12px 30px #0003;
+}
+.card h3{color:var(--cyan);margin-top:0}
+.card p{color:#c2cee0}
+.icon{font-size:28px}
+.tag{
+  display:inline-block;background:#173b52;color:#8ceaff;
+  border-radius:30px;padding:4px 10px;font-size:12px;
+}
+.search{
+  width:100%;padding:14px;background:#0b1427;
+  color:white;border:1px solid var(--border);
+  border-radius:10px;font-size:16px;margin-bottom:15px;
+}
+input{
+  width:100%;padding:14px;margin:8px 0;
+  border-radius:9px;border:1px solid #365678;
+  background:#0a1325;color:white;font-size:16px;
+}
+.option{
+  display:block;width:100%;text-align:left;
+  background:#172541;color:white;border:1px solid #345273;
+  padding:13px;margin:10px 0;border-radius:9px;cursor:pointer;
+}
+.option:disabled{opacity:.65;cursor:default}
+.result{color:var(--cyan);font-weight:bold;min-height:28px}
+.tip{border-left:4px solid var(--cyan)}
+footer{
+  text-align:center;padding:35px 15px;
+  background:#0c1427;border-top:1px solid var(--border);
+  color:var(--muted);
+}
+footer h2{color:var(--cyan)}
+.small{font-size:13px;color:var(--muted)}
+@media(max-width:600px){
+  .hero{padding:55px 15px}
+  nav{gap:7px}
+  nav a{font-size:12px;padding:7px 9px}
+  main{padding:15px}
+  section{padding:25px 0}
+}
+</style>
 </head>
 
 <body>
 
 <canvas id="matrix"></canvas>
 
-<!-- HEADER / HERO -->
-<header id="home">
-
-  <p>✦ THE NEXT GENERATION OF CYBER EDUCATION ✦</p>
-
+<header class="hero" id="home">
+  <div class="eyebrow">THE FUTURE OF DIGITAL SAFETY</div>
   <h1>💻 IMRAN CYBER ACADEMY</h1>
-
-  <h2>THINK DIGITAL. STAY SECURE.</h2>
-
-  <p>
-    Learn Cyber Security. Build Skills.
-    Protect Your Digital Future.
-  </p>
-
-  <p>
-    বাংলায় শিখুন Cyber Security।
-    নিজে শিখুন, অন্যকে শেখান, সবাইকে নিরাপদ রাখুন।
-  </p>
-
-  <a href="#courses">
-    <button>EXPLORE COURSES →</button>
-  </a>
-
-  <p>FOUNDED BY IMRAN</p>
-
+  <h2>LEARN • SECURE • PROTECT</h2>
+  <p>বাংলায় শিখুন Cyber Security। নিজের ডিজিটাল জীবন নিরাপদ রাখুন এবং অন্যদের সচেতন করুন।</p>
+  <a class="btn" href="courses.html">EXPLORE COURSES →</a>
+  <a class="btn secondary" href="#about">ABOUT ACADEMY</a>
+  <p class="small">FOUNDED BY IMRAN</p>
 </header>
 
-<!-- NAVIGATION -->
 <nav>
   <a href="#home">Home</a>
   <a href="#about">About</a>
-  <a href="#courses">Courses</a>
+  <a href="courses.html">Courses</a>
+  <a href="#tools">Tools</a>
   <a href="#quiz">Quiz</a>
-  <a href="#password">Password</a>
-  <a href="#phishing">Phishing</a>
+  <a href="#tips">Cyber Tips</a>
   <a href="#contact">Contact</a>
 </nav>
 
 <main>
 
-<!-- INTRODUCTION -->
-<section id="intro">
-
-  <p>WELCOME TO OUR ACADEMY</p>
-
-  <h2>🚀 Enter The World Of Cyber Security</h2>
-
-  <p>
-    Welcome to IMRAN CYBER ACADEMY.
-    This is a learning platform designed to help
-    people understand Cyber Security in simple language.
-  </p>
-
-  <p>
-    প্রযুক্তির যুগে অনলাইনে নিরাপদ থাকা অত্যন্ত গুরুত্বপূর্ণ।
-    এখানে Beginner থেকে ধাপে ধাপে Cyber Security শেখার
-    সুযোগ পাবে।
-  </p>
-
-  <div class="card">
-    <h3>LEARN • PRACTICE • PROTECT</h3>
-    <p>
-      Knowledge is your first line of digital defense.
-    </p>
-  </div>
-
-</section>
-
 <!-- ABOUT -->
 <section id="about">
-
-  <h2>👨‍💻 About IMRAN CYBER ACADEMY</h2>
-
-  <div class="card">
-
-    <h3>Our Story</h3>
-
-    <p>
-      IMRAN CYBER ACADEMY একটি শিক্ষামূলক উদ্যোগ।
-      সাধারণ মানুষের মধ্যে Cyber Security সচেতনতা
-      তৈরি করাই আমাদের লক্ষ্য।
-    </p>
-
-    <p>
-      আমরা বিশ্বাস করি, Cyber Security শিক্ষা
-      সবার জন্য সহজলভ্য হওয়া উচিত।
-    </p>
-
-    <h3>Founder</h3>
-    <p>💎 Imran</p>
-
-    <h3>Our Mission</h3>
-    <p>
-      Cyber Security Education For Everyone.
-    </p>
-
-    <h3>Our Vision</h3>
-    <p>
-      A safer and smarter digital world.
-    </p>
-
+  <div class="section-title">
+    <span class="tag">WELCOME TO OUR ACADEMY</span>
+    <h2>Learn Cyber Security The Smart Way</h2>
+    <p>সহজ ভাষায় প্রযুক্তি ও অনলাইন নিরাপত্তা শেখার একটি শিক্ষামূলক প্ল্যাটফর্ম।</p>
   </div>
 
+  <div class="card">
+    <h3>👋 Welcome to IMRAN CYBER ACADEMY</h3>
+    <p>
+      প্রযুক্তির যুগে অনলাইনে নিরাপদ থাকা অত্যন্ত গুরুত্বপূর্ণ।
+      আমাদের Academy-তে Beginner থেকে ধাপে ধাপে Cyber Security
+      সম্পর্কে শেখার সুযোগ রয়েছে।
+    </p>
+    <p>
+      আমরা চাই সবাই অনলাইন ঝুঁকি বুঝুক, প্রতারণা চিনতে শিখুক
+      এবং দায়িত্বশীলভাবে প্রযুক্তি ব্যবহার করুক।
+    </p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3>Our Mission</h3>
+      <p>সবার জন্য সহজ ও মানসম্মত Cyber Security শিক্ষা।</p>
+    </div>
+    <div class="card">
+      <div class="icon">🌍</div>
+      <h3>Our Vision</h3>
+      <p>আরও সচেতন ও নিরাপদ ডিজিটাল সমাজ গড়ে তোলা।</p>
+    </div>
+    <div class="card">
+      <div class="icon">👨‍💻</div>
+      <h3>Founder</h3>
+      <p>Imran — Founder of IMRAN CYBER ACADEMY.</p>
+    </div>
+  </div>
 </section>
 
 <!-- COURSES -->
 <section id="courses">
-
-  <p>WHAT YOU CAN LEARN</p>
-
-  <h2>📚 Explore Our Courses</h2>
-
-  <p>
-    Learn essential Cyber Security skills
-    through beginner-friendly lessons.
-  </p>
-
-  <div class="card">
-    <h3>01. Cyber Security Fundamentals</h3>
-    <p>
-      Cyber Security কী, কেন প্রয়োজন,
-      এবং অনলাইনে কীভাবে নিরাপদ থাকতে হয়।
-    </p>
-    <p>Level: Beginner</p>
+  <div class="section-title">
+    <span class="tag">LEARN WITH US</span>
+    <h2>📚 Explore Our Courses</h2>
+    <p>শুরু থেকে Cyber Security-এর প্রয়োজনীয় বিষয়গুলো শিখুন।</p>
   </div>
 
-  <div class="card">
-    <h3>02. Ethical Hacking Introduction</h3>
-    <p>
-      Ethical Hacking-এর পরিচিতি,
-      অনুমতি নিয়ে নিরাপত্তা পরীক্ষা
-      এবং Responsible Hacking শেখো।
-    </p>
-    <p>Level: Beginner</p>
+  <input class="search" id="courseSearch"
+    type="search" placeholder="🔍 Search courses...">
+
+  <div class="grid" id="courseList">
+
+    <div class="card course-card">
+      <div class="icon">🛡️</div>
+      <h3>Cyber Security Basics</h3>
+      <p>Cyber Security-এর মৌলিক ধারণা ও নিরাপত্তার নিয়ম।</p>
+      <a href="courses.html#basic">Start Learning →</a>
+    </div>
+
+    <div class="card course-card">
+      <div class="icon">💻</div>
+      <h3>Ethical Hacking</h3>
+      <p>অনুমতি নিয়ে নিরাপত্তা পরীক্ষা করার প্রাথমিক শিক্ষা।</p>
+      <a href="courses.html#ethical">Start Learning →</a>
+    </div>
+
+    <div class="card course-card">
+      <div class="icon">🌐</div>
+      <h3>Networking Basics</h3>
+      <p>IP, DNS, Router এবং Network-এর ধারণা।</p>
+      <a href="courses.html#network">Start Learning →</a>
+    </div>
+
+    <div class="card course-card">
+      <div class="icon">🎣</div>
+      <h3>Phishing Awareness</h3>
+      <p>ভুয়া লিংক, Email ও Online Scam চিনতে শেখো।</p>
+      <a href="courses.html#phishing">Start Learning →</a>
+    </div>
+
+    <div class="card course-card">
+      <div class="icon">🔐</div>
+      <h3>Password Security</h3>
+      <p>Strong Password, 2FA এবং Account Safety।</p>
+      <a href="courses.html#password">Start Learning →</a>
+    </div>
+
+    <div class="card course-card">
+      <div class="icon">📱</div>
+      <h3>Mobile Security</h3>
+      <p>মোবাইল ও ব্যক্তিগত তথ্য নিরাপদ রাখার নিয়ম।</p>
+      <a href="courses.html#mobile">Start Learning →</a>
+    </div>
+
+    <div class="card course-card">
+      <div class="icon">🔎</div>
+      <h3>Web Security</h3>
+      <p>HTTPS, Browser Safety এবং Website Security।</p>
+      <a href="courses.html#web">Start Learning →</a>
+    </div>
+
+    <div class="card course-card">
+      <div class="icon">🚨</div>
+      <h3>Online Fraud Protection</h3>
+      <p>অনলাইন প্রতারণা ও আর্থিক Scam থেকে বাঁচা।</p>
+      <a href="courses.html#fraud">Start Learning →</a>
+    </div>
+
   </div>
 
-  <div class="card">
-    <h3>03. Computer Networking</h3>
-    <p>
-      IP Address, DNS, Router, Server,
-      TCP/IP এবং Internet-এর প্রাথমিক ধারণা নাও।
-    </p>
-    <p>Level: Beginner</p>
+  <div style="text-align:center;margin-top:20px">
+    <a href="courses.html" class="btn">VIEW ALL LESSONS →</a>
   </div>
-
-  <div class="card">
-    <h3>04. Phishing & Social Engineering</h3>
-    <p>
-      Fake Website, Scam Message,
-      Suspicious Link এবং Phishing চিনতে শেখো।
-    </p>
-    <p>Level: Beginner</p>
-  </div>
-
-  <div class="card">
-    <h3>05. Password & Account Security</h3>
-    <p>
-      Strong Password, Password Manager,
-      Two-Factor Authentication সম্পর্কে শেখো।
-    </p>
-    <p>Level: Beginner</p>
-  </div>
-
-  <div class="card">
-    <h3>06. Mobile & Device Security</h3>
-    <p>
-      Android, iPhone এবং Computer নিরাপদ রাখার
-      গুরুত্বপূর্ণ নিয়মগুলো শেখো।
-    </p>
-    <p>Level: Beginner</p>
-  </div>
-
-  <div class="card">
-    <h3>07. Web Security Fundamentals</h3>
-    <p>
-      HTTPS, Website Security,
-      Browser Safety এবং Secure Browsing শেখো।
-    </p>
-    <p>Level: Beginner</p>
-  </div>
-
-  <div class="card">
-    <h3>08. Online Fraud Protection</h3>
-    <p>
-      OTP Fraud, Fake Account, Financial Scam
-      এবং Online Fraud থেকে বাঁচতে শেখো।
-    </p>
-    <p>Level: Beginner</p>
-  </div>
-
 </section>
 
-<!-- LEARNING PATH -->
-<section id="path">
+<!-- TOOLS -->
+<section id="tools">
+  <div class="section-title">
+    <span class="tag">PRACTICE ZONE</span>
+    <h2>🧰 Cyber Security Tools</h2>
+    <p>শিক্ষামূলক অনুশীলনের জন্য কিছু ছোট টুল।</p>
+  </div>
 
-  <h2>🎯 Your Learning Journey</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="icon">🔐</div>
+      <h3>Password Checker</h3>
+      <p>নমুনা Password-এর শক্তি পরীক্ষা করো।</p>
+      <a href="#password">Open Tool →</a>
+    </div>
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3>Phishing Challenge</h3>
+      <p>সন্দেহজনক Message চিনতে অনুশীলন করো।</p>
+      <a href="#phishing">Play Challenge →</a>
+    </div>
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>Knowledge Quiz</h3>
+      <p>নিজের Cyber Security জ্ঞান যাচাই করো।</p>
+      <a href="#quiz">Start Quiz →</a>
+    </div>
+  </div>
+</section>
 
-  <div class="card">
-    <h3>STEP 01 — LEARN</h3>
-    <p>Cyber Security-এর মৌলিক বিষয়গুলো শেখো।</p>
+<!-- PASSWORD -->
+<section id="password">
+  <div class="section-title">
+    <h2>🔐 Password Strength Checker</h2>
+    <p>শুধু Sample Password ব্যবহার করো। আসল Password কখনো এখানে লিখবে না।</p>
   </div>
 
   <div class="card">
-    <h3>STEP 02 — UNDERSTAND</h3>
-    <p>নতুন বিষয়গুলো ভালোভাবে বুঝে নাও।</p>
+    <input type="text" id="pass"
+      placeholder="Enter a sample password"
+      autocomplete="off">
+    <button class="btn" onclick="checkPassword()">CHECK STRENGTH</button>
+    <p class="result" id="passResult"></p>
+  </div>
+</section>
+
+<!-- PHISHING -->
+<section id="phishing">
+  <div class="section-title">
+    <h2>🎣 Phishing Awareness Challenge</h2>
+    <p>সন্দেহজনক Message চিনতে পারো কি না পরীক্ষা করো।</p>
   </div>
 
   <div class="card">
-    <h3>STEP 03 — PRACTICE</h3>
-    <p>অনুমোদিত নিরাপদ পরিবেশে অনুশীলন করো।</p>
+    <span class="tag">SAMPLE MESSAGE</span>
+    <h3>⚠️ Urgent Account Alert!</h3>
+    <p>
+      "আপনার Account বন্ধ হয়ে যাবে।
+      এখনই অচেনা Link-এ ক্লিক করে Password দিন।"
+    </p>
+    <button class="btn" onclick="phishingAnswer(true)">THIS IS PHISHING</button>
+    <button class="btn secondary" onclick="phishingAnswer(false)">THIS IS SAFE</button>
+    <p class="result" id="phishingResult"></p>
   </div>
-
-  <div class="card">
-    <h3>STEP 04 — PROTECT</h3>
-    <p>নিজেকে এবং অন্যদের অনলাইন নিরাপত্তায় সাহায্য করো।</p>
-  </div>
-
 </section>
 
 <!-- QUIZ -->
 <section id="quiz">
-
-  <h2>🧠 Cyber Security Knowledge Test</h2>
-
-  <p id="question">Phishing কী?</p>
-
-  <button class="option" onclick="answer(0)">
-    A. অনলাইন প্রতারণা
-  </button>
-
-  <button class="option" onclick="answer(1)">
-    B. ছবি সম্পাদনা
-  </button>
-
-  <button class="option" onclick="answer(2)">
-    C. গান শোনা
-  </button>
-
-  <p class="result" id="quizResult"></p>
-
-  <p>
-    Your Score:
-    <span id="score">0</span>
-  </p>
-
-  <button onclick="nextQuestion()">
-    NEXT QUESTION →
-  </button>
-
-</section>
-
-<!-- PASSWORD CHECKER -->
-<section id="password">
-
-  <h2>🔐 Password Strength Checker</h2>
-
-  <p>
-    Try a sample password to understand password strength.
-    Never enter your real password here.
-  </p>
-
-  <input
-    type="text"
-    id="pass"
-    placeholder="Enter a sample password"
-    autocomplete="off"
-  >
-
-  <button onclick="checkPassword()">
-    CHECK STRENGTH
-  </button>
-
-  <p class="result" id="passResult"></p>
-
-</section>
-
-<!-- PHISHING GAME -->
-<section id="phishing">
-
-  <h2>🎯 Phishing Awareness Challenge</h2>
-
-  <p>
-    নিচের মেসেজটি ভালোভাবে পড়ো।
-    এটি কি Phishing Message?
-  </p>
-
-  <div class="card">
-
-    <h3>⚠️ Suspicious Message</h3>
-
-    <p>
-      "আপনার অ্যাকাউন্ট বন্ধ হয়ে যাবে!
-      এখনই অচেনা লিংকে ক্লিক করে
-      আপনার Password দিন।"
-    </p>
-
+  <div class="section-title">
+    <h2>🧠 Cyber Security Quiz</h2>
+    <p>প্রশ্নের সঠিক উত্তর নির্বাচন করো।</p>
   </div>
 
-  <button onclick="phishingAnswer(true)">
-    🚨 PHISHING
-  </button>
-
-  <button onclick="phishingAnswer(false)">
-    SAFE MESSAGE
-  </button>
-
-  <p class="result" id="phishingResult"></p>
-
+  <div class="card">
+    <h3 id="question">Phishing কী?</h3>
+    <button class="option" onclick="answer(0)">অনলাইন প্রতারণা</button>
+    <button class="option" onclick="answer(1)">ছবি সম্পাদনা</button>
+    <button class="option" onclick="answer(2)">গান শোনা</button>
+    <p class="result" id="quizResult"></p>
+    <p>Score: <strong id="score">0</strong></p>
+    <button class="btn" onclick="nextQuestion()">NEXT QUESTION →</button>
+  </div>
 </section>
 
-<!-- CYBER SAFETY -->
-<section id="safety">
-
-  <h2>🛡️ Essential Cyber Safety Rules</h2>
-
-  <div class="card">
-
-    <ul>
-      <li>কাউকে নিজের OTP দেবে না।</li>
-      <li>প্রতিটি অ্যাকাউন্টে আলাদা Password ব্যবহার করবে।</li>
-      <li>Two-Factor Authentication চালু রাখবে।</li>
-      <li>অপরিচিত লিংকে ক্লিক করবে না।</li>
-      <li>অজানা ফাইল ডাউনলোড করবে না।</li>
-      <li>Software ও Apps আপডেট রাখবে।</li>
-      <li>Public Wi-Fi ব্যবহারে সতর্ক থাকবে।</li>
-      <li>অনুমতি ছাড়া অন্যের সিস্টেম পরীক্ষা করবে না।</li>
-    </ul>
-
+<!-- DAILY TIP -->
+<section id="tips">
+  <div class="section-title">
+    <span class="tag">STAY ALERT</span>
+    <h2>💡 Daily Cyber Safety Tips</h2>
   </div>
 
+  <div class="card tip">
+    <h3>আজকের নিরাপত্তা টিপস</h3>
+    <p id="dailyTip">কখনো কাউকে নিজের OTP বা PIN দেবে না।</p>
+    <button class="btn secondary" onclick="newTip()">ANOTHER TIP</button>
+  </div>
 </section>
 
-<!-- ETHICAL PRINCIPLES -->
-<section id="ethics">
-
-  <h2>⚖️ Our Ethical Principles</h2>
-
-  <div class="card">
-
-    <p>
-      Cyber Security শেখার পাশাপাশি দায়িত্বশীল
-      আচরণ করাও জরুরি।
-    </p>
-
-    <ul>
-      <li>Always get permission before security testing.</li>
-      <li>Respect privacy and personal information.</li>
-      <li>Never access systems without authorization.</li>
-      <li>Use your knowledge to help and protect people.</li>
-    </ul>
-
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-title">
+    <h2>❓ Frequently Asked Questions</h2>
   </div>
 
+  <div class="card">
+    <details>
+      <summary>এই Academy কার জন্য?</summary>
+      <p>যারা Beginner থেকে Cyber Security শিখতে চায় তাদের জন্য।</p>
+    </details>
+    <hr>
+    <details>
+      <summary>কোর্সগুলো কীভাবে পড়ব?</summary>
+      <p>Courses পেজে গিয়ে যেকোনো কোর্স নির্বাচন করে Lesson পড়তে পারবে।</p>
+    </details>
+    <hr>
+    <details>
+      <summary>Ethical Hacking কি বৈধ?</summary>
+      <p>মালিকের অনুমতি নিয়ে নির্ধারিত সীমার মধ্যে নিরাপত্তা পরীক্ষা করাই Ethical Hacking।</p>
+    </details>
+    <hr>
+    <details>
+      <summary>কোর্স শেষ করলে সার্টিফিকেট পাব?</summary>
+      <p>সার্টিফিকেট সুবিধা এখনো চালু হয়নি। ভবিষ্যতে যোগ করা যেতে পারে।</p>
+    </details>
+  </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact">
-
-  <h2>📩 Contact & Academy Information</h2>
-
-  <div class="card">
-
-    <h3>IMRAN CYBER ACADEMY</h3>
-
-    <p>Founder: Imran</p>
-
-    <p>Platform: Cyber Security Education</p>
-
-    <p>Language: Bangla & English</p>
-
-    <p>Mission: Education For Everyone</p>
-
+  <div class="section-title">
+    <h2>📩 Contact Academy</h2>
+    <p>আমাদের সঙ্গে যোগাযোগ করতে নিচের তথ্য ব্যবহার করো।</p>
   </div>
 
-  <p>
-    Learn responsibly. Stay curious.
-    Keep the digital world safe.
-  </p>
-
+  <div class="card">
+    <h3>💎 IMRAN CYBER ACADEMY</h3>
+    <p>Founder: Imran</p>
+    <p>Education: Cyber Security</p>
+    <p>Language: Bangla & English</p>
+    <p>Mission: Education For Everyone</p>
+    <p class="small">নিজের আসল Email ও Social Media Link এখানে যোগ করবে।</p>
+  </div>
 </section>
 
 </main>
 
-<!-- FOOTER -->
 <footer>
-
-  <h3>💎 IMRAN CYBER ACADEMY</h3>
-
-  <p>THINK DIGITAL. STAY SECURE.</p>
-
-  <p>Learn • Practice • Protect</p>
-
+  <h2>💎 IMRAN CYBER ACADEMY</h2>
+  <p>LEARN • SECURE • PROTECT</p>
   <p>Founder: Imran</p>
-
   <p>© 2026 IMRAN CYBER ACADEMY</p>
-
-  <p>Made for Cyber Security Education 💙</p>
-
+  <p class="small">Educational Platform | Learn Cyber Security Responsibly</p>
+  <a href="#home">Back to Top ↑</a>
 </footer>
 
-<!-- JAVASCRIPT -->
 <script src="script.js"></script>
+
+<script>
+/* COURSE SEARCH */
+const searchBox = document.getElementById("courseSearch");
+
+if(searchBox){
+  searchBox.addEventListener("input", function(){
+    const value = this.value.toLowerCase();
+
+    document.querySelectorAll(".course-card").forEach(card=>{
+      card.style.display =
+        card.innerText.toLowerCase().includes(value) ? "" : "none";
+    });
+  });
+}
+
+/* DAILY TIPS */
+const tips = [
+  "কখনো কাউকে নিজের OTP বা PIN দেবে না।",
+  "প্রতিটি Account-এ আলাদা Password ব্যবহার করো।",
+  "অপরিচিত Link-এ ক্লিক করার আগে যাচাই করো।",
+  "Two-Factor Authentication চালু রাখো।",
+  "অজানা Source থেকে App Download করো না।",
+  "নিজের Device নিয়মিত Update রাখো।",
+  "Public Wi-Fi-তে সংবেদনশীল কাজ করার সময় সতর্ক থাকো।",
+  "অনুমতি ছাড়া অন্যের Account বা System পরীক্ষা করবে না।"
+];
+
+function newTip(){
+  const tip = document.getElementById("dailyTip");
+  if(!tip) return;
+
+  const current = tip.textContent;
+  let next;
+
+  do{
+    next = tips[Math.floor(Math.random()*tips.length)];
+  }while(next === current && tips.length > 1);
+
+  tip.textContent = next;
+}
+</script>
 
 </body>
 </html>
