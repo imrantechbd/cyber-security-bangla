@@ -2,10 +2,14 @@
 import json
 import re
 import os
+import html
+import difflib
 import urllib.request
 import xml.etree.ElementTree as ET
+
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
+
 
 FEEDS = [
     (
@@ -36,14 +40,20 @@ FEEDS = [
 ]
 
 
-def clean(text, limit=1000):
-    text = re.sub(r"<[^>]+>", " ", text or "")
-    return re.sub(r"\s+", " ", text).strip()[:limit]
+def clean(value, limit=1500):
+    value = html.unescape(value or "")
+    value = re.sub(r"<[^>]*>", " ", value)
+    value = re.sub(r"\s+", " ", value)
+    return value.strip()[:limit]
 
 
 def get_text(item, tag):
     node = item.find(tag)
-    return node.text.strip() if node is not None and node.text else ""
+
+    if node is None:
+        return ""
+
+    return "".join(node.itertext()).strip()
 
 
 def detect_category(title, description, feed_category):
@@ -53,13 +63,16 @@ def detect_category(title, description, feed_category):
     text = (title + " " + description).lower()
 
     if re.search(
-        r"\bcve-\d{4}-\d+\b|vulnerability|zero.day|security patch|"
-        r"software flaw|critical flaw|exploit",
+        r"\bcve-\d{4}-\d+\b|vulnerability|zero.day|"
+        r"security patch|software flaw|critical flaw|exploit",
         text
     ):
         return "vulnerability"
 
-    if re.search(r"\bbangladesh\b|\bdhaka\b", text):
+    if re.search(
+        r"\bbangladesh\b|\bbangladeshi\b|\bdhaka\b",
+        text
+    ):
         return "bangladesh"
 
     return "security"
@@ -89,7 +102,16 @@ def parse_feed(feed_name, url, feed_category):
 
     for item in entries:
         title = get_text(item, "title")
+
         link = get_text(item, "link")
+
+        if not link:
+            atom_link = item.find(
+                "{http://www.w3.org/2005/Atom}link"
+            )
+
+            if atom_link is not None:
+                link = atom_link.attrib.get("href", "")
 
         date = (
             get_text(item, "pubDate")
@@ -104,16 +126,26 @@ def parse_feed(feed_name, url, feed_category):
 
         publisher = get_text(item, "source")
 
-        if not link:
-            atom_link = item.find(
-                "{http://www.w3.org/2005/Atom}link"
-            )
-
-            if atom_link is not None:
-                link = atom_link.attrib.get("href", "")
-
-        if not publisher:
+        # Direct publisher feeds have a known publisher.
+        # Google News feed labels are NOT publishers.
+        if not publisher and feed_name in (
+            "The Hacker News",
+            "BleepingComputer"
+        ):
             publisher = feed_name
+
+        if (
+            title
+            and link.startswith("https://")
+            and publisher != feed_name
+        ):
+            source_node = item.find("source")
+
+            if source_node is not None:
+                source_url = source_node.attrib.get("url", "")
+
+                if source_url and not source_url.startswith("https://"):
+                    publisher = ""
 
         if title and link.startswith("https://"):
             results.append({
@@ -157,6 +189,45 @@ def timestamp(item):
             return 0
 
 
+def normalize_title(title):
+    title = html.unescape(title or "").lower()
+
+    title = re.sub(r"&nbsp;|&#160;", " ", title)
+
+    title = re.sub(r"\s+-\s+[^-]{2,80}$", "", title)
+
+    title = re.sub(r"[^a-z0-9\u0980-\u09ff]+", " ", title)
+
+    return " ".join(title.split())
+
+
+def is_duplicate(item, existing):
+    if item["link"] == existing["link"]:
+        return True
+
+    first = normalize_title(item["title"])
+    second = normalize_title(existing["title"])
+
+    if len(first) < 25 or len(second) < 25:
+        return False
+
+    similarity = difflib.SequenceMatcher(
+        None,
+        first,
+        second
+    ).ratio()
+
+    first_words = set(first.split())
+    second_words = set(second.split())
+
+    overlap = len(first_words & second_words) / max(
+        1,
+        len(first_words | second_words)
+    )
+
+    return similarity >= 0.90 or overlap >= 0.88
+
+
 news = []
 errors = []
 
@@ -169,24 +240,36 @@ for feed_name, url, feed_category in FEEDS:
         )
 
         news.extend(articles)
+
         print("Fetched:", feed_name, len(articles))
 
     except Exception as error:
         errors.append(feed_name + ": " + str(error))
+
         print("Feed failed:", feed_name, error)
 
 
-# Remove duplicate links
-unique = {}
-
-for item in news:
-    unique[item["link"]] = item
-
-news = sorted(
-    unique.values(),
+# Sort newest first before removing duplicates.
+news.sort(
     key=timestamp,
     reverse=True
-)[:60]
+)
+
+
+# Remove duplicate URLs and near-identical headlines.
+unique_news = []
+
+for item in news:
+    duplicate = any(
+        is_duplicate(item, old)
+        for old in unique_news
+    )
+
+    if not duplicate:
+        unique_news.append(item)
+
+
+news = unique_news[:60]
 
 
 if not news:
@@ -197,6 +280,7 @@ if not news:
 
 os.makedirs("data", exist_ok=True)
 
+
 payload = {
     "academy": "IMRAN CYBER ACADEMY",
     "updated": datetime.now(timezone.utc).isoformat(),
@@ -206,12 +290,20 @@ payload = {
 }
 
 
-# Write safely
 temporary_file = "data/cyber-news.tmp"
 
 with open(temporary_file, "w", encoding="utf-8") as file:
-    json.dump(payload, file, ensure_ascii=False, indent=2)
+    json.dump(
+        payload,
+        file,
+        ensure_ascii=False,
+        indent=2
+    )
 
-os.replace(temporary_file, "data/cyber-news.json")
+os.replace(
+    temporary_file,
+    "data/cyber-news.json"
+)
 
-print("Successfully saved", len(news), "news articles.")
+
+print("Successfully saved", len(news), "unique news articles.")
