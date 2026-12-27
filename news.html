@@ -5,11 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#050816">
-<meta name="description" content="বাংলাদেশ ও বিশ্বের Cyber Security News, Vulnerability Updates এবং Security Awareness।">
+<meta name="description" content="বাংলাদেশ ও বিশ্বের সর্বশেষ Cyber Security News, Vulnerability Updates এবং Security Awareness।">
+
 <title>Cyber News | IMRAN CYBER ACADEMY</title>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+
 :root{
  --bg:#050816;
  --panel:#101b32;
@@ -17,44 +19,61 @@
  --muted:#aebed4;
  --border:#263f61;
 }
+
 body{
  background:var(--bg);
  color:#eaf6ff;
  font-family:Arial,sans-serif;
  min-height:100vh;
 }
+
 header{
  text-align:center;
  padding:55px 15px;
  background:radial-gradient(circle at top,#123b65,#10152d 60%,#050816);
  border-bottom:1px solid #164e75;
 }
+
 .logo{
  color:var(--cyan);
  font-size:13px;
  letter-spacing:5px;
 }
+
 h1{
  font-size:clamp(30px,7vw,52px);
  color:var(--cyan);
  margin:18px 0;
  text-shadow:0 0 25px #00cfff;
 }
-header p{color:#b8c9df;line-height:1.7}
+
+header p{
+ color:#b8c9df;
+ line-height:1.7;
+}
+
 nav{
  text-align:center;
  padding:16px;
  background:#0a1225;
  border-bottom:1px solid #203858;
 }
+
 nav a{
  color:var(--cyan);
  text-decoration:none;
  margin:8px;
  font-size:14px;
 }
+
 nav a:hover{text-decoration:underline}
-main{max-width:1150px;margin:auto;padding:28px 16px}
+
+main{
+ max-width:1150px;
+ margin:auto;
+ padding:28px 16px;
+}
+
 .top{
  display:flex;
  justify-content:space-between;
@@ -62,8 +81,15 @@ main{max-width:1150px;margin:auto;padding:28px 16px}
  gap:15px;
  flex-wrap:wrap;
 }
+
 h2{color:var(--cyan)}
-#status{font-size:12px;color:#9eb3ce;margin-top:7px}
+
+#status{
+ font-size:12px;
+ color:#9eb3ce;
+ margin-top:7px;
+}
+
 button{
  border:1px solid var(--cyan);
  background:linear-gradient(120deg,#087fa5,#6545ba);
@@ -73,18 +99,35 @@ button{
  cursor:pointer;
  font-weight:bold;
 }
-button:disabled{opacity:.6;cursor:wait}
-.filters{display:flex;gap:9px;flex-wrap:wrap;margin:25px 0}
-.filters button{background:#111e38;border-color:var(--border)}
+
+button:disabled{
+ opacity:.6;
+ cursor:wait;
+}
+
+.filters{
+ display:flex;
+ gap:9px;
+ flex-wrap:wrap;
+ margin:25px 0;
+}
+
+.filters button{
+ background:#111e38;
+ border-color:var(--border);
+}
+
 .filters button.active{
  background:linear-gradient(120deg,#087fa5,#6545ba);
  border-color:var(--cyan);
 }
+
 .grid{
  display:grid;
  grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));
  gap:18px;
 }
+
 .card{
  background:linear-gradient(145deg,#101b32,#15142d);
  border:1px solid var(--border);
@@ -94,11 +137,13 @@ button:disabled{opacity:.6;cursor:wait}
  transition:.25s;
  overflow-wrap:anywhere;
 }
+
 .card:hover{
  transform:translateY(-4px);
  border-color:var(--cyan);
  box-shadow:0 0 20px #00cfff25;
 }
+
 .tag{
  display:inline-block;
  color:var(--cyan);
@@ -108,9 +153,27 @@ button:disabled{opacity:.6;cursor:wait}
  font-size:10px;
  letter-spacing:1px;
 }
-.card h3{color:#d9f6ff;margin:15px 0;font-size:19px;line-height:1.5}
-.card p{color:var(--muted);font-size:14px;line-height:1.8}
-.meta{color:#91a9c7;font-size:11px;margin-top:15px;line-height:1.8}
+
+.card h3{
+ color:#d9f6ff;
+ margin:15px 0;
+ font-size:19px;
+ line-height:1.5;
+}
+
+.card p{
+ color:var(--muted);
+ font-size:14px;
+ line-height:1.8;
+}
+
+.meta{
+ color:#91a9c7;
+ font-size:11px;
+ margin-top:15px;
+ line-height:1.9;
+}
+
 .card a{
  display:inline-block;
  margin-top:17px;
@@ -119,7 +182,9 @@ button:disabled{opacity:.6;cursor:wait}
  font-weight:bold;
  font-size:13px;
 }
+
 .card a:hover{text-decoration:underline}
+
 .empty{
  text-align:center;
  padding:45px 10px;
@@ -129,6 +194,7 @@ button:disabled{opacity:.6;cursor:wait}
  border:1px solid var(--border);
  border-radius:14px;
 }
+
 .notice{
  margin-top:30px;
  padding:18px;
@@ -139,7 +205,11 @@ button:disabled{opacity:.6;cursor:wait}
  font-size:12px;
  line-height:1.9;
 }
+
 .notice strong{color:var(--cyan)}
+
+.notice p{margin-top:8px}
+
 footer{
  text-align:center;
  padding:35px 15px;
@@ -148,12 +218,17 @@ footer{
  margin-top:45px;
  line-height:2;
 }
+
 footer strong{color:var(--cyan)}
+
 @media(max-width:500px){
  header{padding:42px 12px}
  main{padding:22px 12px}
  .top button{width:100%}
- .filters button{font-size:12px;padding:9px 12px}
+ .filters button{
+  font-size:12px;
+  padding:9px 12px;
+ }
 }
 </style>
 </head>
@@ -171,6 +246,7 @@ footer strong{color:var(--cyan)}
  <a href="courses.html">Courses</a>
  <a href="news.html">Cyber News</a>
  <a href="universe.html">Intelligence</a>
+ <a href="career.html">Career</a>
  <a href="legal.html">Legal</a>
 </nav>
 
@@ -181,7 +257,10 @@ footer strong{color:var(--cyan)}
    <h2>Latest Cyber Intelligence</h2>
    <div id="status" aria-live="polite">News loading...</div>
   </div>
-  <button id="refresh" type="button">↻ Refresh News</button>
+
+  <button id="refresh" type="button">
+   ↻ Refresh News
+  </button>
  </div>
 
  <div class="filters" aria-label="News categories">
@@ -197,17 +276,25 @@ footer strong{color:var(--cyan)}
 
  <section class="notice">
   <strong>NEWS SOURCE & COPYRIGHT NOTICE</strong>
+
   <p>
-   এই ওয়েবসাইটে প্রদর্শিত সংবাদ বিভিন্ন RSS Feed ও
-   তৃতীয় পক্ষের প্রকাশিত উৎস থেকে সংগৃহীত।
-   প্রতিটি সংবাদের মূল প্রকাশক, শিরোনাম ও মূল লিংক
-   যথাসম্ভব সংরক্ষণ করা হয়।
+   এই ওয়েবসাইটে প্রদর্শিত সংবাদ বিভিন্ন RSS Feed
+   এবং তৃতীয় পক্ষের প্রকাশিত উৎস থেকে সংগৃহীত।
+   প্রকৃত প্রকাশকের নাম পাওয়া গেলে তা আলাদাভাবে দেখানো হয়।
   </p>
+
+  <p>
+   Publisher এবং Source Feed এক বিষয় নয়।
+   কোনো সংবাদে প্রকৃত প্রকাশকের নাম পাওয়া না গেলে
+   Publisher unavailable দেখানো হবে।
+  </p>
+
   <p>
    সংবাদ, ছবি, ট্রেডমার্ক ও মূল কনটেন্টের অধিকার
-   সংশ্লিষ্ট প্রকাশক বা মালিকের। IMRAN CYBER ACADEMY
-   এসব সংবাদ প্রকাশকের মালিকানা দাবি করে না।
+   সংশ্লিষ্ট প্রকাশক বা মালিকের।
+   IMRAN CYBER ACADEMY এসবের মালিকানা দাবি করে না।
   </p>
+
   <p>
    সম্পূর্ণ ও সর্বশেষ তথ্যের জন্য মূল প্রকাশকের
    ওয়েবসাইট দেখুন। এই পেজটি স্বাধীন শিক্ষামূলক
@@ -235,72 +322,102 @@ const refresh = document.getElementById("refresh");
 
 let news = [];
 let filter = "all";
+let loading = false;
 
 document.getElementById("year").textContent =
  new Date().getFullYear();
 
+
 /* Category detection */
-function category(item) {
+
+function category(item){
+
+ const explicit = String(item.category || "").toLowerCase();
+
+ if(
+  ["bangladesh","vulnerability","security"].includes(explicit)
+ ){
+  return explicit;
+ }
+
  const text = (
   String(item.title || "") + " " +
-  String(item.description || "")
+  String(item.description || "") + " " +
+  String(item.sourceFeed || "") + " " +
+  String(item.source || "")
  ).toLowerCase();
 
- if (/bangladesh|dhaka/.test(text)) {
+ if(/bangladesh cyber news/.test(text)){
   return "bangladesh";
  }
 
- if (/cve-|vulnerability|zero.day|patch|exploit/.test(text)) {
+ if(
+  /cve-\d{4}-\d+|vulnerability|zero.day|patch|exploit/.test(text)
+ ){
   return "vulnerability";
+ }
+
+ if(/bangladesh|dhaka/.test(text)){
+  return "bangladesh";
  }
 
  return "security";
 }
 
-/* Safe date formatting */
-function dateFormat(value) {
- if (!value) return "Date unavailable";
 
- const d = new Date(value);
+/* Date formatting */
 
- if (isNaN(d.getTime())) {
+function dateFormat(value){
+
+ if(!value) return "Date unavailable";
+
+ const date = new Date(value);
+
+ if(isNaN(date.getTime())){
   return "Date unavailable";
  }
 
- return d.toLocaleString("en-GB", {
-  dateStyle: "medium",
-  timeStyle: "short",
-  timeZone: "Asia/Dhaka"
+ return date.toLocaleString("en-GB",{
+  dateStyle:"medium",
+  timeStyle:"short",
+  timeZone:"Asia/Dhaka"
  });
 }
 
-/* Only accept valid HTTPS news URLs */
-function safeNewsURL(value) {
- if (typeof value !== "string" || !value.trim()) {
+
+/* Validate HTTPS URLs */
+
+function safeNewsURL(value){
+
+ if(typeof value !== "string" || !value.trim()){
   return null;
  }
 
- try {
+ try{
   const url = new URL(value);
 
-  if (
+  if(
    url.protocol !== "https:" ||
    !url.hostname ||
    url.username ||
    url.password
-  ) {
+  ){
    return null;
   }
 
   return url.href;
- } catch {
+
+ }catch{
   return null;
  }
 }
 
+
 /* Validate news records */
-function validateNews(items) {
- if (!Array.isArray(items)) return [];
+
+function validateNews(items){
+
+ if(!Array.isArray(items)) return [];
 
  return items
   .filter(item =>
@@ -309,81 +426,146 @@ function validateNews(items) {
    !Array.isArray(item)
   )
   .map(item => {
+
    const safeLink = safeNewsURL(item.link);
 
-   if (!safeLink) return null;
+   if(!safeLink) return null;
 
    return {
-    title: String(item.title || "Cyber Security Update").slice(0, 500),
-    description: String(item.description || "").slice(0, 3000),
-    source: String(item.source || "Original Publisher").slice(0, 150),
-    date: item.date || "",
-    link: safeLink
+    title:String(item.title || "Cyber Security Update").slice(0,500),
+
+    description:String(item.description || "").slice(0,3000),
+
+    publisher:String(
+     item.publisher ||
+     (item.sourceFeed ? item.source : "") ||
+     "Publisher unavailable"
+    ).slice(0,150),
+
+    sourceFeed:String(
+     item.sourceFeed ||
+     item.source ||
+     "External RSS Feed"
+    ).slice(0,150),
+
+    category:String(item.category || "").toLowerCase(),
+
+    date:item.date || "",
+
+    link:safeLink
    };
   })
   .filter(Boolean);
 }
 
-/* Render news cards safely */
-function render() {
+
+/* Create element safely */
+
+function createElement(tag,className,text){
+
+ const element = document.createElement(tag);
+
+ if(className){
+  element.className = className;
+ }
+
+ if(text !== undefined){
+  element.textContent = text;
+ }
+
+ return element;
+}
+
+
+/* Render news */
+
+function render(){
+
  list.replaceChildren();
 
  const filtered = news.filter(item =>
   filter === "all" || category(item) === filter
  );
 
- if (!filtered.length) {
-  const empty = document.createElement("div");
-  empty.className = "empty";
-  empty.textContent = "এই বিভাগে কোনো খবর পাওয়া যায়নি।";
+ if(!filtered.length){
+
+  const empty = createElement(
+   "div",
+   "empty",
+   "এই বিভাগে কোনো খবর পাওয়া যায়নি।"
+  );
+
   list.append(empty);
   return;
  }
 
  filtered.forEach(item => {
-  const card = document.createElement("article");
-  card.className = "card";
 
-  const tag = document.createElement("span");
-  tag.className = "tag";
-  tag.textContent = category(item).toUpperCase();
+  const card = createElement("article","card");
 
-  const title = document.createElement("h3");
-  title.textContent = item.title;
+  const tag = createElement(
+   "span",
+   "tag",
+   category(item).toUpperCase()
+  );
 
-  const desc = document.createElement("p");
-  desc.textContent = item.description || "মূল খবরটি পড়তে নিচের লিংকে যাও।";
+  const title = createElement(
+   "h3",
+   "",
+   item.title
+  );
 
-  const meta = document.createElement("div");
-  meta.className = "meta";
-  meta.textContent =
-   "Publisher: " + item.source +
-   " • " + dateFormat(item.date);
+  const desc = createElement(
+   "p",
+   "",
+   item.description || "মূল খবরটি পড়তে নিচের লিংকে যাও।"
+  );
 
-  const link = document.createElement("a");
+  const meta = createElement(
+   "div",
+   "meta",
+   "Publisher: " + item.publisher +
+   " • Feed: " + item.sourceFeed +
+   " • " + dateFormat(item.date)
+  );
+
+  const link = createElement(
+   "a",
+   "",
+   "READ ORIGINAL NEWS →"
+  );
+
   link.href = item.link;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
-  link.textContent = "READ ORIGINAL NEWS →";
 
-  card.append(tag, title, desc, meta, link);
+  card.append(tag,title,desc,meta,link);
+
   list.append(card);
  });
 }
 
-/* Load news JSON */
-async function loadNews() {
+
+/* Load news */
+
+async function loadNews(){
+
+ if(loading) return;
+
+ loading = true;
  refresh.disabled = true;
  refresh.textContent = "Loading...";
+
  statusBox.textContent = "Checking latest news...";
 
- try {
+ try{
+
   const response = await fetch(
    DATA_URL + "?t=" + Date.now(),
-   { cache: "no-store" }
+   {cache:"no-store"}
   );
 
-  if (!response.ok) {
+  if(!response.ok){
    throw new Error("News data unavailable");
   }
 
@@ -397,51 +579,68 @@ async function loadNews() {
 
   render();
 
-  if (!news.length) {
+  if(!news.length){
    statusBox.textContent =
     "No valid HTTPS news links available.";
   }
 
- } catch (error) {
+ }catch(error){
+
   list.replaceChildren();
 
-  const empty = document.createElement("div");
-  empty.className = "empty";
-  empty.textContent =
-   "News data পাওয়া যাচ্ছে না। পরে আবার চেষ্টা করো।";
+  const empty = createElement(
+   "div",
+   "empty",
+   "News data পাওয়া যাচ্ছে না। পরে আবার চেষ্টা করো।"
+  );
 
   list.append(empty);
 
   statusBox.textContent =
    "Unable to load news. Please try again.";
 
- } finally {
+ }finally{
+
+  loading = false;
   refresh.disabled = false;
   refresh.textContent = "↻ Refresh News";
  }
 }
 
-/* Category buttons */
-document.querySelectorAll("[data-filter]").forEach(btn => {
- btn.addEventListener("click", () => {
-  document.querySelectorAll("[data-filter]").forEach(b => {
-   b.classList.remove("active");
+
+/* Category filters */
+
+document.querySelectorAll("[data-filter]").forEach(button => {
+
+ button.addEventListener("click",()=>{
+
+  document.querySelectorAll("[data-filter]").forEach(item=>{
+   item.classList.remove("active");
   });
 
-  btn.classList.add("active");
-  filter = btn.dataset.filter;
+  button.classList.add("active");
+
+  filter = button.dataset.filter;
+
   render();
  });
 });
 
-/* Refresh */
-refresh.addEventListener("click", loadNews);
 
-/* Initial load */
+/* Refresh button */
+
+refresh.addEventListener("click",loadNews);
+
+
+/* First load */
+
 loadNews();
 
+
 /* Automatic refresh every 5 minutes */
-setInterval(loadNews, 300000);
+
+setInterval(loadNews,300000);
+
 </script>
 
 </body>
