@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050816">
+<title>Cyber News | IMRAN CYBER ACADEMY</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ background:#050816;
+ color:#eaf6ff;
+ font-family:Arial,sans-serif;
+ min-height:100vh;
+}
+header{
+ text-align:center;
+ padding:55px 15px;
+ background:radial-gradient(circle at top,#123b65,#10152d 60%,#050816);
+ border-bottom:1px solid #164e75;
+}
+.logo{
+ color:#55e7ff;
+ font-size:13px;
+ letter-spacing:5px;
+}
+h1{
+ font-size:clamp(30px,7vw,52px);
+ color:#55e7ff;
+ margin:18px 0;
+ text-shadow:0 0 25px #00cfff;
+}
+header p{color:#b8c9df}
+nav{
+ text-align:center;
+ padding:16px;
+ background:#0a1225;
+ border-bottom:1px solid #203858;
+}
+nav a{
+ color:#55e7ff;
+ text-decoration:none;
+ margin:8px;
+ font-size:14px;
+}
+main{max-width:1100px;margin:auto;padding:25px 16px}
+.top{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:15px;
+ flex-wrap:wrap;
+}
+h2{color:#55e7ff}
+#status{font-size:12px;color:#9eb3ce;margin-top:6px}
+button{
+ border:1px solid #55e7ff;
+ background:linear-gradient(120deg,#087fa5,#6545ba);
+ color:white;
+ padding:11px 17px;
+ border-radius:9px;
+ cursor:pointer;
+ font-weight:bold;
+}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:25px 0}
+.filters button{background:#111e38;border-color:#263e61}
+.filters button.active{background:linear-gradient(120deg,#087fa5,#6545ba)}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));
+ gap:18px;
+}
+.card{
+ background:linear-gradient(145deg,#101b32,#15142d);
+ border:1px solid #263f61;
+ border-radius:15px;
+ padding:22px;
+ box-shadow:0 10px 30px #0005;
+ transition:.3s;
+}
+.card:hover{
+ transform:translateY(-5px);
+ border-color:#55e7ff;
+ box-shadow:0 0 20px #00cfff25;
+}
+.tag{
+ display:inline-block;
+ color:#55e7ff;
+ border:1px solid #23618b;
+ padding:4px 10px;
+ border-radius:30px;
+ font-size:10px;
+ letter-spacing:1px;
+}
+.card h3{color:#d9f6ff;margin:15px 0;font-size:19px}
+.card p{color:#aebed4;font-size:14px;line-height:1.7}
+.meta{color:#7f9bbd;font-size:11px;margin-top:15px}
+.card a{
+ display:inline-block;
+ margin-top:17px;
+ color:#55e7ff;
+ text-decoration:none;
+ font-weight:bold;
+}
+.empty{
+ text-align:center;
+ padding:45px 10px;
+ color:#9eb3ce;
+ grid-column:1/-1;
+}
+footer{
+ text-align:center;
+ padding:35px 15px;
+ border-top:1px solid #203858;
+ color:#829bb8;
+ margin-top:45px;
+}
+footer strong{color:#55e7ff}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">IMRAN TECH BD PRESENTS</div>
+<h1>📰 CYBER NEWS</h1>
+<p>বাংলাদেশ ও বিশ্বের সর্বশেষ Cyber Security Updates</p>
+</header>
+
+<nav>
+<a href="index.html">⌂ Home</a>
+<a href="courses.html">Courses</a>
+<a href="news.html">Cyber News</a>
+</nav>
+
+<main>
+<div class="top">
+<div>
+<h2>Latest Intelligence</h2>
+<div id="status">News loading...</div>
+</div>
+<button id="refresh">↻ Refresh News</button>
+</div>
+
+<div class="filters">
+<button class="active" data-filter="all">All News</button>
+<button data-filter="security">Security</button>
+<button data-filter="vulnerability">Vulnerability</button>
+<button data-filter="bangladesh">Bangladesh</button>
+</div>
+
+<div class="grid" id="newsList">
+<div class="empty">Loading Cyber News...</div>
+</div>
+</main>
+
+<footer>
+<strong>IMRAN CYBER ACADEMY</strong>
+<p>LEARN • SECURE • PROTECT</p>
+<p>Stay Aware. Stay Secure.</p>
+</footer>
+
+<script>
+const DATA_URL="data/cyber-news.json";
+const list=document.getElementById("newsList");
+const statusBox=document.getElementById("status");
+const refresh=document.getElementById("refresh");
+
+let news=[];
+let filter="all";
+
+function category(item){
+ const text=(item.title+" "+item.description).toLowerCase();
+ if(/bangladesh|dhaka/.test(text))return "bangladesh";
+ if(/cve-|vulnerability|zero.day|patch|exploit/.test(text))return "vulnerability";
+ return "security";
+}
+
+function dateFormat(value){
+ const d=new Date(value);
+ if(isNaN(d.getTime()))return "Date unavailable";
+ return d.toLocaleString("en-GB",{
+  dateStyle:"medium",
+  timeStyle:"short",
+  timeZone:"Asia/Dhaka"
+ });
+}
+
+function render(){
+ list.replaceChildren();
+
+ const filtered=news.filter(item=>
+  filter==="all"||category(item)===filter
+ );
+
+ if(!filtered.length){
+  const empty=document.createElement("div");
+  empty.className="empty";
+  empty.textContent="এই বিভাগে কোনো খবর পাওয়া যায়নি।";
+  list.append(empty);
+  return;
+ }
+
+ filtered.forEach(item=>{
+  const card=document.createElement("article");
+  card.className="card";
+
+  const tag=document.createElement("span");
+  tag.className="tag";
+  tag.textContent=category(item).toUpperCase();
+
+  const title=document.createElement("h3");
+  title.textContent=item.title||"Cyber Security Update";
+
+  const desc=document.createElement("p");
+  desc.textContent=item.description||"মূল খবরটি পড়তে নিচের লিংকে যাও।";
+
+  const meta=document.createElement("div");
+  meta.className="meta";
+  meta.textContent=(item.source||"News Source")+" • "+dateFormat(item.date);
+
+  const link=document.createElement("a");
+  link.href=item.link;
+  link.target="_blank";
+  link.rel="noopener noreferrer";
+  link.textContent="READ FULL NEWS →";
+
+  card.append(tag,title,desc,meta,link);
+  list.append(card);
+ });
+}
+
+async function loadNews(){
+ refresh.disabled=true;
+ refresh.textContent="Loading...";
+ statusBox.textContent="Checking latest news...";
+
+ try{
+  const response=await fetch(DATA_URL+"?t="+Date.now(),{
+   cache:"no-store"
+  });
+  if(!response.ok)throw new Error("News data unavailable");
+
+  const data=await response.json();
+  news=Array.isArray(data.news)?data.news:[];
+
+  statusBox.textContent=
+   "Last update: "+dateFormat(data.updated)+" • "+news.length+" Reports";
+
+  render();
+ }catch(error){
+  list.replaceChildren();
+  const empty=document.createElement("div");
+  empty.className="empty";
+  empty.textContent="News এখনো তৈরি হয়নি। GitHub Actions চালু করো।";
+  list.append(empty);
+  statusBox.textContent="Waiting for automatic news update.";
+ }finally{
+  refresh.disabled=false;
+  refresh.textContent="↻ Refresh News";
+ }
+}
+
+document.querySelectorAll("[data-filter]").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  document.querySelectorAll("[data-filter]").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+  filter=btn.dataset.filter;
+  render();
+ });
+});
+
+refresh.addEventListener("click",loadNews);
+loadNews();
+setInterval(loadNews,300000);
+</script>
+
+</body>
+</html>
