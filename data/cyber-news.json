@@ -1,14 +1,122 @@
 {
   "academy": "IMRAN CYBER ACADEMY",
-  "updated": "2026-12-27T02:20:20.211023+00:00",
+  "updated": "2026-12-27T07:04:02.993706+00:00",
   "total": 60,
   "news": [
     {
+      "title": "Canada faces wave of cyberattacks in 2026 as major institutions suffer data breaches - Philippine Canadian Inquirer",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRklfd1FoVjVvM0ozNjBWVDdNbXVkalZsUGhSOXFCZEFQMExiQVgzRUM2NXVLWjlpc0IyX3JKSHVxNGNtRE1BbFVBVHR2SmtsLWszU0I2YWJsTlJJdXFxdTJqZmJUQXoxSzIyUk9DZ25VQUZTallfaW9FS0VoWEFIbXMyZnd0TzZCb0lEbXB5X1BIeVlCQ0k5Y0lDWWhXVndaZ192dFkwSGJGLVF5dVl6Wi13ZmtGQjlPNHZNdXVvbGt5OFE?oc=5",
+      "date": "Sun, 27 Dec 2026 06:40:48 GMT",
+      "description": "Canada faces wave of cyberattacks in 2026 as major institutions suffer data breaches Philippine Canadian Inquirer",
+      "publisher": "Philippine Canadian Inquirer",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
       "title": "HelloFresh confirms cyber-attack, no return time yet for Foodstuffs - 1News",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmNXejktQ1NmWEhSbkZUVTRLZWhHcFdOS2R3VFhlSm1uSVJsWlFQUkoxWVRLRmFORVlZdDc3N3ZTdlBoR1NtRVZobnp5LVNoQ0NRc192N1FOblZKdmNpNU54bnVBaDh3ZVBhb0p5a01NaEJON3hOLXU3aGh4dGxaeWh6VXhCMXE2U3NxTmVYekpudjllWktQS2dWY0lDeS1tUmFfWQ?oc=5",
-      "date": "Sat, 26 Dec 2026 23:36:43 GMT",
-      "description": "HelloFresh confirms cyber-attack, no return time yet for Foodstuffs &nbsp;&nbsp; 1News",
+      "date": "Sun, 27 Dec 2026 05:38:06 GMT",
+      "description": "HelloFresh confirms cyber-attack, no return time yet for Foodstuffs 1News",
       "publisher": "1News",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Singapore Police and CSA Tie Recent Data Breaches to ARTEX Agentic Frameworks - OrcaRouter",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUGdXN1hjY19xeGNtNTVZUVkwVFowRjZZT05VTjVpQUZYWmZTS1ppalpwUUJ3eG1RVWJNRzR1RVRiS2tFX3NRRTFrNllDaFJkRUlFa3NRVXN1d3dxcndaUG9ERDBackIzSnRTODFvbjdRZm56UmdpWW1VZWhfLVJ5Yzc4SnlaZVVDdmxCRVVyWVN2eXJhQ3M4WU1PN0kxbnljRHlJ?oc=5",
+      "date": "Sun, 27 Dec 2026 05:00:08 GMT",
+      "description": "Singapore Police and CSA Tie Recent Data Breaches to ARTEX Agentic Frameworks OrcaRouter",
+      "publisher": "OrcaRouter",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA - CNA",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGRSS1h1OUVnQzR0eGRpRlJIT0ZlZ3RqQldnVzdwV1loQ3FpcElBYWNLZGNKUG45aXV2c1EwWWdKeWFsREdReklfZUlOSV9VeHluSmZrZUJEMWhoV01INnVRLU1YMjduR3psdlVrSGtVc0ZaaTlkaWtQRHgxclFNdG9vczRRVjBwdWhWVmxhNld6ZnR6Y2xqTU81ZnZHUUs3TmtyNGc2NkoxTmEtVWRVdy13azBZdW5HUzk1NUhGZw?oc=5",
+      "date": "Sun, 27 Dec 2026 04:48:00 GMT",
+      "description": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA CNA",
+      "publisher": "CNA",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "New Zealand cybersecurity breaches: Tracking the hacks - Southland App",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0ZwX0QtcVlPbUE0MFM2RUFYa3JtS2U3d1hkaTF6Q3dURzJRQVk4cDJrQmlRQmJaeGl4Zlg0SG9pcktTM1ZpQkRyMUlxNmFqZ0dDUlRmY055T21QQWVIMmkwVmxVdExzXzE2SldJVFY5a0Z2cGFnUXYxdXVRYi1VYm1iRXB6NXR1ejRVdlc4N2Y4VGpnemo3aXFfYzg2OU02ZVRjMDJWODZIZ1cybnVmMHJ3?oc=5",
+      "date": "Sun, 27 Dec 2026 04:36:07 GMT",
+      "description": "New Zealand cybersecurity breaches: Tracking the hacks Southland App",
+      "publisher": "Southland App",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Wego hit by data breach; personal and hotel booking details compromised, Singapore News - AsiaOne.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVclhPZnFLcXZxeXRmS2RZUkV1UXJVM1pienI5UEw0RFMtSWpval9fOVhzekNJZVp0VEo2ZWJiZTJjR3hBcGtjcFJKWGswZXI2TThvWTE4SU9uMFVKSEhTTlBHazdlR1QwbFI0dTN3?oc=5",
+      "date": "Sun, 27 Dec 2026 04:15:36 GMT",
+      "description": "Wego hit by data breach; personal and hotel booking details compromised, Singapore News AsiaOne.com",
+      "publisher": "AsiaOne.com",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "AI tools used in recent data breaches; police identify linked suspects, Singapore News - AsiaOne.com",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GRk1NckhxWGNoQTJVODVabDN5WUtIX0I4dnkxOGpoWHUyVUVSWW5id3RnTk9EUnZic3Z3OXJHOWdsSFB6MXp2dk1nOUFpOHE5WG8zT08wUjltc2NTNHhqTnBLbDVSVkRaZEl6ejlB?oc=5",
+      "date": "Sun, 27 Dec 2026 03:35:11 GMT",
+      "description": "AI tools used in recent data breaches; police identify linked suspects, Singapore News AsiaOne.com",
+      "publisher": "AsiaOne.com",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "South Korea’s Yonsei University Says Hack Exposed Bank Details - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQnpwUUlhNGpLUjdkdC1QY0w2OU1hcVZtTTVUS0FOSWs5ei1IU3d5N0ZEX0JfQUtqa0NVZ21tNXNzbHl1bDdCN2Z2VUNJMUc1VzNCNDhkMjBvbkktVzJENWJPRGQxOHpiekt4Y1FKMjRaZDdrYzE1bHdlZjRZVUVCV1Q1bXkxTE1ybUZQQlF4MVFZWTBDT2lIMEhHOF9nNnJNMFhPUXhLTXp2NHBJNWl6aFZnMA?oc=5",
+      "date": "Sun, 27 Dec 2026 03:32:00 GMT",
+      "description": "South Korea’s Yonsei University Says Hack Exposed Bank Details Bloomberg.com",
+      "publisher": "Bloomberg.com",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, CSA - The Business Times",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONno4TDhVV3IzS3plTVpTZlRkak9YbUtEWUgwdVNHWFFwZzk2NkhFandsMHRXSU9aVHBsTWNRRlBNaU5tb3V6VlJsUDloam9zbGc3TEE0VXVpQWFtZ2YyaXN2Z3RvNkRaQVF1OF9EZEhLZmRjSlp2amFqN0l0NE9yZnhwdUp1WDdITWdLeHM0SkhZQ3dKb1NWWDlrU1ZkcklRemFTRFhLQW5DbXEzdDI3bkIwNXZ0NnMzTjBvbFkyaFdMXzA?oc=5",
+      "date": "Sun, 27 Dec 2026 03:21:00 GMT",
+      "description": "Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, CSA The Business Times",
+      "publisher": "The Business Times",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA - Yahoo News Singapore",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04YkJ5MHoyYXFTZ191NW9DSE5lcnBvdEF1OWtFbzVnZ1lCOHl2UmM4ZU5xVnNtZkpMTGFqcE14TzAwUWl1MlBxT3ZNQnRMUVpOQ0lBYjMxMy1IYjRhVHIycFJaMVR2YWNHa3VVR3RfN3ZCQTFlbjdBRXBvNDlMUQ?oc=5",
+      "date": "Sun, 27 Dec 2026 02:54:00 GMT",
+      "description": "Recent data breaches involved use of AI agentic offensive frameworks such as Artex: Police, CSA Yahoo News Singapore",
+      "publisher": "Yahoo News Singapore",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tOTlNeDJXQmR5WjdJT28xQ0ZJYzNWUVZSbmhHdi0xTWhDRVcyelBwNklHbVREaTJLTXhpTkNwSTRsQ1BFR1hGR0tHX01vOU1MTmh1b1NpbTQ3Mk5jWEZ2UE1mMjVtWk3SAWxBVV95cUxOb3hmSFhhTi1JdEFxYUY5Q3Z5d2pTejJEUlBNR09UalI0b2pUMEY2OS1DZ3JpVUV2dDlDZTUxUlhLUEY3eFFUT0VaYmZvc3I4SE9vdzhieWg4VDhzR2Z3WnBzeEVtWkxHNGRmUjk?oc=5",
+      "date": "Sun, 27 Dec 2026 02:28:55 GMT",
+      "description": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Rogers warns customers of cyberattack. What could hackers do with your account number? - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUUlaYVR6SDl6eFVBeFNqcmRBNlFuM3VBVzgtdHlSdExFQzVJRmtKY21DaXQ4QmQ4WnV2N1hla05RNTFPM1NJSkd0dS1zblhWTkZEa2loTExvcm5sME1uYmhtWlVXek1FSWpMcnlzSHpXR3lKZ0ZJNk4xak1aVEdwSzIyT1VqN1E0ZWhGSGJ3QWRBY0dicWV0TTVNZHQ5YlVJYjVVM0RHM3VKTXQybE5HOVpUR0RJcjg3WlRfMU5XZUJpMU0?oc=5",
+      "date": "Sun, 27 Dec 2026 00:32:00 GMT",
+      "description": "Rogers warns customers of cyberattack. What could hackers do with your account number? CTV News",
+      "publisher": "CTV News",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "AI agents open a new front in cybersecurity as cyberattacks surge - 联合早报",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2sxSHNRQzE5dXhxMjF4dzNMU1ZMZ09kTHh2WnhhZjhYSWJHbzRoaUxzZTNITTZFNHl5ZndFSUFGa1V0RTRRYXpxMHdLSDBRNk9zLVhRNE5Tci16eVhwU2dQeERsY3NhZDBXUFNSNUZFWmc4WHlhUEg3cWRaSlllejNhcHUxVzRabHk0QXJwVHJDa3RNcjlhZmZXcm5lcmhMZmc?oc=5",
+      "date": "Sat, 26 Dec 2026 23:39:20 GMT",
+      "description": "AI agents open a new front in cybersecurity as cyberattacks surge 联合早报",
+      "publisher": "联合早报",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
@@ -16,16 +124,25 @@
       "title": "New cyber security partnership targets small business protection - The Indian Sun",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmp3bGp0MkVsZm9LTmg5Rm1hLWZMYnl4OTUwSXRtSi1BTFktVGRZM1dhdXZDNElWN19xcU5aMmtYMTg4OGRxMGZnc3dRWlR4Zi0wNGdYemw3SkppVHdsUWxydVlMaUoxQVV4dmFSTnJrTHZHVGItRzQ5VnBGZDZ5ZWFBdV9qcExjRmdfeHVvbUJLeWNxRXNKbU1CZnBmZGl5ZWplQnlsdXFoRHJB?oc=5",
       "date": "Sat, 26 Dec 2026 23:00:51 GMT",
-      "description": "New cyber security partnership targets small business protection &nbsp;&nbsp; The Indian Sun",
+      "description": "New cyber security partnership targets small business protection The Indian Sun",
       "publisher": "The Indian Sun",
       "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Rogers warns customer data may have been accessed in cybersecurity incident - CBC",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxV3ZDVkFZRlVORGRaaHlqVzJyWkpodjRmNm9zdE9kZ0tUNll3TlRyYVoyV2E2MFNmaGlENDBxWUprX1ppV3RPajlnTDVCdXdaalpZSXJXUmNwWVZhdGtMay1Id3RhcGpWMHNIVWxDMGt5ZTZu?oc=5",
+      "date": "Sat, 26 Dec 2026 22:40:23 GMT",
+      "description": "Rogers warns customer data may have been accessed in cybersecurity incident CBC",
+      "publisher": "CBC",
+      "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
       "title": "Bunnings facial recognition rollout on track despite data breaches - ABC News & Headlines – Australian Broadcasting Corporation",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc29KUEgyZ1BLbjVsc2tMdFZibGVfY2ZsRlhHVF9hQ1pBSGlPNzF5cWhwN29oR0lDMVZ2YXJteUx6Y2gwZE5rZ3BXZVlGNU8wdENERGhfMXowZ3hJS18xYjJkWFJ3cy1QSzdWcXJvSlVGQ05WTXVyNGl5cHd2aks2N0tSZ1haaGJtWVB0bnNmeW5NdjlVUDJYOHFtM0Z6ZEpvVG5IcWdaVlZqLTExcDBrMQ?oc=5",
       "date": "Sat, 26 Dec 2026 21:02:18 GMT",
-      "description": "Bunnings facial recognition rollout on track despite data breaches &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
+      "description": "Bunnings facial recognition rollout on track despite data breaches ABC News & Headlines – Australian Broadcasting Corporation",
       "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -34,7 +151,7 @@
       "title": "Paris: data leak at Hôtel Bercy Square - French Breaches",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVQ5eWFFREFrNmxHRzAzTHRpNDRpdDFJOWEwLXZSeVlzX1VOVG82TUdYUDJIck54VHQwTHRsLXh2NnBNOTdBeTJpdGdCa3NlZFhNSjZzOWYxUWRqbDZpS2huMVROMFBOdHp6VnNEQnl4S0IwdklCa0lSRi1NSVBpaDNWWGJvLU9uUmo1RWhOV2pkQUlhYlJUTkRPNXZCQ3dvRVR1N3V1Y0pRUQ?oc=5",
       "date": "Sat, 26 Dec 2026 20:16:00 GMT",
-      "description": "Paris: data leak at Hôtel Bercy Square &nbsp;&nbsp; French Breaches",
+      "description": "Paris: data leak at Hôtel Bercy Square French Breaches",
       "publisher": "French Breaches",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -42,8 +159,8 @@
     {
       "title": "Cyberattack on Rogers may have accessed customer data - CBC",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16ZE5iUHVUY2x2OFE4OGJxNlRCcmlOV0ZURHFUY0ZaSDhfX0FvTDlIZHo3QThNa3R0OWNZUkhDYXR6ZEQ4NFVNa2oxeTVCOHl4eG1YUUxwSFlrdw?oc=5",
-      "date": "Sat, 26 Dec 2026 19:16:43 GMT",
-      "description": "Cyberattack on Rogers may have accessed customer data &nbsp;&nbsp; CBC",
+      "date": "Sat, 26 Dec 2026 19:46:44 GMT",
+      "description": "Cyberattack on Rogers may have accessed customer data CBC",
       "publisher": "CBC",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -52,26 +169,8 @@
       "title": "Iberia confirms data breach, ticket numbers and routes exposed - Pasquale Pillitteri",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlFZNS1VY0RpTERyMEJkbGZneW9GZC1EZEVjVlNraUVCVlBfVnpxWkMyVDA0VUZRZy10UEZyVGVpUWg1Y3dXM08xTEJBVVZwMVF1VkEwa29yQ1V1a3VENWFWRVpxeThTRXRQMVc0dVFFTUlyLVBxN1ItTGpTaVZvOEliVTJ3NXM5TzBtVA?oc=5",
       "date": "Sat, 26 Dec 2026 19:00:17 GMT",
-      "description": "Iberia confirms data breach, ticket numbers and routes exposed &nbsp;&nbsp; Pasquale Pillitteri",
+      "description": "Iberia confirms data breach, ticket numbers and routes exposed Pasquale Pillitteri",
       "publisher": "Pasquale Pillitteri",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Rogers tells customers 'never click on suspicious links' after breach - The Next Web",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmFnTUFRcjU2UU5EVE5BeXk0TEJudUV0ckF1bExrWjFsOEFUenJqXzctaG1LUEpQUDRHa0pITzI0ZjJEVTZiUUU4aUs3dkZsd1lISDBvQUtkXy11cTNWWGdmeUNza0lId0NLLXkyVHB1Z1NKRTB1TUJZRW81WV9iSg?oc=5",
-      "date": "Sat, 26 Dec 2026 18:13:37 GMT",
-      "description": "Rogers tells customers 'never click on suspicious links' after breach &nbsp;&nbsp; The Next Web",
-      "publisher": "The Next Web",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Iberia data breach 'has not been massive', airline sources say - The Next Web",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aSjlNS0Nzcnc5WDkxZHNLeHMxSWNPTUc5aVBJTHhxd0RBR2hmZkpSMUc0a2NJOFlEaEVJTEtKV3hrOXhrMFhuSElPTXQwT2pVOTlSUkN0bkxhNXhzUklQV2dpdWRsRG4wNVdiaVUxaTJTRkxr?oc=5",
-      "date": "Sat, 26 Dec 2026 17:10:12 GMT",
-      "description": "Iberia data breach 'has not been massive', airline sources say &nbsp;&nbsp; The Next Web",
-      "publisher": "The Next Web",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
@@ -79,7 +178,7 @@
       "title": "Rogers notifies customers of cybersecurity breach exposing contact details - The News International",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOVRGMDhsSWVFTVpCNWxkc29GTmN3WklXaWNHVHJ4V2JwSm80X29pY2JSRVUyMUNaOV9TNlRPS3pHRFpmNFdUYkVVT1diUnFoSWJMcnh1T0h2V0J2Zzg3Zy15QU0taFp6QkJjNkpZM0pYNFRFSFlZTUc4bEFLMGlMSTFmYUNCdXdWbWFBeGNGUU1WYXA0cFdaMGhCcy1YSldvOWM2bFI1TWFBMnUtcTVSYy1BNE9MYTTSAbMBQVVfeXFMTnFIVzRpZG9OY2dIUHdxUEtxaVJod2lRa2l1U09wOGlwWC1oOGFHbUJlUHU2Sy1VY1NhbEtpQ0hTVTdzR1lfWm0zNjNVQ3RGSThHN1JYbVRzU2gtYlFXdmlmQmJtY29UajNvNDhTckl4a2JfRnNUMWU0ckpfWDRIbGd0blEzVkhWZ1ZxeEdVRnFVYlh3amVHNnByN0NfWkcxRGxtaWE5a0dVLVQ2blFORllUM0U?oc=5",
       "date": "Sat, 26 Dec 2026 16:59:00 GMT",
-      "description": "Rogers notifies customers of cybersecurity breach exposing contact details &nbsp;&nbsp; The News International",
+      "description": "Rogers notifies customers of cybersecurity breach exposing contact details The News International",
       "publisher": "The News International",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -97,7 +196,7 @@
       "title": "‼️ Kali Linux 2026.4 Released With 148 Package Updates, Five New Security Tools and GNOME 51 - LinkedIn",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGNHcjdXX2RadXotaHVkZXpnUlZGR0UxNmdLaEk5MEY3SHJ4OXl4STdIemlVNDlHcldmazRQeGx2OHFGQXVsT0tIZHNfTGVRLS1XUHRvdTc2S2pGejhqSl9WM1NlOVJ2TlVlMkdhSm1zdUNwZW1sM3llVGJrOEdUaG5FS3p2SjN6b0FZRXlFazc?oc=5",
       "date": "Sat, 26 Dec 2026 16:27:56 GMT",
-      "description": "‼️ Kali Linux 2026.4 Released With 148 Package Updates, Five New Security Tools and GNOME 51 &nbsp;&nbsp; LinkedIn",
+      "description": "‼️ Kali Linux 2026.4 Released With 148 Package Updates, Five New Security Tools and GNOME 51 LinkedIn",
       "publisher": "LinkedIn",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
@@ -115,44 +214,44 @@
       "title": "Rogers warns customer data likely accessed in cybersecurity breach - CTV News",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZk1QQmVweS1lMTJFR2V1Vlh1NVlFWmFfSkpzdmRWaGRsbVFvTHNEZkNacDktSEk2ZTZuSnlORjZMazVKRVRVbnZJWHdpT0x1eGQ4V2VNU0ZHMmQ4OWhoTW9ORHBSaGVJZG5WTGNuTEdMRE5uMjJHUjgtWFpZbURjanFZUkJicHVoU0pSTUhjTHdHX0tsaVp1aThqQW1hQS1tNzZIb0tjYUt1a1k?oc=5",
       "date": "Sat, 26 Dec 2026 15:28:09 GMT",
-      "description": "Rogers warns customer data likely accessed in cybersecurity breach &nbsp;&nbsp; CTV News",
+      "description": "Rogers warns customer data likely accessed in cybersecurity breach CTV News",
       "publisher": "CTV News",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
-      "title": "Was PointClickCare hacked? It confirms a security incident; why care software is a target - Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONi1JVDdSWG8xc0JUd1FyQWpGZWdvUkhTT1NZSVcxallIRGZsempUZVZrTmNkRm9LT19uMmRZcU81MXlJTno5YnlaMy1ienN5QkMtYlVxaWx0RVBvNHpwcUhUelc0R2RwZFFuRFUzXzR5aU5UaDNlUUFSeFlYVVpkd01vYm1ocVN4c2gxTFF5czdNUnl2TGV6eEM4UUlPQ2d3eVJaMEl1UlFEVFc0bjhPd2h3?oc=5",
-      "date": "Sat, 26 Dec 2026 14:48:49 GMT",
-      "description": "Was PointClickCare hacked? It confirms a security incident; why care software is a target &nbsp;&nbsp; Nacionale",
-      "publisher": "Nacionale",
-      "sourceFeed": "Global Cyber News",
+      "title": "Cyber security ‘incident’ hits London council as personal data warning issued - London Evening Standard",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOenl6cG80RnBLMElWVXJLUHJ0M0lGZG01MWk4d0hyNlV1WG90VDVldkFBWUV2RjBBRnBCbDQ1QXpGbVRoTFVodjZ1M0ZYY3hRNF8ycjBBRnJOT1Q2MXd6MEhFYnZaT1RqQlcxVGM4dTdKN0s5eUU4OGJ3Qkk4bFNJWXl6Z0xCVXd4b0JGdkhqWEg1dFk?oc=5",
+      "date": "Sat, 26 Dec 2026 14:44:36 GMT",
+      "description": "Cyber security ‘incident’ hits London council as personal data warning issued London Evening Standard",
+      "publisher": "London Evening Standard",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
       "title": "Rogers says customer data may have been accessed in cyberattack - Global News",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFMXJjYzJnWFphbWRjdzk3UXJacG4wYkhnR1NOU3puMlo5WENXU3k3aEtpTnRscFByczE1TnpTcnAtX3ZIOEJ4cnptak1pQ3FrX2hUQ2xweVEwYTVELTdiQ2FKZVZyTHBEbDVNU3RISEFKR0pPdlFuRg?oc=5",
       "date": "Sat, 26 Dec 2026 14:44:14 GMT",
-      "description": "Rogers says customer data may have been accessed in cyberattack &nbsp;&nbsp; Global News",
+      "description": "Rogers says customer data may have been accessed in cyberattack Global News",
       "publisher": "Global News",
       "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "What to know after Rogers reports recent cybersecurity incident - CTV News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeml0MTY5aFY2NDVfM2FHcGtwX3B1a1d2SW9MQmJudnQxTVphWl9rdzd1YzFrUVhDM3ozODllbUdlT3M1SXhQa0dtZEhuLWt1T3hoSlZoeTdDV3M5QTNmWUZWUEVybzlUbkttbUhZdHY0SFRva2NjZ3RlWmI1dWYxeVQzeHBaenZGaFpYZEVTQzJ3QUl4QzFRN0taeVl3MTBWQTlMTQ?oc=5",
-      "date": "Sat, 26 Dec 2026 14:37:11 GMT",
-      "description": "What to know after Rogers reports recent cybersecurity incident &nbsp;&nbsp; CTV News",
-      "publisher": "CTV News",
-      "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed - Howl.link",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBSaWV3RTZnYmdiZHFnbEZxblRYVmNqM2l6a0JRdXo2Vm1iRkJfeTFLVEdtNVpSVlp5Tzln?oc=5",
       "date": "Sat, 26 Dec 2026 14:37:11 GMT",
-      "description": "Rogers reports cybersecurity incident, warns customer data may have been accessed &nbsp;&nbsp; Howl.link",
+      "description": "Rogers reports cybersecurity incident, warns customer data may have been accessed Howl.link",
       "publisher": "Howl.link",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "What to know after Rogers reports recent cybersecurity incident - CTV News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeml0MTY5aFY2NDVfM2FHcGtwX3B1a1d2SW9MQmJudnQxTVphWl9rdzd1YzFrUVhDM3ozODllbUdlT3M1SXhQa0dtZEhuLWt1T3hoSlZoeTdDV3M5QTNmWUZWUEVybzlUbkttbUhZdHY0SFRva2NjZ3RlWmI1dWYxeVQzeHBaenZGaFpYZEVTQzJ3QUl4QzFRN0taeVl3MTBWQTlMTQ?oc=5",
+      "date": "Sat, 26 Dec 2026 14:37:11 GMT",
+      "description": "What to know after Rogers reports recent cybersecurity incident CTV News",
+      "publisher": "CTV News",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
@@ -169,16 +268,16 @@
       "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpeTNGb1M3c0ZQU2FrdTYzUUVYV0pvdGZ2QWUtNUZYaElPdndqbEp6QmkxUW5JZ2wzaUNEQVpHSVRaaHlKREIySVo3VjRQaHE4Ykg4TlVrYzN0VFXSAWBBVV95cUxNMWRwRGwtdzRfVEN2aU1oM2RhcjBYaDc0VUZCelZvcjd6bDZzRjNwZ0kyc29yUm4tNVVrQ0VscDlVRDl6cVE4cmVVR3E3eXR0enE4bFFLVkxvNWlwWWhnTFc?oc=5",
       "date": "Sat, 26 Dec 2026 14:13:43 GMT",
-      "description": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions &nbsp;&nbsp; CyberSecurityNews",
+      "description": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions CyberSecurityNews",
       "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
+      "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
       "title": "Supré Data Breach: 32,462 Shoppers’ Cards at Risk - shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3JBYXhDYk1GS19TaGExbnpGclpLYVotcEx0ZDhVVlVIQjVsR204a19GZkNsaDV3UWljUFJHRGQyV2xNSHM1ejdodnY4S2ZkbTVYRTRMUm9MblNxckYxNFZuWlM1bjVsZ1N6UEx4Q2dUOGxBLXY5UXBwTDgycm1iNmc0MUV0T1Y3T1A5ZQ?oc=5",
       "date": "Sat, 26 Dec 2026 13:33:42 GMT",
-      "description": "Supré Data Breach: 32,462 Shoppers’ Cards at Risk &nbsp;&nbsp; shattered.io",
+      "description": "Supré Data Breach: 32,462 Shoppers’ Cards at Risk shattered.io",
       "publisher": "shattered.io",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -187,7 +286,7 @@
       "title": "When Product Reviews Become a Cyber Risk: Kathmandu and Rip Curl Data Breach - HackerNoon",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb19wdHRfbHZybnVRQzZ0UjNRdXF6WnJYR3JrdXphYXZrQ2JMN3I2QUJ6U2VydjZyYmMxSzROakZRVHVjdzJIT3BrQmYxU0gtVjhIaUpoT2ItUVZWMkxGbzM5SFllbjM4dnlhTkdvZ3NDNTdyRUNBeWN6TVczc1ZDd0ZHQ1Z0MzdhQ21nSTFGeTd1TXdHZ2lscGZHYk5lczQ?oc=5",
       "date": "Sat, 26 Dec 2026 11:58:58 GMT",
-      "description": "When Product Reviews Become a Cyber Risk: Kathmandu and Rip Curl Data Breach &nbsp;&nbsp; HackerNoon",
+      "description": "When Product Reviews Become a Cyber Risk: Kathmandu and Rip Curl Data Breach HackerNoon",
       "publisher": "HackerNoon",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -196,45 +295,18 @@
       "title": "Hôtel Grand Tétras: data breach and compromised bookings - French Breaches",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONkNCUXl6bWRmNmRQZlZXWm5kOUtXdGR6RXpGWURDdXA2cFFOMnk0NE1Za0drWUt0NHBWWGFyU2NPTy1WNVdndWZYTFZlRWRWNWdPVXpPOUtwRmFOT1NYSk9wemdqbTBnZnVJeXR2WU1WWjdsdFd3X2tkRmlHSmh6dWZnQVhqUTRJNm9tbnc5Um9PRG5mdUZDck1uNGJ0d2k4VEJuTEJUcDcwcTVJZUE?oc=5",
       "date": "Sat, 26 Dec 2026 11:35:00 GMT",
-      "description": "Hôtel Grand Tétras: data breach and compromised bookings &nbsp;&nbsp; French Breaches",
+      "description": "Hôtel Grand Tétras: data breach and compromised bookings French Breaches",
       "publisher": "French Breaches",
       "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "UK council hit by cyber attack as residents told to stay ‘vigilant’ after names and mobile numbers accessed - The Sun",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNakhmazdvOVRlZHE4RTZzcFRxZTV1R0RHSzBoUVZDbkRsZ3BZYnIxUlBYcDNRLUZaVXZ4Z0p2X0NjbG5ib2xWTXM1eHdvS1Zpam1mWFZVbXBvR01NZUJCXzN5c2dpTVF6Y1NzZW43TllZSEJGQ09USGNhZ3pfbTRxMXdYNzZuS2R6?oc=5",
-      "date": "Sat, 26 Dec 2026 11:24:00 GMT",
-      "description": "UK council hit by cyber attack as residents told to stay ‘vigilant’ after names and mobile numbers accessed &nbsp;&nbsp; The Sun",
-      "publisher": "The Sun",
-      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
       "title": "Nexi, Redsys and Linxo breaches expose growing cybersecurity risks across Europe's financial ecosystem - Escudo Digital",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNlFYbnhCWWFNNHF1ckJhTjd4ZFRnOHlINTdqamZ5MDN1c203blpVbzMwUkJ5VzU2TUVQZlVBZDhqUTRVYXdraVowdDhCdnFhaUtMSk5IMno1bmhXMjVZWmk3MFBFRndqcWVKbXZGOU0zcVZleFNGWDN0TzEwcEdRWWpiNTgzOXpla2hZWWIzV096QVJtZGtXSnJwX2ZUMl9ZSjl5VzV1NDF6VFBJVmt4WVpZb0daaE1NMktYOVFMZ291SktlQ003UFNBSGhmSmZaSXJjcWJhYmRaakpqekh2ZEVfZFRGWnc?oc=5",
       "date": "Sat, 26 Dec 2026 10:31:19 GMT",
-      "description": "Nexi, Redsys and Linxo breaches expose growing cybersecurity risks across Europe's financial ecosystem &nbsp;&nbsp; Escudo Digital",
+      "description": "Nexi, Redsys and Linxo breaches expose growing cybersecurity risks across Europe's financial ecosystem Escudo Digital",
       "publisher": "Escudo Digital",
       "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Yotpo data breach hits IKEA, Casio and Barnes & Noble customers - Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdpUXN6ZnVSRHpfcmFISVc0VVVVM3NxaWJkS2lZSDd4eVRYQjRqbDNpSzZVTFFYUmlTSHI1ZDVNVHlxUG5LdGc4b0hKOFNnZW1GdTdwS245NmJRWmR0aXNoT0w5RXQtOXFMcHdpYlZwT2hMd2h0NmhkeWZxZjRRVWQ1QUU0Z0tScFNFd3UtWXFwZ3dDYmFNYWpR?oc=5",
-      "date": "Sat, 26 Dec 2026 10:08:54 GMT",
-      "description": "Yotpo data breach hits IKEA, Casio and Barnes & Noble customers &nbsp;&nbsp; Pasquale Pillitteri",
-      "publisher": "Pasquale Pillitteri",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Cyber security ‘incident’ hits London council as personal data warning issued - London Evening Standard",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOenl6cG80RnBLMElWVXJLUHJ0M0lGZG01MWk4d0hyNlV1WG90VDVldkFBWUV2RjBBRnBCbDQ1QXpGbVRoTFVodjZ1M0ZYY3hRNF8ycjBBRnJOT1Q2MXd6MEhFYnZaT1RqQlcxVGM4dTdKN0s5eUU4OGJ3Qkk4bFNJWXl6Z0xCVXd4b0JGdkhqWEg1dFk?oc=5",
-      "date": "Sat, 26 Dec 2026 09:07:00 GMT",
-      "description": "Cyber security ‘incident’ hits London council as personal data warning issued &nbsp;&nbsp; London Evening Standard",
-      "publisher": "London Evening Standard",
-      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -247,19 +319,10 @@
       "category": "security"
     },
     {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs - The Hacker News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TlV2c2x0YzNCZXIzc09UWEFOMVlPX1E3LTlKdGVlclM0NmwzY0R2R2VFMWRmUDE5ck0xVFdmeVBGaWJiSkZUNFFjMzRPdC0wbjY1UWFiVnROVG9adE5JM0FWS0tBRUh6NFo0MU9SbGdEd3pXY2thOVJqNkNldw?oc=5",
-      "date": "Sat, 26 Dec 2026 08:47:00 GMT",
-      "description": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs &nbsp;&nbsp; The Hacker News",
-      "publisher": "The Hacker News",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Poland Data Breach Reports Hit Record 90,000 After Supplier Hacks - ClashReport",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV01wLXhiSDFGM3dSQmNkLUtEVmZ2Nk40UWVyTklxMXVVWk5qM0VFZ1YxQ1lOQnJzOVRKdTdfR0FvRUZpeThHMzZtVHY2aUZvREJKRXBZaXNza19UTGZtUFpZSHZrMk4zQ1VBU0FqaGF4aHl3Y0ZRU2c1NjhTS2ZNMWZ5Wkprc0taS08tVklzWVU1M182VzBYSmthdXNuM0RzcXFRRTRZb3lKV2FaOGRXVXg5cVRSYllMdDRyR0phQQ?oc=5",
       "date": "Sat, 26 Dec 2026 07:49:00 GMT",
-      "description": "Poland Data Breach Reports Hit Record 90,000 After Supplier Hacks &nbsp;&nbsp; ClashReport",
+      "description": "Poland Data Breach Reports Hit Record 90,000 After Supplier Hacks ClashReport",
       "publisher": "ClashReport",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -274,28 +337,10 @@
       "category": "security"
     },
     {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data - The Hacker News",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWgyeDFpeS1iTGhCWWhMSEcyS3BqN0tZTzJhMmlFbTVZSENnV0pHMjA0TXEwQjJqakQzZ2dUNjZBbGdzOFNDTFRpUkU2VUFZQ1hnQUhpVDRGUzVGVUFNX2MyRWFZSEhtcXlpR3dEMUFHcW90aWU4SloyRnczbzFxSA?oc=5",
-      "date": "Sat, 26 Dec 2026 06:46:00 GMT",
-      "description": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data &nbsp;&nbsp; The Hacker News",
-      "publisher": "The Hacker News",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Fake Holiday Invitations Push ScreenConnect: $84.6M Drained - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTZKSXMxT2NCbURKUXVublB0UUJCWnUwamd6Q09pRVg0TV94enJYbDRnNGNiODZfSjNrUl8yRVd5NEFSQkg4bTFWWGxlczUzb1l0clN5d3UzWEx4U0tvV1BzdlBOd0FIUGNod1ZmZHoyVTRsQm9hRmFCdHVqblJXS3hEMndlRG5qVnZmUG4tY3MydUlp?oc=5",
-      "date": "Sat, 26 Dec 2026 04:43:39 GMT",
-      "description": "Fake Holiday Invitations Push ScreenConnect: $84.6M Drained &nbsp;&nbsp; shattered.io",
-      "publisher": "shattered.io",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Cybersecurity Highlights: Fake Holiday Parties, Coinbase Data Breach, and More - ForkLog",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTjVvc2pNSXptbk9OX0ZlZ3RjSnhHbXJXZUFISlVZM01vcUxIMm4weE1fSFNoaV9QQXdXTjE3T1dWaGdQWUR5ZVNCdzBubFo4NHNFU28xZ2JwRUR5d3dWU3c1bjltdmxsVGwySGxNQVpYbGw4QTdGcDlyNmQzUjY3QTdzYmdaelNDUHdSeFhFekZ6V2JrN2VEWjFOQTRXY29S?oc=5",
       "date": "Sat, 26 Dec 2026 04:00:00 GMT",
-      "description": "Cybersecurity Highlights: Fake Holiday Parties, Coinbase Data Breach, and More &nbsp;&nbsp; ForkLog",
+      "description": "Cybersecurity Highlights: Fake Holiday Parties, Coinbase Data Breach, and More ForkLog",
       "publisher": "ForkLog",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -304,7 +349,7 @@
       "title": "'Huge uptick' in scam emails to come as wave of cyber attacks could get worse, experts say - Sky News",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbkk2d2plaERqbnp6VHc1NktXOEhPNzdjdm1YZ0lJMzV2cGRyRGtzLTFRbE84bEc0WGxaM2ROWE95dmJiLVZVVWhlQUY4OHRyckQ5bUJEaUV5dVFvRW1DMjdseGUxZVZDUENzclE5cXB1WDdORzJkVGpvelhFR2xBUzAwaVhaSUhxWUx6QnE3dW9LbU9RT0dVN1k1SWlBV2FqaWE3NEE5Z28zcng2M3FRMksxWlo3ZF93MGJpZjhWaw?oc=5",
       "date": "Sat, 26 Dec 2026 03:35:03 GMT",
-      "description": "'Huge uptick' in scam emails to come as wave of cyber attacks could get worse, experts say &nbsp;&nbsp; Sky News",
+      "description": "'Huge uptick' in scam emails to come as wave of cyber attacks could get worse, experts say Sky News",
       "publisher": "Sky News",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -313,7 +358,7 @@
       "title": "Pentagon releases new AI-based cybersecurity plan to fight threats | Morning in America - NewsNation",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONmhwNl85TnlqVmM5OFFCeENKVkpKcFdOTEhoaXREVkNqOVZHNjc4b21vNHR2TUVfMDF3SGREUEVrc0dxa1BMZmM5T0xYQUZOcXN5RVlQWHdyODRrZnNSek9sRkh2aDRTVlROWXVxcmdReUxPOGFZRFRtNi1KV0VET2tMQkxVM2ZyRWpaWkpvQ1VScTR4c3NkdWhpZTR2T0RZbGEwVmhtejZvY2FRZVpmdkVNbWVXWUcyS2NGTkVEWDBZd0tVeVlyN1piMGV0N1kwZ1Q4R3VkcFPSAd4BQVVfeXFMTVJEOGQ3TzltdlFmdHdmaHp6TmRNcHlHcnV2YW9ObWZUakJ3UHlIbEhIQkh1SklWR3FOUWxsNUVBa0ZXdnFLSUtucEs4R1F5SjBuXzEzVHJ5RE1iY2M0eXRLUzFXOVBmSHRQcDFVZWx6Mnp1blBfSnhFMVJ1SENDd0xzNFBWMUR3RFlZLUpscGo2YXd2dHZ4NG9yZWdTUDExMlpFWmJYbGVKTWNTME5KajU5TE80WTljR1VPV2diYlUzZFE5Ullpazl4cXFyRXlNZDJzNWlpN3ZHNXY3dlJR?oc=5",
       "date": "Sat, 26 Dec 2026 02:10:51 GMT",
-      "description": "Pentagon releases new AI-based cybersecurity plan to fight threats | Morning in America &nbsp;&nbsp; NewsNation",
+      "description": "Pentagon releases new AI-based cybersecurity plan to fight threats | Morning in America NewsNation",
       "publisher": "NewsNation",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
@@ -322,7 +367,7 @@
       "title": "Zurich Life Japan discloses breach exposing up to 1.5 million customer records - CEO Economy",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmt1MHByM3JIZWhGRUpFTkxIa3pCSkJlSk1VN2w2bkpEbjllVDdNYVR1SUVWVi1fRFhUNjJVSExJVnRUZzY3NTA5RUhMU0ZYbE56Q1c4UGJQMFloU0xkM0VuZkRzZV9MNjc4T3pYbUg2UFdUWms2MGVvVzJaSWNqejEtdW5xczhLVHZPLWtoUjVraUc5dUpneEJBQXo1bjFOWHNz?oc=5",
       "date": "Sat, 26 Dec 2026 00:49:53 GMT",
-      "description": "Zurich Life Japan discloses breach exposing up to 1.5 million customer records &nbsp;&nbsp; CEO Economy",
+      "description": "Zurich Life Japan discloses breach exposing up to 1.5 million customer records CEO Economy",
       "publisher": "CEO Economy",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -331,7 +376,7 @@
       "title": "$1.2m cyber boost for small businesses amid horror attacks - The Nightly",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQVBQczdlQjI4MWw0S3VkY1UzTkFHajJGWVozM3ZQTGtrY25ZVDFGSkw4Yno4VUxUdnpFWjVzQy1YUFJxcl9wWk1KZ2IxT0Y4TDNmZF9CRURlTFNYeEFRRGtwYklGdTFtd3ZVNWdVWVZ3TVRwMGI5T2JrUDM5MWZtU3BZVXlJWTZMWGljYkVrOE85ZktuVFAwamRJNFFLMjN0aU80ZFRfMlhTMzdVVXBhaFJmdHhXZzVsWU9GX0Zod0FNcXBXSXZxbHlrdVlqakFHdGliUGtZQnNZQjNnVXZHaEJJVHI?oc=5",
       "date": "Sat, 26 Dec 2026 00:33:17 GMT",
-      "description": "$1.2m cyber boost for small businesses amid horror attacks &nbsp;&nbsp; The Nightly",
+      "description": "$1.2m cyber boost for small businesses amid horror attacks The Nightly",
       "publisher": "The Nightly",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
@@ -340,7 +385,7 @@
       "title": "Casio confirms Yotpo data breach potentially exposed 1.35 mn customer records - Beinsure",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmRDN5cjhSVmNmcTVLS19EdXBvYVRyMGNhMFdmOWUwVzJDRUJRZGVmeXF0ZDU5MTdzTk1rOVpYcGxnVUJ6TkR3c3ZHNmc5Q2NtRktSMkJTZ2VLYmhCbThfem45emRrUEhXUnl6MkE5cmwxVG9kcV9iTkVNb2s?oc=5",
       "date": "Fri, 25 Dec 2026 22:58:16 GMT",
-      "description": "Casio confirms Yotpo data breach potentially exposed 1.35 mn customer records &nbsp;&nbsp; Beinsure",
+      "description": "Casio confirms Yotpo data breach potentially exposed 1.35 mn customer records Beinsure",
       "publisher": "Beinsure",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -349,7 +394,7 @@
       "title": "NHG Health cyberattack: Healthcare group discloses data breach affecting 1.1 mn people - Beinsure",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWdlNXZrZExNbXFCaktwQ2dtZGtsR2dvVmpDOE9HcjhSZjNrNmZaSXFFcm1Id29sT2d5ZzNlQ202bloyRnlUbWV5VlNNQXhWWHU5OUpfNGg4dENqeXVHTW1zM0tNb0hUNmFXMkNOSWY1TjhJZ1FqZlpBQXJUXzNvd21MUDZ2VkMzZ0tn?oc=5",
       "date": "Fri, 25 Dec 2026 22:43:16 GMT",
-      "description": "NHG Health cyberattack: Healthcare group discloses data breach affecting 1.1 mn people &nbsp;&nbsp; Beinsure",
+      "description": "NHG Health cyberattack: Healthcare group discloses data breach affecting 1.1 mn people Beinsure",
       "publisher": "Beinsure",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -358,7 +403,7 @@
       "title": "KFC Japan discloses data breach potentially affecting 17.45 mn users - Beinsure",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTJkck5TRnZGdmZQdUh3Qy0zWlFTMU5pYXJLSE5JdmJZbWE5R04zU0VuUGtMZ2dVaXRjUGF4UWJ5ZnhCZF9Kd0t6b1EtRDhyNmJZVnpOWTk4VUZvNXFBY190SFVxT1pRN2hkMFdJUHQ2TVFCZ3VSLTN6Y043N25qVXZra2VsTkFvVlZjTk9WMnFDblA5bkFqaG1oWQ?oc=5",
       "date": "Fri, 25 Dec 2026 22:38:16 GMT",
-      "description": "KFC Japan discloses data breach potentially affecting 17.45 mn users &nbsp;&nbsp; Beinsure",
+      "description": "KFC Japan discloses data breach potentially affecting 17.45 mn users Beinsure",
       "publisher": "Beinsure",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -370,15 +415,6 @@
       "description": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
       "publisher": "The Hacker News",
       "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "Live: New World, PAK’nSAVE websites remain offline after attempted cyber attack - Stuff",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHJLMnM0RXotalV1aEZaUTlPeG14Z0lfeWNDdnpGc09qSFVNSG9qWjBBeHJGV2pIQjI5U1ZGNE50RWR6Nmd2SWFsa1lKZVRKZlF4YkNUWjdBVi13ME9sNkNweG1ZeDhkN1FYekNOMXpCZy0yQTVtM1ZMbXpieFlmbXFQaE9WR0Y1Wk9mRnhCSkpmNGFzN3hrUlhLeGh5YU5lWUNkb2tOTQ?oc=5",
-      "date": "Fri, 25 Dec 2026 20:17:59 GMT",
-      "description": "Live: New World, PAK’nSAVE websites remain offline after attempted cyber attack &nbsp;&nbsp; Stuff",
-      "publisher": "Stuff",
-      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -403,7 +439,7 @@
       "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEdPV1JheGpERmhRRnBmbzFaUzY1cVpVczRBdGI5dVhvSG1JN1pVQ3FHa2hsLWNpbFRvVFJpX3lmRmZVaDhJOEpkam5OWnI5eGlOYl9LZ0ZNMmhqV1N1bUtKVUhTN3VVVkpaYThhVzlRTDBuamVUdWtKanBPekM2N2ltcWRjeW1nRmNXN1RNN1djbmh3Q2lFWi1TX0FHUFR6ZUNiRngtcDE3Z0pCQTl4eDJR0gG3AUFVX3lxTFA4M2J4UHVMcmR6ZWN0NEkwVUtKWnpVaEt2SVIya0RkNnNweENsQWxjV0FuUU5NMlFKQXM4MWNCUjlpMVBMUkpKeEF4eDBrTTJYN1dnLTBhT1FRV2Y4Y2xGUkJSVUtVWk14ZnJqUnlrT2daa1FTQkdLMldFTVZ6bEt3Uk1ZU25VblV4WjBGSFJFSXpLelo2T2lMRzBvdVRZdkQzd2RqSE9JX0ZjVmpfTTRzcEk1cEYyTQ?oc=5",
       "date": "Fri, 25 Dec 2026 16:13:46 GMT",
-      "description": "Suspected AI hack compromises data of 860,000 travellers to South Korea &nbsp;&nbsp; Al Jazeera",
+      "description": "Suspected AI hack compromises data of 860,000 travellers to South Korea Al Jazeera",
       "publisher": "Al Jazeera",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -421,9 +457,9 @@
       "title": "Japan's My Number Portal Breach May Expose 300,000 People's Data and Bank Account Numbers - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pN09XaWl4QUoxVUlfVHNPREQyeGJSZVFxNkpkQWVUVTdqV2I1dG5tdllXaVNmTzh5eEtha1FnTVpJcmVYbHQ2TWNKZ3RqaWwwbTAtc1lTZGtKWTFzWXVTZkYwLTZQNjIzWENEatIBckFVX3lxTE9EVnhIc2ljWEtSUW0xYjc5MFoxdldCMUp2QzdFVHZrN1NFYTUtLWR4dklXY1d4ZnRpQWdoVExKMklfUlJKTTAzZXZuQV85MzNYMWYyQmtUdUJWVHVoUmk3U0cwM1JpcXJiSV9PUlNmY0hVdw?oc=5",
       "date": "Fri, 25 Dec 2026 15:28:54 GMT",
-      "description": "Japan's My Number Portal Breach May Expose 300,000 People's Data and Bank Account Numbers &nbsp;&nbsp; CyberSecurityNews",
+      "description": "Japan's My Number Portal Breach May Expose 300,000 People's Data and Bank Account Numbers CyberSecurityNews",
       "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
+      "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
@@ -439,7 +475,7 @@
       "title": "New Apple Gifts Need iOS 27.3.1: 1 Exploited CVE - shattered.io",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVWdiZzRqZGtzTmhyR3Z3RzBnTmVQOHpGQVo2bU95cndEbW9GSkRBRzd6ZGRhYnpKczYwa3kxMThjYzJJdkM4eElQNnpLYy1zUWxxWUplQVJhLWZOUW95SEU5MXZMNElPbjZnc3NhWUVNanNsdnNaZVZUSDZtc3BmRmRROGg?oc=5",
       "date": "Fri, 25 Dec 2026 13:18:34 GMT",
-      "description": "New Apple Gifts Need iOS 27.3.1: 1 Exploited CVE &nbsp;&nbsp; shattered.io",
+      "description": "New Apple Gifts Need iOS 27.3.1: 1 Exploited CVE shattered.io",
       "publisher": "shattered.io",
       "sourceFeed": "Google Cyber Security",
       "category": "vulnerability"
@@ -448,25 +484,25 @@
       "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tQ3R3Nmh1UmxUdzM0ajdJQ3VlNGM1YVIyYVlsajk2LWlFcEdzQWl1SFRsbkQxbUIzaEJucXJNUU9sQXRNdUV1Z0F4WGluY2pacF82b250SnlidkJQWl9iOXRB0gFnQVVfeXFMT1luMXlOcDJOeldBRTJZSGQ2a1lzekM0RUZ6aDhTNWpaVW1WSDhVcmx2U21tT09rZUdvVXp6a0ZOa1RJd2pVQVFicHlhNXY1SWt2SWs3UmtCM2ljUHAtU0hRMTRJejVoOA?oc=5",
       "date": "Fri, 25 Dec 2026 12:48:54 GMT",
-      "description": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs &nbsp;&nbsp; CyberSecurityNews",
+      "description": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs CyberSecurityNews",
       "publisher": "CyberSecurityNews",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
-      "title": "Switzerland's cybersecurity concerns grow after RailAway data leak - Latest news from Azerbaijan",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbVQ5MXFjMDVWeXUxWWpjQmNERUdXTnZvQnhPdHFCWWJHbUo5aVo2UXZNYWR5Wnc3alFkVmVMXzNqZXN6WXVXRGdVMlpfWVVWRVpfQlRORlk4VVhVLXpKQ3pzdllTUHpiVWhjOHhKUXQtSzQyV2RkMWRhUDI1SmNsVlhvX0p0WDhhd0Vxbk5fcEU?oc=5",
-      "date": "Fri, 25 Dec 2026 12:02:16 GMT",
-      "description": "Switzerland's cybersecurity concerns grow after RailAway data leak &nbsp;&nbsp; Latest news from Azerbaijan",
-      "publisher": "Latest news from Azerbaijan",
-      "sourceFeed": "Global Cyber News",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDlOdnVzTHVaeFhSZ0hwWnF2UGtjTUtUSUs1VXlYYWgway0zQk1ka3pGU2JURnNsc280N0xqakt2U2RUMWcwS0R4VTRNU0E5X1RvTFFuUG5nOTF0ZF85WHYzU0dGZW84ZGJCLUdFQnBFZEUyMWFFSW1VQmVrX2QycS13LUpuV1HSAYwBQVVfeXFMT2RJaVJucXBKVlFRc2xrTGhTMVlUcTFweTBEaEpleENKR3NxaE45VEl3aXNoZlJ5TEpYOEdsWEtIcFhBNEFjVWlyajFVWTVvb1Yzd0VzVnAyandYTTc5bGlLa0RUZHd0Q3B2VWplYlZiQm85LXBWb2JTcHRCLWhLVGUzaUZnYklQclRBSEs?oc=5",
+      "date": "Fri, 25 Dec 2026 12:00:01 GMT",
+      "description": "AI is accelerating cyberattacks. The playbook looks familiar CNBC",
+      "publisher": "CNBC",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
       "title": "Singapore Health Data Breach: Intruder Accessed 1.1 Million People’s Details - Tech Times",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGJDdTQ0cF9XSGE2N19KMzdBQzlaQVJBeHpvako5ejNRRld4MDIxaUJvTVdhWHNUQy1IUTJJTkNVX0M2RE92OGhuS0RDMi1lbXdDM2hxU0tKTEdpUWgtdXRLNDhrZDlOLTBPVExCZnFTaktHWFUxdDMtOUtfejZlWTVJcXVMR0lteHMtZ1YtbGxaUDQtbmRuLWY5MkFTdmQzeVNHd09qNWMzVzh4QXVVaHozNXRqdmsydlBSNWVOZkhmc05mX3Fj?oc=5",
       "date": "Fri, 25 Dec 2026 10:46:51 GMT",
-      "description": "Singapore Health Data Breach: Intruder Accessed 1.1 Million People’s Details &nbsp;&nbsp; Tech Times",
+      "description": "Singapore Health Data Breach: Intruder Accessed 1.1 Million People’s Details Tech Times",
       "publisher": "Tech Times",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -484,7 +520,7 @@
       "title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks - TechRadar",
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQU1Bsb0ZvZTJhTnVJVk1GdUFTMWNEVi0yelFJSjkxaDdIZW16Ul9CVzBVbm9jT0JXNEplbzF3RUx3a0Q0a1JNUEFfNUpPcnBvQ1JwbkVVcnBqWF95M1hDRlladEx2YWJfcjh6VlpPS2tvRnNvYTM2WFZQWjRZRmxmc0lndm8wMG81Nk9UdHNJNGpISVNyUk4tU3cweHM2alQ3ektUNkdQTkQ2dDZaYTlBQnZkQnEtWG5FZS1qNFh5ejFEUzdWSlRycnZTc3NBMk1XWGVzU0Q3aEl1NG94NlJ5dEs0ZVNQMkZxY0VuOFMtZGd1dw?oc=5",
       "date": "Fri, 25 Dec 2026 10:00:00 GMT",
-      "description": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks &nbsp;&nbsp; TechRadar",
+      "description": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks TechRadar",
       "publisher": "TechRadar",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
@@ -493,7 +529,7 @@
       "title": "KFC Japan warns of possible data breach affecting up to 17 million app members - Pasquale Pillitteri",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE53eC1tWVFZVlV1ejZiNjVKQ18wRzZEeHcycVJUSWtZNXdPbFE3dGNLY0R0V3locDlqY1ZuSHl0SHl6c014X2NIcDdINlJfVWZvTW01TjB0LXdNMFVzYlhJZ045aEI2aUc0c052dHVqdlQ3RzI3c01namV2VG5ldWtERldjOUtNdElYMEF5MC1nZw?oc=5",
       "date": "Fri, 25 Dec 2026 09:25:02 GMT",
-      "description": "KFC Japan warns of possible data breach affecting up to 17 million app members &nbsp;&nbsp; Pasquale Pillitteri",
+      "description": "KFC Japan warns of possible data breach affecting up to 17 million app members Pasquale Pillitteri",
       "publisher": "Pasquale Pillitteri",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -503,42 +539,6 @@
       "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
       "date": "Fri, 25 Dec 2026 14:45:38 +0530",
       "description": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked - CBC",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95WEVPZ0lEX3p4dzJsZ2hTQnZVV1JOZTJSU2RmRkU5UUxnaDlNRUtvSHJsay1WOGRJS1h3OHNLV1lIR0JYeEw3ci0zZXlBb2hNMWotTFdza2lQRWhNcGxRemRGZXBNXzhxVFYzX3hVWDB3TEVIT0E?oc=5",
-      "date": "Fri, 25 Dec 2026 09:07:46 GMT",
-      "description": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked &nbsp;&nbsp; CBC",
-      "publisher": "CBC",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Korea Customs Service Data Breach: 860,000 at Risk - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVnVsSVJ5MnpUQUI0U3ZubzVXUDRJRHJGRHdYWEM0QzhjejRoVzdkX3d4OFNzZEd1V2NDbUQ1MUViclhwQ2gyVFdZWVpBT3VrWlN4VTBXLXFaLVhwZG4tRTJrRlE4VHB4OElsQmVVald3X2ZUY0VkbkZsZnRhbEdVcTFRX1E?oc=5",
-      "date": "Fri, 25 Dec 2026 08:23:34 GMT",
-      "description": "Korea Customs Service Data Breach: 860,000 at Risk &nbsp;&nbsp; shattered.io",
-      "publisher": "shattered.io",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "date": "Fri, 25 Dec 2026 12:23:34 +0530",
-      "description": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "date": "Fri, 25 Dec 2026 11:39:38 +0530",
-      "description": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
       "publisher": "The Hacker News",
       "sourceFeed": "The Hacker News",
       "category": "security"
