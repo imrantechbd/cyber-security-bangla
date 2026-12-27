@@ -3,1035 +3,249 @@
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#050816">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b18">
 <title>IMRAN CYBER ACADEMY | Learn Cyber Security</title>
-
-<meta name="description" content="IMRAN CYBER ACADEMY - বাংলায় Cyber Security, Ethical Hacking, Networking এবং Online Safety শিখুন।">
-<meta name="keywords" content="Imran Cyber Academy, Cyber Security Bangla, Ethical Hacking, Cyber Safety Bangladesh">
+<meta name="description" content="বাংলা ভাষায় Cyber Security, Ethical Hacking Awareness, Digital Safety এবং Cyber Career Learning Platform.">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&display=swap');
-
-:root {
-  --bg:#050816;
-  --panel:#0c1428;
-  --panel2:#101d36;
-  --cyan:#00eaff;
-  --blue:#287bff;
-  --purple:#a855f7;
-  --text:#edf7ff;
-  --muted:#9aabc4;
-  --border:rgba(0,234,255,.18);
-}
-
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  scroll-behavior:smooth;
-}
-
-body {
-  background:var(--bg);
-  color:var(--text);
-  font-family:'Hind Siliguri',sans-serif;
-  overflow-x:hidden;
-}
-
-a {
-  color:inherit;
-  text-decoration:none;
-}
-
-button {
-  font-family:inherit;
-  cursor:pointer;
-}
-
-#matrix {
-  position:fixed;
-  inset:0;
-  z-index:-2;
-  opacity:.16;
-  pointer-events:none;
-}
-
-body::before {
-  content:"";
-  position:fixed;
-  inset:0;
-  z-index:-1;
-  pointer-events:none;
-  background:
-    radial-gradient(circle at 15% 15%,rgba(0,234,255,.12),transparent 32%),
-    radial-gradient(circle at 85% 35%,rgba(168,85,247,.12),transparent 35%);
-}
-
-.container {
-  width:min(1150px,92%);
-  margin:auto;
-}
-
-header {
-  position:sticky;
-  top:0;
-  z-index:1000;
-  background:rgba(5,8,22,.88);
-  backdrop-filter:blur(18px);
-  border-bottom:1px solid var(--border);
-}
-
-.navbar {
-  min-height:75px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-}
-
-.logo {
-  font-family:'Orbitron',sans-serif;
-  font-size:17px;
-  font-weight:800;
-  color:var(--cyan);
-  text-shadow:0 0 15px rgba(0,234,255,.6);
-}
-
-.logo span {
-  color:white;
-}
-
-.nav-links {
-  display:flex;
-  align-items:center;
-  gap:20px;
-}
-
-.nav-links a {
-  font-size:14px;
-  color:#c5d5eb;
-  transition:.3s;
-}
-
-.nav-links a:hover {
-  color:var(--cyan);
-}
-
-.menu-btn {
-  display:none;
-  background:none;
-  color:var(--cyan);
-  border:1px solid var(--border);
-  padding:7px 12px;
-  border-radius:8px;
-  font-size:22px;
-}
-
-.hero {
-  min-height:590px;
-  display:flex;
-  align-items:center;
-  padding:75px 0;
-}
-
-.hero-content {
-  max-width:760px;
-}
-
-.tag {
-  display:inline-block;
-  padding:7px 15px;
-  border:1px solid var(--border);
-  border-radius:30px;
-  color:var(--cyan);
-  background:rgba(0,234,255,.06);
-  margin-bottom:22px;
-  font-size:13px;
-}
-
-.hero h1 {
-  font-size:clamp(37px,7vw,70px);
-  line-height:1.2;
-  margin-bottom:20px;
-  font-weight:800;
-}
-
-.hero h1 span {
-  color:var(--cyan);
-  text-shadow:0 0 25px rgba(0,234,255,.4);
-}
-
-.hero p {
-  color:var(--muted);
-  font-size:17px;
-  line-height:1.9;
-  max-width:650px;
-}
-
-.actions {
-  display:flex;
-  flex-wrap:wrap;
-  gap:13px;
-  margin-top:30px;
-}
-
-.btn {
-  display:inline-block;
-  padding:12px 23px;
-  border-radius:9px;
-  font-weight:700;
-  transition:.3s;
-  border:1px solid var(--cyan);
-}
-
-.btn-primary {
-  background:linear-gradient(120deg,var(--cyan),var(--blue));
-  color:#00101b;
-}
-
-.btn-outline {
-  color:var(--cyan);
-  background:transparent;
-}
-
-.btn:hover {
-  transform:translateY(-3px);
-  box-shadow:0 0 22px rgba(0,234,255,.25);
-}
-
-.stats {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:15px;
-  margin-top:45px;
-  max-width:650px;
-}
-
-.stat {
-  background:rgba(12,20,40,.8);
-  border:1px solid var(--border);
-  padding:19px;
-  border-radius:13px;
-  text-align:center;
-}
-
-.stat strong {
-  display:block;
-  font-family:'Orbitron',sans-serif;
-  font-size:23px;
-  color:var(--cyan);
-}
-
-.stat span {
-  color:var(--muted);
-  font-size:13px;
-}
-
-section {
-  padding:75px 0;
-}
-
-.section-title {
-  text-align:center;
-  margin-bottom:38px;
-}
-
-.section-title small {
-  color:var(--cyan);
-  letter-spacing:2px;
-  font-family:'Orbitron',sans-serif;
-  font-size:11px;
-}
-
-.section-title h2 {
-  font-size:clamp(27px,4vw,39px);
-  margin:10px 0;
-}
-
-.section-title p {
-  color:var(--muted);
-}
-
-.grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
-}
-
-.card {
-  background:linear-gradient(145deg,rgba(16,29,54,.95),rgba(8,15,32,.95));
-  border:1px solid var(--border);
-  border-radius:16px;
-  padding:24px;
-  transition:.3s;
-}
-
-.card:hover {
-  transform:translateY(-6px);
-  border-color:var(--cyan);
-  box-shadow:0 10px 35px rgba(0,234,255,.09);
-}
-
-.card-icon {
-  font-size:32px;
-  margin-bottom:14px;
-}
-
-.card h3 {
-  font-size:20px;
-  margin-bottom:9px;
-}
-
-.card p {
-  color:var(--muted);
-  line-height:1.8;
-  font-size:14px;
-}
-
-.card a {
-  display:inline-block;
-  color:var(--cyan);
-  margin-top:15px;
-  font-weight:600;
-}
-
-.about-box {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:35px;
-  align-items:center;
-}
-
-.about-visual {
-  min-height:280px;
-  display:grid;
-  place-items:center;
-  border:1px solid var(--border);
-  border-radius:20px;
-  background:radial-gradient(circle,rgba(0,234,255,.13),rgba(168,85,247,.08),transparent);
-}
-
-.about-visual div {
-  font-family:'Orbitron',sans-serif;
-  font-size:clamp(35px,7vw,65px);
-  font-weight:800;
-  color:var(--cyan);
-  text-shadow:0 0 30px var(--cyan);
-}
-
-.about-text h2 {
-  font-size:32px;
-  margin-bottom:15px;
-}
-
-.about-text p {
-  color:var(--muted);
-  line-height:1.9;
-  margin-bottom:15px;
-}
-
-.news-banner {
-  background:linear-gradient(110deg,rgba(0,234,255,.12),rgba(168,85,247,.12));
-  border:1px solid var(--border);
-  border-radius:20px;
-  padding:35px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-  flex-wrap:wrap;
-}
-
-.news-banner h3 {
-  font-size:25px;
-  margin-bottom:8px;
-}
-
-.news-banner p {
-  color:var(--muted);
-}
-
-.tool-box {
-  max-width:650px;
-  margin:auto;
-  background:var(--panel);
-  border:1px solid var(--border);
-  border-radius:17px;
-  padding:25px;
-}
-
-.tool-box h3 {
-  margin-bottom:15px;
-}
-
-.field {
-  width:100%;
-  padding:13px 15px;
-  background:#050b19;
-  color:white;
-  border:1px solid var(--border);
-  border-radius:9px;
-  outline:none;
-  margin:10px 0;
-  font-family:inherit;
-}
-
-.field:focus {
-  border-color:var(--cyan);
-}
-
-.tool-btn {
-  background:linear-gradient(120deg,var(--cyan),var(--blue));
-  border:0;
-  color:#00101b;
-  font-weight:700;
-  padding:12px 20px;
-  border-radius:8px;
-  margin-top:10px;
-}
-
-.result {
-  margin-top:15px;
-  color:var(--cyan);
-  line-height:1.8;
-  overflow-wrap:anywhere;
-}
-
-.quiz-option {
-  display:block;
-  width:100%;
-  text-align:left;
-  padding:12px;
-  margin:9px 0;
-  border:1px solid var(--border);
-  border-radius:9px;
-  background:#091329;
-  color:white;
-}
-
-.quiz-option:hover {
-  border-color:var(--cyan);
-}
-
-.faq-item {
-  border:1px solid var(--border);
-  background:var(--panel);
-  border-radius:10px;
-  margin:12px 0;
-  padding:17px;
-}
-
-.faq-item summary {
-  cursor:pointer;
-  font-weight:600;
-}
-
-.faq-item p {
-  color:var(--muted);
-  line-height:1.8;
-  padding-top:12px;
-}
-
-.contact {
-  text-align:center;
-  background:linear-gradient(120deg,rgba(0,234,255,.08),rgba(168,85,247,.08));
-  border:1px solid var(--border);
-  border-radius:20px;
-  padding:40px 20px;
-}
-
-footer {
-  border-top:1px solid var(--border);
-  padding:28px 0;
-  text-align:center;
-  color:var(--muted);
-  font-size:13px;
-}
-
-footer strong {
-  color:var(--cyan);
-}
-
-@media(max-width:800px) {
-  .menu-btn {display:block;}
-  .nav-links {
-    display:none;
-    position:absolute;
-    top:75px;
-    left:0;
-    width:100%;
-    background:#080f20;
-    border-bottom:1px solid var(--border);
-    padding:20px;
-    flex-direction:column;
-    align-items:flex-start;
-  }
-  .nav-links.show {display:flex;}
-  .grid {grid-template-columns:repeat(2,1fr);}
-  .about-box {grid-template-columns:1fr;}
-}
-
-@media(max-width:550px) {
-  .grid {grid-template-columns:1fr;}
-  .stats {grid-template-columns:1fr;}
-  .hero {min-height:auto;padding:65px 0;}
-  section {padding:55px 0;}
-  .news-banner {padding:23px;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#070b18;color:#edf4ff;font-family:Arial,sans-serif;line-height:1.7}
+a{color:inherit}
+header{position:sticky;top:0;z-index:100;background:#091226ee;backdrop-filter:blur(12px);border-bottom:1px solid #243858}
+.nav{max-width:1150px;margin:auto;padding:13px 18px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-weight:900;color:#5ce7ff;font-size:18px;text-decoration:none}
+.navlinks{display:flex;gap:8px;flex-wrap:wrap}
+.navlinks a{color:#c9d8f0;text-decoration:none;font-size:13px;padding:7px 10px;border-radius:7px}
+.navlinks a:hover{background:#142a49;color:#5ce7ff}
+.hero{min-height:540px;padding:90px 18px 75px;text-align:center;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 20%,#16396b 0%,#101738 38%,#070b18 75%);position:relative;overflow:hidden}
+.hero-content{max-width:850px;position:relative;z-index:2}
+.eyebrow{display:inline-block;color:#64eaff;border:1px solid #286083;background:#0c2339;padding:6px 14px;border-radius:30px;font-size:12px;letter-spacing:2px}
+.hero h1{font-size:clamp(34px,7vw,65px);line-height:1.15;margin:22px 0;color:#fff}
+.hero h1 span{color:#59e5ff}
+.hero p{color:#bdcbe3;max-width:680px;margin:0 auto 25px;font-size:16px}
+.btn{display:inline-block;text-decoration:none;padding:12px 20px;border-radius:9px;font-weight:bold;margin:5px;font-size:14px}
+.primary{background:linear-gradient(100deg,#15bce8,#7655ef);color:#fff}
+.secondary{border:1px solid #4d6e9e;color:#dcecff}
+section{max-width:1150px;margin:0 auto;padding:55px 18px}
+.section-title{text-align:center;margin-bottom:28px}
+.section-title h2{font-size:29px;color:#5ce5ff}
+.section-title p{color:#9eafca;margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:850px;margin:25px auto 0}
+.stat{background:#101c34;border:1px solid #263f65;border-radius:12px;padding:18px}
+.stat strong{display:block;color:#60e8ff;font-size:22px}
+.stat span{color:#aabbd7;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:linear-gradient(145deg,#111e38,#0c1428);border:1px solid #253d61;border-radius:15px;padding:22px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#45c9f1}
+.card .emoji{font-size:28px}
+.card h3{color:#e6f5ff;font-size:18px;margin:9px 0}
+.card p{color:#aebdd5;font-size:14px;margin-bottom:13px}
+.card a{color:#59e5ff;text-decoration:none;font-size:14px;font-weight:bold}
+.about{background:linear-gradient(120deg,#101d3a,#151234);border:1px solid #293e69;border-radius:18px;padding:28px}
+.about p{color:#c2d0e7;margin-top:10px}
+.notice{background:#0b293a;border-left:4px solid #42d9ff;border-radius:8px;padding:15px;color:#d4eaff;margin-top:16px;font-size:14px}
+.tool{background:#0d1830;border:1px solid #263d61;border-radius:14px;padding:20px}
+.tool h3{color:#60e6ff;margin-bottom:8px}
+input{width:100%;padding:12px;border-radius:8px;border:1px solid #355478;background:#080f20;color:white;margin:8px 0}
+.action{background:#17658a;color:white;border:0;padding:11px 15px;border-radius:8px;cursor:pointer;margin-top:5px}
+.result{color:#66e8ff;margin-top:10px;min-height:24px;font-size:14px}
+.quiz-options button{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;background:#14233e;color:#e7f2ff;border:1px solid #345071;border-radius:8px;cursor:pointer}
+footer{border-top:1px solid #243653;background:#080e1d;text-align:center;padding:35px 15px;color:#9aabc7}
+footer a{color:#59e5ff;text-decoration:none;margin:5px 8px;display:inline-block}
+footer p{font-size:13px;margin:7px}
+#matrix{position:absolute;inset:0;width:100%;height:100%;opacity:.14;pointer-events:none}
+@media(max-width:650px){
+ .nav{justify-content:center}
+ .navlinks{justify-content:center}
+ .hero{min-height:470px;padding:65px 16px}
+ .stats{grid-template-columns:1fr}
+ section{padding:40px 15px}
 }
 </style>
 </head>
-
 <body>
 
-<canvas id="matrix"></canvas>
-
 <header>
-  <div class="container navbar">
-    <a href="#" class="logo">IMRAN <span>CYBER</span></a>
-
-    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="#">Home</a>
-      <a href="#about">About</a>
-      <a href="courses.html">Courses</a>
-      <a href="news.html">Cyber News</a>
-      <a href="#tools">Tools</a>
-      <a href="#quiz">Quiz</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
+<div class="nav">
+<a class="logo" href="index.html">IMRAN CYBER ACADEMY</a>
+<nav class="navlinks">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="courses.html">Courses</a>
+<a href="news.html">Cyber News</a>
+<a href="career.html">Career</a>
+<a href="universe.html">Universe</a>
+<a href="legal.html">Legal</a>
+</nav>
+</div>
 </header>
 
 <main>
-
-<section class="hero">
-  <div class="container">
-    <div class="hero-content">
-
-      <span class="tag">⚡ BANGLA CYBER SECURITY LEARNING PLATFORM</span>
-
-      <h1>
-        ENTER THE WORLD OF
-        <span>CYBER SECURITY</span>
-      </h1>
-
-      <p>
-        প্রযুক্তির নিরাপদ ভবিষ্যৎ গড়তে শিখুন Cyber Security,
-        Ethical Hacking, Networking এবং Online Safety।
-        সহজ বাংলায় শুরু করুন আপনার Cyber Security Journey।
-      </p>
-
-      <div class="actions">
-        <a href="courses.html" class="btn btn-primary">🚀 Explore Courses</a>
-        <a href="news.html" class="btn btn-outline">📰 Latest Cyber News</a>
-      </div>
-
-      <div class="stats">
-        <div class="stat">
-          <strong>08+</strong>
-          <span>Learning Topics</span>
-        </div>
-        <div class="stat">
-          <strong>24/7</strong>
-          <span>Learn Anytime</span>
-        </div>
-        <div class="stat">
-          <strong>BD</strong>
-          <span>Bangla Learning</span>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
+<div class="hero" id="home">
+<canvas id="matrix"></canvas>
+<div class="hero-content">
+<div class="eyebrow">BANGLA CYBER SECURITY EDUCATION</div>
+<h1>Explore the World of <span>Cyber Security</span></h1>
+<p>শিখুন, অনুশীলন করুন এবং ডিজিটাল পৃথিবীকে নিরাপদ রাখতে নিজের দক্ষতা তৈরি করুন। সাইবার নিরাপত্তা শেখার যাত্রা শুরু হোক আজ থেকেই।</p>
+<a class="btn primary" href="courses.html">Explore Courses →</a>
+<a class="btn secondary" href="career.html">Career Roadmap</a>
+<div class="stats">
+<div class="stat"><strong>Learn</strong><span>Knowledge & Skills</span></div>
+<div class="stat"><strong>Practice</strong><span>Authorized Labs</span></div>
+<div class="stat"><strong>Protect</strong><span>Digital Safety</span></div>
+</div>
+</div>
+</div>
 
 <section id="about">
-  <div class="container about-box">
-
-    <div class="about-visual">
-      <div>ICA<span style="color:white">.BD</span></div>
-    </div>
-
-    <div class="about-text">
-      <span class="tag">ABOUT THE ACADEMY</span>
-      <h2>Welcome to IMRAN CYBER ACADEMY</h2>
-
-      <p>
-        IMRAN CYBER ACADEMY একটি বাংলা Cyber Security
-        Learning Platform। এখানে নতুন শিক্ষার্থীরা
-        Cyber Security-এর মৌলিক বিষয় থেকে শুরু করে
-        Ethical Hacking ও Digital Safety সম্পর্কে শিখতে পারবে।
-      </p>
-
-      <p>
-        আমাদের লক্ষ্য হলো সচেতন, দক্ষ এবং দায়িত্বশীল
-        Cyber Security Learner তৈরি করা।
-      </p>
-
-      <p><strong style="color:var(--cyan)">Founder: Imran</strong></p>
-
-      <a href="courses.html" class="btn btn-outline">Start Learning →</a>
-    </div>
-
-  </div>
+<div class="section-title">
+<h2>About Our Academy</h2>
+<p>Learn Ethically. Protect Responsibly.</p>
+</div>
+<div class="about">
+<h2 style="color:#5ce5ff">Welcome to IMRAN CYBER ACADEMY</h2>
+<p>IMRAN CYBER ACADEMY একটি শিক্ষামূলক প্ল্যাটফর্ম। এখানে বাংলা ভাষায় Cyber Security Awareness, Defensive Security, Networking এবং Digital Safety শেখার সুযোগ তৈরি করা হচ্ছে।</p>
+<p>আমাদের উদ্দেশ্য হলো শিক্ষার্থীদের প্রযুক্তিগত জ্ঞান, দায়িত্বশীলতা এবং নিরাপদ ডিজিটাল অভ্যাস গড়ে তুলতে সাহায্য করা।</p>
+<div class="notice">Founder & Platform Initiative: Imran</div>
+</div>
 </section>
 
-<section id="courses">
-  <div class="container">
-
-    <div class="section-title">
-      <small>LEARNING PROGRAMS</small>
-      <h2>Explore Our Courses</h2>
-      <p>শূন্য থেকে Cyber Security শেখা শুরু করুন।</p>
-    </div>
-
-    <div class="grid">
-
-      <article class="card">
-        <div class="card-icon">🛡️</div>
-        <h3>Cyber Security Basics</h3>
-        <p>Cyber Security-এর মৌলিক ধারণা ও নিরাপত্তার নিয়ম শিখুন।</p>
-        <a href="courses.html#basic">Learn More →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">💻</div>
-        <h3>Ethical Hacking</h3>
-        <p>অনুমতি নিয়ে নিরাপত্তা পরীক্ষা করার নৈতিক পদ্ধতি জানুন।</p>
-        <a href="courses.html#ethical">Learn More →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">🌐</div>
-        <h3>Networking</h3>
-        <p>IP Address, DNS, Router ও Network-এর ভিত্তি বুঝুন।</p>
-        <a href="courses.html#network">Learn More →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">🎣</div>
-        <h3>Phishing Awareness</h3>
-        <p>ভুয়া লিংক, প্রতারণামূলক ইমেইল ও স্ক্যাম চিনতে শিখুন।</p>
-        <a href="courses.html#phishing">Learn More →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">🔐</div>
-        <h3>Password Security</h3>
-        <p>শক্তিশালী পাসওয়ার্ড ও Two-Factor Authentication শিখুন।</p>
-        <a href="courses.html#password">Learn More →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">📱</div>
-        <h3>Mobile Security</h3>
-        <p>Android ও iPhone নিরাপদ রাখার প্রয়োজনীয় কৌশল জানুন।</p>
-        <a href="courses.html#mobile">Learn More →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">🖥️</div>
-        <h3>Web Security</h3>
-        <p>Website security এবং সাধারণ দুর্বলতা সম্পর্কে জানুন।</p>
-        <a href="courses.html#web">Learn More →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">🚨</div>
-        <h3>Online Fraud Safety</h3>
-        <p>অনলাইন প্রতারণা, OTP Scam ও Financial Fraud থেকে বাঁচুন।</p>
-        <a href="courses.html#fraud">Learn More →</a>
-      </article>
-
-      <article class="card">
-        <div class="card-icon">📚</div>
-        <h3>All Learning Materials</h3>
-        <p>সব কোর্স ও শেখার উপকরণ এক জায়গায় খুঁজে নিন।</p>
-        <a href="courses.html">Explore All →</a>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<section id="news">
-  <div class="container">
-
-    <div class="news-banner">
-      <div>
-        <span class="tag">LIVE CYBER INTELLIGENCE</span>
-        <h3>📰 Cyber News & Security Updates</h3>
-        <p>বাংলাদেশ ও বিশ্বের Cyber Security-এর সর্বশেষ খবর পড়ুন।</p>
-      </div>
-
-      <a href="news.html" class="btn btn-primary">Explore News →</a>
-    </div>
-
-  </div>
+<section id="learning">
+<div class="section-title">
+<h2>Explore Learning</h2>
+<p>তোমার শেখার যাত্রা শুরু করো</p>
+</div>
+<div class="grid">
+<div class="card"><div class="emoji">🎓</div><h3>Cyber Security Courses</h3><p>শুরু থেকে ধাপে ধাপে সাইবার নিরাপত্তা শেখো।</p><a href="courses.html">Explore Courses →</a></div>
+<div class="card"><div class="emoji">📰</div><h3>Cyber News</h3><p>প্রকাশিত সাইবার নিরাপত্তার খবর ও আপডেট পড়ো।</p><a href="news.html">Read News →</a></div>
+<div class="card"><div class="emoji">🌐</div><h3>Cyber Universe</h3><p>সাইবার ইন্টেলিজেন্স ও নিরাপত্তা তথ্যের কেন্দ্র।</p><a href="universe.html">Explore Universe →</a></div>
+<div class="card"><div class="emoji">🧭</div><h3>Career Roadmap</h3><p>Cyber Security Career শুরু করার ধাপে ধাপে গাইড।</p><a href="career.html">View Roadmap →</a></div>
+<div class="card"><div class="emoji">🛡️</div><h3>Digital Safety</h3><p>অনলাইন প্রতারণা, ফিশিং ও অ্যাকাউন্ট সুরক্ষা সম্পর্কে জানো।</p><a href="#tools">Explore Safety Tools →</a></div>
+<div class="card"><div class="emoji">⚖️</div><h3>Legal & Safety Center</h3><p>Ethical Use Policy, Privacy Policy ও Terms পড়ো।</p><a href="legal.html">Read Policies →</a></div>
+</div>
 </section>
 
 <section id="tools">
-  <div class="container">
-
-    <div class="section-title">
-      <small>SECURITY LAB</small>
-      <h2>Cyber Security Tools</h2>
-      <p>নিরাপত্তা সম্পর্কে শেখার জন্য কিছু শিক্ষামূলক টুল।</p>
-    </div>
-
-    <div class="tool-box">
-      <h3>🔐 Password Strength Checker</h3>
-
-      <input
-        type="password"
-        id="passwordInput"
-        class="field"
-        placeholder="Enter a sample password"
-        autocomplete="off"
-      >
-
-      <button class="tool-btn" onclick="checkPassword()">Check Password</button>
-
-      <div id="passwordResult" class="result">
-        এখানে ফলাফল দেখা যাবে।
-      </div>
-
-      <p style="color:var(--muted);font-size:12px;margin-top:12px">
-        সতর্কতা: নিজের আসল পাসওয়ার্ড কোনো অনলাইন পরীক্ষার ঘরে দেবেন না।
-        এই পরীক্ষাটি শুধু আপনার ব্রাউজারে চলে।
-      </p>
-    </div>
-
-    <div class="tool-box" style="margin-top:22px">
-      <h3>🎣 Phishing Awareness Challenge</h3>
-      <p style="color:var(--muted);line-height:1.8">
-        একটি অচেনা ব্যক্তি আপনাকে মেসেজ পাঠাল:
-        “আপনার অ্যাকাউন্ট বন্ধ হয়ে যাবে। এখনই অজানা লিংকে ক্লিক করে
-        OTP দিন।”
-      </p>
-
-      <button class="quiz-option" onclick="phishingAnswer(false)">
-        A. লিংকে ক্লিক করে OTP দেব।
-      </button>
-
-      <button class="quiz-option" onclick="phishingAnswer(true)">
-        B. লিংকে ক্লিক করব না, অফিসিয়াল মাধ্যমে যাচাই করব।
-      </button>
-
-      <div id="phishingResult" class="result"></div>
-    </div>
-
-  </div>
+<div class="section-title">
+<h2>Security Learning Tools</h2>
+<p>নিরাপদ শিক্ষামূলক টুল</p>
+</div>
+<div class="grid">
+<div class="tool">
+<h3>🔐 Password Strength Checker</h3>
+<p style="color:#adbed8;font-size:13px">এই পরীক্ষা শুধু তোমার ব্রাউজারে হয়। কোনো পাসওয়ার্ড সার্ভারে পাঠানো হয় না। বাস্তব পাসওয়ার্ড এখানে ব্যবহার না করাই ভালো।</p>
+<input id="password" type="password" placeholder="Sample password only">
+<button class="action" onclick="checkPassword()">Check Strength</button>
+<div class="result" id="passwordResult"></div>
+</div>
+<div class="tool">
+<h3>🧠 Cyber Safety Quiz</h3>
+<p style="color:#adbed8;font-size:14px" id="question">ফিশিং ইমেইল পেলে কী করবে?</p>
+<div class="quiz-options" id="answers">
+<button onclick="answer(false)">লিংকে ক্লিক করব</button>
+<button onclick="answer(true)">প্রেরক ও লিংক যাচাই করব</button>
+<button onclick="answer(false)">পাসওয়ার্ড পাঠাব</button>
+</div>
+<div class="result" id="quizResult"></div>
+</div>
+</div>
 </section>
 
-<section id="quiz">
-  <div class="container">
-
-    <div class="section-title">
-      <small>TEST YOUR KNOWLEDGE</small>
-      <h2>Cyber Security Quiz</h2>
-      <p>নিজের শেখা বিষয়গুলো যাচাই করুন।</p>
-    </div>
-
-    <div class="tool-box">
-      <h3 id="question">1. কোনটি শক্তিশালী পাসওয়ার্ডের বৈশিষ্ট্য?</h3>
-
-      <div id="answers">
-        <button class="quiz-option" onclick="answer(0)">A. নিজের নাম</button>
-        <button class="quiz-option" onclick="answer(1)">B. বড় ও ছোট অক্ষর, সংখ্যা এবং Symbol-এর মিশ্রণ</button>
-        <button class="quiz-option" onclick="answer(0)">C. 123456</button>
-      </div>
-
-      <div id="quizResult" class="result">প্রশ্ন: 1 / 5</div>
-
-      <button id="restartQuiz" class="tool-btn" onclick="restartQuiz()" style="display:none">
-        Restart Quiz
-      </button>
-    </div>
-
-  </div>
-</section>
-
-<section id="tips">
-  <div class="container">
-
-    <div class="section-title">
-      <small>STAY SAFE ONLINE</small>
-      <h2>Daily Cyber Safety Tips</h2>
-    </div>
-
-    <div class="grid">
-
-      <div class="card">
-        <div class="card-icon">🔑</div>
-        <h3>Strong Password</h3>
-        <p>প্রতিটি অ্যাকাউন্টের জন্য আলাদা ও শক্তিশালী পাসওয়ার্ড ব্যবহার করুন।</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🔒</div>
-        <h3>Enable 2FA</h3>
-        <p>গুরুত্বপূর্ণ অ্যাকাউন্টে Two-Factor Authentication চালু রাখুন।</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon">🚫</div>
-        <h3>Avoid Unknown Links</h3>
-        <p>অপরিচিত লিংক, ফাইল ও সন্দেহজনক অ্যাপ থেকে দূরে থাকুন।</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="container">
-
-    <div class="section-title">
-      <small>HELP CENTER</small>
-      <h2>Frequently Asked Questions</h2>
-    </div>
-
-    <details class="faq-item">
-      <summary>Cyber Security শেখা কি নতুনদের জন্য সম্ভব?</summary>
-      <p>অবশ্যই। কম্পিউটার ও ইন্টারনেটের প্রাথমিক ধারণা নিয়ে ধাপে ধাপে শুরু করতে পারেন।</p>
-    </details>
-
-    <details class="faq-item">
-      <summary>Ethical Hacking কী?</summary>
-      <p>অনুমতি নিয়ে কোনো সিস্টেমের নিরাপত্তা পরীক্ষা ও দুর্বলতা শনাক্ত করার প্রক্রিয়া।</p>
-    </details>
-
-    <details class="faq-item">
-      <summary>মোবাইল দিয়ে কি শেখা যাবে?</summary>
-      <p>হ্যাঁ। অনেক তাত্ত্বিক বিষয়, নিরাপত্তা ধারণা ও প্রাথমিক অনুশীলন মোবাইল দিয়েও শেখা যায়।</p>
-    </details>
-
-    <details class="faq-item">
-      <summary>Cyber News কোথায় পাব?</summary>
-      <p>আমাদের Cyber News পেজে সর্বশেষ খবর ও নিরাপত্তা আপডেট পাওয়া যাবে।</p>
-    </details>
-
-  </div>
+<section id="safety">
+<div class="section-title">
+<h2>Our Ethical Commitment</h2>
+<p>সাইবার নিরাপত্তা শিখি দায়িত্বশীলভাবে</p>
+</div>
+<div class="about">
+<p>আমাদের সব শিক্ষামূলক কনটেন্ট আইনসম্মত ও প্রতিরক্ষামূলক ব্যবহারের জন্য। নিজের বা লিখিত অনুমতি পাওয়া সিস্টেম ছাড়া কোনো নিরাপত্তা পরীক্ষা করা যাবে না।</p>
+<div class="notice">অননুমোদিত প্রবেশ, তথ্য চুরি, ফিশিং, ম্যালওয়্যার ছড়ানো বা অন্যের ক্ষতি করা সমর্থন করা হয় না। বিস্তারিত জানতে Legal & Safety Center পড়ুন।</div>
+<p><a class="btn secondary" href="legal.html">Read Legal Policies</a></p>
+</div>
 </section>
 
 <section id="contact">
-  <div class="container">
-
-    <div class="contact">
-      <span class="tag">CONNECT WITH US</span>
-      <h2 style="font-size:30px;margin-bottom:12px">Build Your Cyber Future</h2>
-
-      <p style="color:var(--muted);margin-bottom:22px">
-        Learn. Practice. Protect. Stay Ethical.
-      </p>
-
-      <a class="btn btn-primary"
-         href="https://github.com/imrantechbd/cyber-security-bangla"
-         target="_blank" rel="noopener">
-        <span aria-hidden="true">✏️</span> GitHub Repository
-      </a>
-
-      <p style="color:var(--muted);margin-top:20px">
-        IMRAN CYBER ACADEMY
-      </p>
-    </div>
-
-  </div>
+<div class="section-title">
+<h2>Start Your Journey</h2>
+<p>আজ থেকেই শেখা শুরু করো</p>
+</div>
+<div class="about" style="text-align:center">
+<h2 style="color:#5ce5ff">Build Skills. Stay Ethical.</h2>
+<p>নতুন কোর্স ও শিক্ষামূলক বিষয় ধাপে ধাপে যুক্ত করা হবে।</p>
+<a class="btn primary" href="courses.html">Start Learning</a>
+<a class="btn secondary" href="career.html">Career Roadmap</a>
+</div>
 </section>
-
 </main>
 
 <footer>
-  <div class="container">
-    <p>© <span id="year"></span> <strong>IMRAN CYBER ACADEMY</strong></p>
-    <p style="margin-top:7px">Learn Cyber Security • Stay Safe • Be Ethical</p>
-  </div>
+<p><strong>IMRAN CYBER ACADEMY</strong></p>
+<p>Learn Ethically. Protect Responsibly.</p>
+<p>
+<a href="index.html">Home</a>
+<a href="courses.html">Courses</a>
+<a href="news.html">Cyber News</a>
+<a href="career.html">Career</a>
+<a href="universe.html">Universe</a>
+<a href="legal.html">Legal & Safety</a>
+</p>
+<p>© <span id="year"></span> IMRAN CYBER ACADEMY. Educational platform.</p>
 </footer>
 
 <script>
-// MOBILE MENU
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
+document.getElementById("year").textContent=new Date().getFullYear();
 
-menuBtn.addEventListener("click", () => {
-  navLinks.classList.toggle("show");
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => navLinks.classList.remove("show"));
-});
-
-// FOOTER YEAR
-document.getElementById("year").textContent = new Date().getFullYear();
-
-// MATRIX BACKGROUND
-const canvas = document.getElementById("matrix");
-const ctx = canvas.getContext("2d");
-
-let width, height, columns, drops;
-const fontSize = 14;
-const characters = "01アイウエオカキクケコサシスセソ";
-
-function resizeMatrix() {
-  width = canvas.width = window.innerWidth;
-  height = canvas.height = window.innerHeight;
-  columns = Math.floor(width / fontSize);
-  drops = Array(columns).fill(1);
+function checkPassword(){
+ const p=document.getElementById("password").value;
+ const out=document.getElementById("passwordResult");
+ if(!p){out.textContent="একটি নমুনা পাসওয়ার্ড লিখো।";return;}
+ let score=0;
+ if(p.length>=12)score++;
+ if(/[a-z]/.test(p)&&/[A-Z]/.test(p))score++;
+ if(/[0-9]/.test(p))score++;
+ if(/[^A-Za-z0-9]/.test(p))score++;
+ const labels=["Weak","Fair","Good","Strong","Very Strong"];
+ out.textContent="Estimated strength: "+labels[score];
 }
 
-function drawMatrix() {
-  ctx.fillStyle = "rgba(5,8,22,0.08)";
-  ctx.fillRect(0,0,width,height);
-  ctx.fillStyle = "#00eaff";
-  ctx.font = fontSize + "px monospace";
-
-  for(let i=0;i<drops.length;i++) {
-    const char = characters[Math.floor(Math.random()*characters.length)];
-    ctx.fillText(char,i*fontSize,drops[i]*fontSize);
-
-    if(drops[i]*fontSize > height && Math.random() > 0.975) {
-      drops[i] = 0;
-    }
-    drops[i]++;
-  }
+let answered=false;
+function answer(correct){
+ if(answered)return;
+ answered=true;
+ document.getElementById("quizResult").textContent=
+ correct?"সঠিক উত্তর! সন্দেহজনক লিংক যাচাই করা জরুরি।":"ভুল উত্তর। অচেনা লিংকে ক্লিক করবে না।";
 }
 
+const canvas=document.getElementById("matrix");
+const ctx=canvas.getContext("2d");
+let drops=[],fontSize=14,columns=0;
+function resizeMatrix(){
+ canvas.width=window.innerWidth;
+ canvas.height=canvas.parentElement.offsetHeight;
+ columns=Math.floor(canvas.width/fontSize);
+ drops=Array(columns).fill(1);
+}
+function drawMatrix(){
+ ctx.fillStyle="rgba(7,11,24,0.12)";
+ ctx.fillRect(0,0,canvas.width,canvas.height);
+ ctx.fillStyle="#36d9a0";
+ ctx.font=fontSize+"px monospace";
+ const chars="01アイウエオ";
+ for(let i=0;i<drops.length;i++){
+  const char=chars[Math.floor(Math.random()*chars.length)];
+  ctx.fillText(char,i*fontSize,drops[i]*fontSize);
+  if(drops[i]*fontSize>canvas.height&&Math.random()>0.975)drops[i]=0;
+  drops[i]++;
+ }
+}
 resizeMatrix();
 window.addEventListener("resize",resizeMatrix);
-
-let matrixAnimation;
-if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  matrixAnimation = setInterval(drawMatrix,65);
+if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+ setInterval(drawMatrix,90);
 }
-
-// PASSWORD CHECKER
-function checkPassword() {
-  const password = document.getElementById("passwordInput").value;
-  const result = document.getElementById("passwordResult");
-
-  if(!password) {
-    result.textContent = "প্রথমে একটি sample password লিখুন।";
-    return;
-  }
-
-  let score = 0;
-
-  if(password.length >= 12) score++;
-  if(/[a-z]/.test(password)) score++;
-  if(/[A-Z]/.test(password)) score++;
-  if(/[0-9]/.test(password)) score++;
-  if(/[^A-Za-z0-9]/.test(password)) score++;
-
-  let message;
-
-  if(score <= 2) message = "দুর্বল পাসওয়ার্ড — আরও শক্তিশালী করুন।";
-  else if(score <= 3) message = "মাঝারি পাসওয়ার্ড — আরও উন্নত করুন।";
-  else message = "ভালো পাসওয়ার্ড — নিরাপত্তা বজায় রাখুন।";
-
-  result.textContent = message + " (Score: " + score + "/5)";
-}
-
-// PHISHING CHALLENGE
-function phishingAnswer(correct) {
-  const result = document.getElementById("phishingResult");
-
-  if(correct) {
-    result.textContent = "✅ সঠিক! অচেনা লিংকে ক্লিক করবেন না এবং OTP কাউকে দেবেন না।";
-  } else {
-    result.textContent = "❌ ভুল! এটি একটি সম্ভাব্য phishing scam। কখনো OTP দেবেন না।";
-  }
-}
-
-// QUIZ
-const questions = [
-  {
-    q:"1. কোনটি শক্তিশালী পাসওয়ার্ডের বৈশিষ্ট্য?",
-    a:["নিজের নাম","বিভিন্ন অক্ষর, সংখ্যা ও Symbol-এর মিশ্রণ","123456"],
-    c:1
-  },
-  {
-    q:"2. Phishing কী?",
-    a:["অনলাইন প্রতারণার কৌশল","একটি গেম","একটি অপারেটিং সিস্টেম"],
-    c:0
-  },
-  {
-    q:"3. OTP কার সঙ্গে শেয়ার করা উচিত?",
-    a:["বন্ধু","অপরিচিত ব্যক্তি","কারও সঙ্গে নয়"],
-    c:2
-  },
-  {
-    q:"4. 2FA-এর কাজ কী?",
-    a:["অতিরিক্ত নিরাপত্তা দেওয়া","ইন্টারনেট বন্ধ করা","ফাইল মুছে ফেলা"],
-    c:0
-  },
-  {
-    q:"5. Ethical Hacking করতে কী প্রয়োজন?",
-    a:["অনুমতি","গোপনে প্রবেশ","অন্যের পাসওয়ার্ড চুরি"],
-    c:0
-  }
-];
-
-let currentQuestion = 0;
-let quizScore = 0;
-let quizFinished = false;
-
-function showQuestion() {
-  const q = questions[currentQuestion];
-  document.getElementById("question").textContent = q.q;
-
-  const answers = document.getElementById("answers");
-  answers.innerHTML = "";
-
-  q.a.forEach((option,index) => {
-    const button = document.createElement("button");
-    button.className = "quiz-option";
-    button.textContent = option;
-    button.addEventListener("click",() => answer(index));
-    answers.appendChild(button);
-  });
-
-  document.getElementById("quizResult").textContent =
-    "প্রশ্ন: " + (currentQuestion+1) + " / " + questions.length;
-}
-
-function answer(selected) {
-  if(quizFinished) return;
-
-  if(selected === questions[currentQuestion].c) quizScore++;
-
-  currentQuestion++;
-
-  if(currentQuestion < questions.length) {
-    showQuestion();
-  } else {
-    quizFinished = true;
-    document.getElementById("question").textContent = "🎉 Quiz Completed!";
-    document.getElementById("answers").innerHTML = "";
-    document.getElementById("quizResult").textContent =
-      "আপনার স্কোর: " + quizScore + " / " + questions.length;
-
-    document.getElementById("restartQuiz").style.display = "inline-block";
-  }
-}
-
-function restartQuiz() {
-  currentQuestion = 0;
-  quizScore = 0;
-  quizFinished = false;
-
-  document.getElementById("restartQuiz").style.display = "none";
-  showQuestion();
-}
-
-showQuestion();
 </script>
 
-<!-- IMRAN AI CYBER ASSISTANT -->
 <script src="ai-assistant.js"></script>
-
 </body>
 </html>
