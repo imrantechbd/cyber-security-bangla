@@ -5,26 +5,33 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#070b18">
-<meta name="description" content="Independent Cybersecurity Intelligence Dashboard by IMRAN CYBER ACADEMY.">
+<meta name="description" content="Independent Cybersecurity Vulnerability Intelligence Dashboard by IMRAN CYBER ACADEMY.">
 <title>Cyber Intelligence | IMRAN CYBER ACADEMY</title>
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
+:root{
+ --bg:#070b18;
+ --panel:#101a30;
+ --cyan:#55e7ff;
+ --muted:#a9bad3;
+ --border:#263b60;
+}
 body{
- background:#070b18;
+ background:var(--bg);
  color:#eaf2ff;
  font-family:Arial,sans-serif;
  line-height:1.7;
 }
 header{
- padding:45px 16px;
+ padding:48px 16px;
  text-align:center;
  background:radial-gradient(circle at top,#153d65,#10152d 60%,#070b18);
  border-bottom:1px solid #24466b;
 }
-.brand{color:#55e7ff;letter-spacing:4px;font-size:12px}
+.brand{color:var(--cyan);letter-spacing:4px;font-size:12px}
 h1{
- color:#55e7ff;
+ color:var(--cyan);
  font-size:clamp(28px,6vw,46px);
  margin:12px 0;
  text-shadow:0 0 22px #00cfff;
@@ -50,19 +57,20 @@ nav a{
  border:1px solid #24466b;
  border-radius:8px;
 }
+nav a:hover{background:#18334c}
 main{max-width:1100px;margin:auto;padding:25px 15px}
 .panel{
- background:#101a30;
- border:1px solid #263b60;
+ background:var(--panel);
+ border:1px solid var(--border);
  border-radius:15px;
  padding:20px;
  margin-bottom:18px;
 }
-h2{color:#58e5ff;margin-bottom:10px;font-size:21px}
-.muted{color:#9fb2ce;font-size:13px}
+h2{color:var(--cyan);margin-bottom:10px;font-size:21px}
+.muted{color:var(--muted);font-size:13px}
 .stats{
  display:grid;
- grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+ grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
  gap:12px;
  margin:20px 0;
 }
@@ -74,11 +82,11 @@ h2{color:#58e5ff;margin-bottom:10px;font-size:21px}
 }
 .stat strong{
  display:block;
- color:#55e7ff;
- font-size:27px;
+ color:var(--cyan);
+ font-size:25px;
  overflow-wrap:anywhere;
 }
-.stat span{color:#a9bad3;font-size:12px}
+.stat span{color:var(--muted);font-size:12px}
 .controls{
  display:flex;
  gap:10px;
@@ -96,19 +104,19 @@ input,select{
 }
 button{
  background:linear-gradient(120deg,#087fa5,#5141a8);
- border:0;
+ border:1px solid #39799b;
  color:white;
  border-radius:9px;
  padding:11px 16px;
  font-weight:bold;
  cursor:pointer;
 }
-button:hover{filter:brightness(1.15)}
+button:disabled{opacity:.6;cursor:wait}
 .record{
  background:#0b1428;
  border:1px solid #263b60;
  border-radius:12px;
- padding:16px;
+ padding:17px;
  margin:12px 0;
 }
 .record h3{
@@ -116,7 +124,7 @@ button:hover{filter:brightness(1.15)}
  font-size:16px;
  overflow-wrap:anywhere;
 }
-.record p{color:#c0cde0;font-size:13px;margin-top:7px}
+.record p{color:#c0cde0;font-size:13px;margin-top:8px}
 .tag{
  display:inline-block;
  background:#18334c;
@@ -126,26 +134,44 @@ button:hover{filter:brightness(1.15)}
  font-size:11px;
  margin:7px 5px 0 0;
 }
-#status{color:#9fb2ce;font-size:13px;margin:10px 0}
-footer{
- text-align:center;
- padding:25px;
- color:#8da2bf;
- border-top:1px solid #263b60;
- font-size:13px;
+.record a,.source-link{
+ display:inline-block;
+ color:var(--cyan);
+ text-decoration:none;
+ font-size:12px;
+ font-weight:bold;
+ margin:12px 12px 0 0;
 }
-footer a{color:#65eaff;text-decoration:none;margin:5px}
+.record a:hover,.source-link:hover{text-decoration:underline}
+#status{color:var(--muted);font-size:13px;margin:10px 0}
 .notice{
- border-left:3px solid #55e7ff;
+ border-left:3px solid var(--cyan);
  background:#0b2233;
- padding:13px;
+ padding:15px;
  border-radius:8px;
  color:#c5d7e8;
  font-size:13px;
+ line-height:1.9;
 }
+.notice strong{color:var(--cyan)}
+.empty{
+ text-align:center;
+ padding:30px 10px;
+ color:var(--muted);
+}
+footer{
+ text-align:center;
+ padding:28px 15px;
+ color:#8da2bf;
+ border-top:1px solid var(--border);
+ font-size:13px;
+}
+footer strong{color:var(--cyan)}
+footer a{color:var(--cyan);text-decoration:none;margin:5px}
 @media(max-width:500px){
  .controls{flex-direction:column}
  input,select{width:100%;flex:auto}
+ .panel{padding:15px}
 }
 </style>
 </head>
@@ -154,7 +180,7 @@ footer a{color:#65eaff;text-decoration:none;margin:5px}
 
 <header>
  <div class="brand">IMRAN TECH BD PRESENTS</div>
- <h1>CYBER INTELLIGENCE</h1>
+ <h1>🌐 CYBER INTELLIGENCE</h1>
  <p>Independent Vulnerability Awareness Dashboard</p>
  <p class="muted">বাংলাদেশ ও বিশ্বের সাইবার নিরাপত্তা সচেতনতার জন্য</p>
 </header>
@@ -172,8 +198,8 @@ footer a{color:#65eaff;text-decoration:none;margin:5px}
 <section class="panel">
  <h2>Threat Intelligence Overview</h2>
  <p class="muted">
-  এই ড্যাশবোর্ডে সংরক্ষিত vulnerability dataset থেকে তথ্য দেখানো হয়।
-  এটি একটি স্বাধীন শিক্ষামূলক প্রকল্প।
+  CISA Known Exploited Vulnerabilities (KEV) Catalog
+  থেকে সংগৃহীত সংরক্ষিত vulnerability তথ্য।
  </p>
 
  <div class="stats">
@@ -181,48 +207,63 @@ footer a{color:#65eaff;text-decoration:none;margin:5px}
    <strong id="total">—</strong>
    <span>Loaded Records</span>
   </div>
-
   <div class="stat">
    <strong id="updated">—</strong>
    <span>Last Update</span>
   </div>
-
   <div class="stat">
-   <strong id="source">Dataset</strong>
-   <span>Data Category</span>
+   <strong id="version">—</strong>
+   <span>Catalog Version</span>
   </div>
  </div>
 
  <div class="notice">
-  <strong>সতর্কতা:</strong>
-  এখানে পরিচিতভাবে শোষিত দুর্বলতার তথ্য থাকতে পারে।
-  এটি লাইভ সাইবার আক্রমণের মানচিত্র নয় এবং বর্তমান আক্রমণের সংখ্যা দেখায় না।
-  তথ্যের মূল উৎস ডেটাসেটের metadata-তে সংরক্ষিত।
-  এই ওয়েবসাইট কোনো সরকারি সংস্থার অনুমোদিত বা পরিচালিত প্ল্যাটফর্ম নয়।
+  <strong>গুরুত্বপূর্ণ তথ্য:</strong>
+  এটি লাইভ সাইবার আক্রমণের মানচিত্র নয়।
+  এখানে CISA KEV Catalog-এ তালিকাভুক্ত পরিচিতভাবে
+  শোষিত দুর্বলতার তথ্য দেখানো হয়।
+  তথ্যের উৎস ও হালনাগাদের সময় দেখে মূল উৎসে যাচাই করুন।
+  IMRAN CYBER ACADEMY একটি স্বাধীন শিক্ষামূলক প্ল্যাটফর্ম;
+  কোনো সরকারি সংস্থার সঙ্গে অনুমোদিত বা affiliated নয়।
  </div>
+
+ <a class="source-link"
+ href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+ target="_blank" rel="noopener noreferrer">
+  VIEW OFFICIAL CISA KEV CATALOG →
+ </a>
 </section>
 
 <section class="panel">
  <h2>Vulnerability Intelligence</h2>
 
  <div class="controls">
-  <input
-   id="search"
-   type="search"
+  <input id="search" type="search"
    placeholder="CVE, vendor বা product দিয়ে খুঁজুন..."
-  >
+   aria-label="Search vulnerabilities">
 
-  <select id="filter">
+  <select id="filter" aria-label="Filter ransomware records">
    <option value="all">সব রেকর্ড</option>
    <option value="yes">Ransomware use: Known</option>
    <option value="no">Ransomware use: Unknown / No</option>
   </select>
 
-  <button onclick="loadData()">Refresh Data</button>
+  <button id="refresh" type="button">↻ Refresh Data</button>
  </div>
 
- <p id="status">ডেটা লোড হচ্ছে...</p>
- <div id="records"></div>
+ <p id="status" aria-live="polite">ডেটা লোড হচ্ছে...</p>
+ <div id="records" aria-live="polite"></div>
+</section>
+
+<section class="panel">
+ <h2>How to Use This Information</h2>
+ <p class="muted">
+  ১. CVE নম্বর দিয়ে দুর্বলতা খুঁজুন।<br>
+  ২. Vendor ও Product যাচাই করুন।<br>
+  ৩. নিজের বা অনুমোদিত সিস্টেমে প্রযোজ্য হলে
+  Vendor-এর নিরাপত্তা আপডেট অনুসরণ করুন।<br>
+  ৪. মূল তথ্যের জন্য CISA ও NVD-এর রেফারেন্স দেখুন।
+ </p>
 </section>
 
 </main>
@@ -235,42 +276,144 @@ footer a{color:#65eaff;text-decoration:none;margin:5px}
   <a href="index.html">Home</a> ·
   <a href="legal.html">Legal & Safety</a>
  </p>
+ <p>© <span id="year"></span> IMRAN TECH BD</p>
 </footer>
 
 <script>
-let allRecords=[];
+"use strict";
 
-function safe(value){
- return String(value ?? "").replace(/[&<>"']/g,char=>({
-  "&":"&amp;",
-  "<":"&lt;",
-  ">":"&gt;",
-  '"':"&quot;",
-  "'":"&#39;"
- }[char]));
+const DATA_URL = "data/cyber-intelligence.json";
+const recordsBox = document.getElementById("records");
+const statusBox = document.getElementById("status");
+const refreshButton = document.getElementById("refresh");
+
+let allRecords = [];
+
+document.getElementById("year").textContent =
+ new Date().getFullYear();
+
+function makeElement(tag, className, value){
+ const element = document.createElement(tag);
+ if(className) element.className = className;
+ if(value !== undefined) element.textContent = String(value);
+ return element;
 }
 
 function formatDate(value){
- if(!value)return "Not available";
+ if(!value) return "Not available";
 
- const date=new Date(value);
+ const date = new Date(value);
 
- return isNaN(date.getTime())
-  ? safe(value)
-  : date.toLocaleString("en-GB");
+ if(isNaN(date.getTime())) return "Not available";
+
+ return date.toLocaleString("en-GB", {
+  dateStyle:"medium",
+  timeStyle:"short",
+  timeZone:"Asia/Dhaka"
+ });
+}
+
+function isValidCVE(value){
+ return /^CVE-\d{4}-\d{4,}$/.test(String(value || ""));
+}
+
+function makeReference(url, label){
+ try{
+  const parsed = new URL(url);
+
+  if(
+   parsed.protocol !== "https:" ||
+   !["nvd.nist.gov","www.cisa.gov"].includes(parsed.hostname)
+  ){
+   return null;
+  }
+
+  const link = makeElement("a", "", label);
+  link.href = parsed.href;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  return link;
+ }catch{
+  return null;
+ }
+}
+
+function createRecord(item){
+ const card = makeElement("article", "record");
+
+ const cve = isValidCVE(item.cve) ? item.cve : "CVE unavailable";
+ const title = makeElement(
+  "h3",
+  "",
+  cve + " — " + (item.name || item.product || "Vulnerability")
+ );
+
+ card.append(title);
+
+ const vendor = makeElement("span", "tag", item.vendor || "Unknown vendor");
+ const product = makeElement("span", "tag", item.product || "Unknown product");
+ const ransomware = makeElement(
+  "span",
+  "tag",
+  "Ransomware: " + (item.ransomware_campaign || "Unknown")
+ );
+
+ card.append(vendor, product, ransomware);
+
+ card.append(makeElement(
+  "p",
+  "",
+  "Description: " + (item.description || "Not available")
+ ));
+
+ card.append(makeElement(
+  "p",
+  "",
+  "Date Added: " + formatDate(item.date_added)
+ ));
+
+ card.append(makeElement(
+  "p",
+  "",
+  "Remediation Due: " + formatDate(item.due_date)
+ ));
+
+ card.append(makeElement(
+  "p",
+  "",
+  "Required Action: " +
+  (item.required_action || "Review vendor guidance and apply relevant security updates.")
+ ));
+
+ if(isValidCVE(item.cve)){
+  const nvdLink = makeReference(
+   "https://nvd.nist.gov/vuln/detail/" + item.cve,
+   "VERIFY ON NVD →"
+  );
+
+  if(nvdLink) card.append(nvdLink);
+ }
+
+ const cisaLink = makeReference(
+  "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+  "OFFICIAL CISA CATALOG →"
+ );
+
+ if(cisaLink) card.append(cisaLink);
+
+ return card;
 }
 
 function render(){
+ recordsBox.replaceChildren();
 
- const query=document
-  .getElementById("search")
+ const query = document.getElementById("search")
   .value.toLowerCase().trim();
 
- const filter=document.getElementById("filter").value;
+ const filter = document.getElementById("filter").value;
 
- const filtered=allRecords.filter(item=>{
-
-  const text=[
+ const filtered = allRecords.filter(item => {
+  const text = [
    item.cve,
    item.vendor,
    item.product,
@@ -278,126 +421,107 @@ function render(){
    item.description
   ].join(" ").toLowerCase();
 
-  const ransomware=String(
+  const ransomware = String(
    item.ransomware_campaign || ""
   ).toLowerCase();
 
-  const matchesFilter=
-   filter==="all" ||
-   (filter==="yes" && ransomware==="known") ||
-   (filter==="no" && ransomware!=="known");
+  const matchesFilter =
+   filter === "all" ||
+   (filter === "yes" && ransomware === "known") ||
+   (filter === "no" && ransomware !== "known");
 
   return text.includes(query) && matchesFilter;
  });
 
- const container=document.getElementById("records");
-
  if(!filtered.length){
-  container.innerHTML=
-   "<p class='muted'>কোনো মিল পাওয়া যায়নি।</p>";
+  recordsBox.append(
+   makeElement("div", "empty", "কোনো মিল পাওয়া যায়নি।")
+  );
   return;
  }
 
- container.innerHTML=filtered.map(item=>`
+ const fragment = document.createDocumentFragment();
 
-  <article class="record">
+ filtered.forEach(item => {
+  fragment.append(createRecord(item));
+ });
 
-   <h3>
-    ${safe(item.cve || "CVE unavailable")}
-    — ${safe(item.name || item.product || "Vulnerability")}
-   </h3>
-
-   <span class="tag">
-    ${safe(item.vendor || "Unknown vendor")}
-   </span>
-
-   <span class="tag">
-    ${safe(item.product || "Unknown product")}
-   </span>
-
-   <p>
-    ${safe(item.description || "Description unavailable.")}
-   </p>
-
-   <p>
-    <strong>Date Added:</strong>
-    ${formatDate(item.date_added)}
-   </p>
-
-   <p>
-    <strong>Remediation Due:</strong>
-    ${formatDate(item.due_date)}
-   </p>
-
-   <p>
-    <strong>Ransomware Use:</strong>
-    ${safe(item.ransomware_campaign || "Unknown")}
-   </p>
-
-   <p>
-    <strong>Required Action:</strong>
-    ${safe(item.required_action || "Review the vulnerability details and apply security updates where appropriate.")}
-   </p>
-
-  </article>
-
- `).join("");
+ recordsBox.append(fragment);
 }
 
 async function loadData(){
-
- const status=document.getElementById("status");
-
- status.textContent="Cyber intelligence data লোড হচ্ছে...";
+ refreshButton.disabled = true;
+ refreshButton.textContent = "Loading...";
+ statusBox.textContent = "Cyber intelligence data লোড হচ্ছে...";
 
  try{
-
-  const response=await fetch(
-   "data/cyber-intelligence.json?refresh="+Date.now(),
+  const response = await fetch(
+   DATA_URL + "?refresh=" + Date.now(),
    {cache:"no-store"}
   );
 
   if(!response.ok){
-   throw new Error("HTTP "+response.status);
+   throw new Error("HTTP " + response.status);
   }
 
-  const data=await response.json();
+  const data = await response.json();
 
-  if(!Array.isArray(data.vulnerabilities)){
-   throw new Error("Invalid data format");
+  if(!data || !Array.isArray(data.vulnerabilities)){
+   throw new Error("Invalid dataset format");
   }
 
-  allRecords=data.vulnerabilities;
+  allRecords = data.vulnerabilities.filter(item =>
+   item && typeof item === "object" && !Array.isArray(item)
+  );
 
-  document.getElementById("total").textContent=
+  document.getElementById("total").textContent =
    allRecords.length;
 
-  document.getElementById("updated").textContent=
+  document.getElementById("updated").textContent =
    formatDate(data.updated);
 
-  document.getElementById("source").textContent=
-   "Vulnerability";
+  document.getElementById("version").textContent =
+   data.catalog_version || "Available";
 
-  status.textContent=
-   "ডেটা সফলভাবে লোড হয়েছে | মোট রেকর্ড: "+
-   allRecords.length;
+  statusBox.textContent =
+   "ডেটা সফলভাবে লোড হয়েছে • " +
+   allRecords.length + " Records • Source: " +
+   (data.source || "CISA KEV");
 
   render();
 
  }catch(error){
+  allRecords = [];
 
-  status.textContent=
-   "ডেটা লোড হয়নি। GitHub Actions এবং JSON ফাইল পরীক্ষা করো। ("+
-   error.message+")";
+  recordsBox.replaceChildren();
+  recordsBox.append(
+   makeElement(
+    "div",
+    "empty",
+    "ডেটা লোড হয়নি। পরে আবার চেষ্টা করো।"
+   )
+  );
 
+  statusBox.textContent =
+   "Unable to load dataset. Please check the data file and GitHub Actions.";
+
+  document.getElementById("total").textContent = "—";
+  document.getElementById("updated").textContent = "—";
+  document.getElementById("version").textContent = "—";
+
+ }finally{
+  refreshButton.disabled = false;
+  refreshButton.textContent = "↻ Refresh Data";
  }
 }
 
 document.getElementById("search")
- .addEventListener("input",render);
+ .addEventListener("input", render);
 
 document.getElementById("filter")
- .addEventListener("change",render);
+ .addEventListener("change", render);
+
+refreshButton.addEventListener("click", loadData);
 
 loadData();
 </script>
