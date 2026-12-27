@@ -5,12 +5,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#050816">
+<meta name="description" content="বাংলাদেশ ও বিশ্বের Cyber Security News, Vulnerability Updates এবং Security Awareness।">
 <title>Cyber News | IMRAN CYBER ACADEMY</title>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --bg:#050816;
+ --panel:#101b32;
+ --cyan:#55e7ff;
+ --muted:#aebed4;
+ --border:#263f61;
+}
 body{
- background:#050816;
+ background:var(--bg);
  color:#eaf6ff;
  font-family:Arial,sans-serif;
  min-height:100vh;
@@ -22,17 +30,17 @@ header{
  border-bottom:1px solid #164e75;
 }
 .logo{
- color:#55e7ff;
+ color:var(--cyan);
  font-size:13px;
  letter-spacing:5px;
 }
 h1{
  font-size:clamp(30px,7vw,52px);
- color:#55e7ff;
+ color:var(--cyan);
  margin:18px 0;
  text-shadow:0 0 25px #00cfff;
 }
-header p{color:#b8c9df}
+header p{color:#b8c9df;line-height:1.7}
 nav{
  text-align:center;
  padding:16px;
@@ -40,12 +48,13 @@ nav{
  border-bottom:1px solid #203858;
 }
 nav a{
- color:#55e7ff;
+ color:var(--cyan);
  text-decoration:none;
  margin:8px;
  font-size:14px;
 }
-main{max-width:1100px;margin:auto;padding:25px 16px}
+nav a:hover{text-decoration:underline}
+main{max-width:1150px;margin:auto;padding:28px 16px}
 .top{
  display:flex;
  justify-content:space-between;
@@ -53,10 +62,10 @@ main{max-width:1100px;margin:auto;padding:25px 16px}
  gap:15px;
  flex-wrap:wrap;
 }
-h2{color:#55e7ff}
-#status{font-size:12px;color:#9eb3ce;margin-top:6px}
+h2{color:var(--cyan)}
+#status{font-size:12px;color:#9eb3ce;margin-top:7px}
 button{
- border:1px solid #55e7ff;
+ border:1px solid var(--cyan);
  background:linear-gradient(120deg,#087fa5,#6545ba);
  color:white;
  padding:11px 17px;
@@ -64,9 +73,13 @@ button{
  cursor:pointer;
  font-weight:bold;
 }
+button:disabled{opacity:.6;cursor:wait}
 .filters{display:flex;gap:9px;flex-wrap:wrap;margin:25px 0}
-.filters button{background:#111e38;border-color:#263e61}
-.filters button.active{background:linear-gradient(120deg,#087fa5,#6545ba)}
+.filters button{background:#111e38;border-color:var(--border)}
+.filters button.active{
+ background:linear-gradient(120deg,#087fa5,#6545ba);
+ border-color:var(--cyan);
+}
 .grid{
  display:grid;
  grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));
@@ -74,207 +87,361 @@ button{
 }
 .card{
  background:linear-gradient(145deg,#101b32,#15142d);
- border:1px solid #263f61;
+ border:1px solid var(--border);
  border-radius:15px;
  padding:22px;
  box-shadow:0 10px 30px #0005;
- transition:.3s;
+ transition:.25s;
+ overflow-wrap:anywhere;
 }
 .card:hover{
- transform:translateY(-5px);
- border-color:#55e7ff;
+ transform:translateY(-4px);
+ border-color:var(--cyan);
  box-shadow:0 0 20px #00cfff25;
 }
 .tag{
  display:inline-block;
- color:#55e7ff;
+ color:var(--cyan);
  border:1px solid #23618b;
  padding:4px 10px;
  border-radius:30px;
  font-size:10px;
  letter-spacing:1px;
 }
-.card h3{color:#d9f6ff;margin:15px 0;font-size:19px}
-.card p{color:#aebed4;font-size:14px;line-height:1.7}
-.meta{color:#7f9bbd;font-size:11px;margin-top:15px}
+.card h3{color:#d9f6ff;margin:15px 0;font-size:19px;line-height:1.5}
+.card p{color:var(--muted);font-size:14px;line-height:1.8}
+.meta{color:#91a9c7;font-size:11px;margin-top:15px;line-height:1.8}
 .card a{
  display:inline-block;
  margin-top:17px;
- color:#55e7ff;
+ color:var(--cyan);
  text-decoration:none;
  font-weight:bold;
+ font-size:13px;
 }
+.card a:hover{text-decoration:underline}
 .empty{
  text-align:center;
  padding:45px 10px;
  color:#9eb3ce;
  grid-column:1/-1;
+ background:#101b32;
+ border:1px solid var(--border);
+ border-radius:14px;
 }
+.notice{
+ margin-top:30px;
+ padding:18px;
+ background:#0c1830;
+ border:1px solid #234567;
+ border-radius:12px;
+ color:#aebed4;
+ font-size:12px;
+ line-height:1.9;
+}
+.notice strong{color:var(--cyan)}
 footer{
  text-align:center;
  padding:35px 15px;
  border-top:1px solid #203858;
  color:#829bb8;
  margin-top:45px;
+ line-height:2;
 }
-footer strong{color:#55e7ff}
+footer strong{color:var(--cyan)}
+@media(max-width:500px){
+ header{padding:42px 12px}
+ main{padding:22px 12px}
+ .top button{width:100%}
+ .filters button{font-size:12px;padding:9px 12px}
+}
 </style>
 </head>
 
 <body>
 
 <header>
-<div class="logo">IMRAN TECH BD PRESENTS</div>
-<h1>📰 CYBER NEWS</h1>
-<p>বাংলাদেশ ও বিশ্বের সর্বশেষ Cyber Security Updates</p>
+ <div class="logo">IMRAN TECH BD PRESENTS</div>
+ <h1>📰 CYBER NEWS</h1>
+ <p>বাংলাদেশ ও বিশ্বের সর্বশেষ Cyber Security Updates</p>
 </header>
 
 <nav>
-<a href="index.html">⌂ Home</a>
-<a href="courses.html">Courses</a>
-<a href="news.html">Cyber News</a>
+ <a href="index.html">⌂ Home</a>
+ <a href="courses.html">Courses</a>
+ <a href="news.html">Cyber News</a>
+ <a href="universe.html">Intelligence</a>
+ <a href="legal.html">Legal</a>
 </nav>
 
 <main>
-<div class="top">
-<div>
-<h2>Latest Intelligence</h2>
-<div id="status">News loading...</div>
-</div>
-<button id="refresh">↻ Refresh News</button>
-</div>
 
-<div class="filters">
-<button class="active" data-filter="all">All News</button>
-<button data-filter="security">Security</button>
-<button data-filter="vulnerability">Vulnerability</button>
-<button data-filter="bangladesh">Bangladesh</button>
-</div>
+ <div class="top">
+  <div>
+   <h2>Latest Cyber Intelligence</h2>
+   <div id="status" aria-live="polite">News loading...</div>
+  </div>
+  <button id="refresh" type="button">↻ Refresh News</button>
+ </div>
 
-<div class="grid" id="newsList">
-<div class="empty">Loading Cyber News...</div>
-</div>
+ <div class="filters" aria-label="News categories">
+  <button class="active" data-filter="all" type="button">All News</button>
+  <button data-filter="security" type="button">Security</button>
+  <button data-filter="vulnerability" type="button">Vulnerability</button>
+  <button data-filter="bangladesh" type="button">Bangladesh</button>
+ </div>
+
+ <section class="grid" id="newsList" aria-live="polite">
+  <div class="empty">Loading Cyber News...</div>
+ </section>
+
+ <section class="notice">
+  <strong>NEWS SOURCE & COPYRIGHT NOTICE</strong>
+  <p>
+   এই ওয়েবসাইটে প্রদর্শিত সংবাদ বিভিন্ন RSS Feed ও
+   তৃতীয় পক্ষের প্রকাশিত উৎস থেকে সংগৃহীত।
+   প্রতিটি সংবাদের মূল প্রকাশক, শিরোনাম ও মূল লিংক
+   যথাসম্ভব সংরক্ষণ করা হয়।
+  </p>
+  <p>
+   সংবাদ, ছবি, ট্রেডমার্ক ও মূল কনটেন্টের অধিকার
+   সংশ্লিষ্ট প্রকাশক বা মালিকের। IMRAN CYBER ACADEMY
+   এসব সংবাদ প্রকাশকের মালিকানা দাবি করে না।
+  </p>
+  <p>
+   সম্পূর্ণ ও সর্বশেষ তথ্যের জন্য মূল প্রকাশকের
+   ওয়েবসাইট দেখুন। এই পেজটি স্বাধীন শিক্ষামূলক
+   ও তথ্যভিত্তিক প্ল্যাটফর্মের অংশ।
+  </p>
+ </section>
+
 </main>
 
 <footer>
-<strong>IMRAN CYBER ACADEMY</strong>
-<p>LEARN • SECURE • PROTECT</p>
-<p>Stay Aware. Stay Secure.</p>
+ <strong>IMRAN CYBER ACADEMY</strong>
+ <p>LEARN • SECURE • PROTECT</p>
+ <p>Stay Aware. Stay Secure.</p>
+ <p>© <span id="year"></span> IMRAN TECH BD</p>
 </footer>
 
 <script>
-const DATA_URL="data/cyber-news.json";
-const list=document.getElementById("newsList");
-const statusBox=document.getElementById("status");
-const refresh=document.getElementById("refresh");
+"use strict";
 
-let news=[];
-let filter="all";
+const DATA_URL = "data/cyber-news.json";
 
-function category(item){
- const text=(item.title+" "+item.description).toLowerCase();
- if(/bangladesh|dhaka/.test(text))return "bangladesh";
- if(/cve-|vulnerability|zero.day|patch|exploit/.test(text))return "vulnerability";
+const list = document.getElementById("newsList");
+const statusBox = document.getElementById("status");
+const refresh = document.getElementById("refresh");
+
+let news = [];
+let filter = "all";
+
+document.getElementById("year").textContent =
+ new Date().getFullYear();
+
+/* Category detection */
+function category(item) {
+ const text = (
+  String(item.title || "") + " " +
+  String(item.description || "")
+ ).toLowerCase();
+
+ if (/bangladesh|dhaka/.test(text)) {
+  return "bangladesh";
+ }
+
+ if (/cve-|vulnerability|zero.day|patch|exploit/.test(text)) {
+  return "vulnerability";
+ }
+
  return "security";
 }
 
-function dateFormat(value){
- const d=new Date(value);
- if(isNaN(d.getTime()))return "Date unavailable";
- return d.toLocaleString("en-GB",{
-  dateStyle:"medium",
-  timeStyle:"short",
-  timeZone:"Asia/Dhaka"
+/* Safe date formatting */
+function dateFormat(value) {
+ if (!value) return "Date unavailable";
+
+ const d = new Date(value);
+
+ if (isNaN(d.getTime())) {
+  return "Date unavailable";
+ }
+
+ return d.toLocaleString("en-GB", {
+  dateStyle: "medium",
+  timeStyle: "short",
+  timeZone: "Asia/Dhaka"
  });
 }
 
-function render(){
+/* Only accept valid HTTPS news URLs */
+function safeNewsURL(value) {
+ if (typeof value !== "string" || !value.trim()) {
+  return null;
+ }
+
+ try {
+  const url = new URL(value);
+
+  if (
+   url.protocol !== "https:" ||
+   !url.hostname ||
+   url.username ||
+   url.password
+  ) {
+   return null;
+  }
+
+  return url.href;
+ } catch {
+  return null;
+ }
+}
+
+/* Validate news records */
+function validateNews(items) {
+ if (!Array.isArray(items)) return [];
+
+ return items
+  .filter(item =>
+   item &&
+   typeof item === "object" &&
+   !Array.isArray(item)
+  )
+  .map(item => {
+   const safeLink = safeNewsURL(item.link);
+
+   if (!safeLink) return null;
+
+   return {
+    title: String(item.title || "Cyber Security Update").slice(0, 500),
+    description: String(item.description || "").slice(0, 3000),
+    source: String(item.source || "Original Publisher").slice(0, 150),
+    date: item.date || "",
+    link: safeLink
+   };
+  })
+  .filter(Boolean);
+}
+
+/* Render news cards safely */
+function render() {
  list.replaceChildren();
 
- const filtered=news.filter(item=>
-  filter==="all"||category(item)===filter
+ const filtered = news.filter(item =>
+  filter === "all" || category(item) === filter
  );
 
- if(!filtered.length){
-  const empty=document.createElement("div");
-  empty.className="empty";
-  empty.textContent="এই বিভাগে কোনো খবর পাওয়া যায়নি।";
+ if (!filtered.length) {
+  const empty = document.createElement("div");
+  empty.className = "empty";
+  empty.textContent = "এই বিভাগে কোনো খবর পাওয়া যায়নি।";
   list.append(empty);
   return;
  }
 
- filtered.forEach(item=>{
-  const card=document.createElement("article");
-  card.className="card";
+ filtered.forEach(item => {
+  const card = document.createElement("article");
+  card.className = "card";
 
-  const tag=document.createElement("span");
-  tag.className="tag";
-  tag.textContent=category(item).toUpperCase();
+  const tag = document.createElement("span");
+  tag.className = "tag";
+  tag.textContent = category(item).toUpperCase();
 
-  const title=document.createElement("h3");
-  title.textContent=item.title||"Cyber Security Update";
+  const title = document.createElement("h3");
+  title.textContent = item.title;
 
-  const desc=document.createElement("p");
-  desc.textContent=item.description||"মূল খবরটি পড়তে নিচের লিংকে যাও।";
+  const desc = document.createElement("p");
+  desc.textContent = item.description || "মূল খবরটি পড়তে নিচের লিংকে যাও।";
 
-  const meta=document.createElement("div");
-  meta.className="meta";
-  meta.textContent=(item.source||"News Source")+" • "+dateFormat(item.date);
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  meta.textContent =
+   "Publisher: " + item.source +
+   " • " + dateFormat(item.date);
 
-  const link=document.createElement("a");
-  link.href=item.link;
-  link.target="_blank";
-  link.rel="noopener noreferrer";
-  link.textContent="READ FULL NEWS →";
+  const link = document.createElement("a");
+  link.href = item.link;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = "READ ORIGINAL NEWS →";
 
-  card.append(tag,title,desc,meta,link);
+  card.append(tag, title, desc, meta, link);
   list.append(card);
  });
 }
 
-async function loadNews(){
- refresh.disabled=true;
- refresh.textContent="Loading...";
- statusBox.textContent="Checking latest news...";
+/* Load news JSON */
+async function loadNews() {
+ refresh.disabled = true;
+ refresh.textContent = "Loading...";
+ statusBox.textContent = "Checking latest news...";
 
- try{
-  const response=await fetch(DATA_URL+"?t="+Date.now(),{
-   cache:"no-store"
-  });
-  if(!response.ok)throw new Error("News data unavailable");
+ try {
+  const response = await fetch(
+   DATA_URL + "?t=" + Date.now(),
+   { cache: "no-store" }
+  );
 
-  const data=await response.json();
-  news=Array.isArray(data.news)?data.news:[];
+  if (!response.ok) {
+   throw new Error("News data unavailable");
+  }
 
-  statusBox.textContent=
-   "Last update: "+dateFormat(data.updated)+" • "+news.length+" Reports";
+  const data = await response.json();
+
+  news = validateNews(data.news);
+
+  statusBox.textContent =
+   "Last update: " + dateFormat(data.updated) +
+   " • " + news.length + " Reports";
 
   render();
- }catch(error){
+
+  if (!news.length) {
+   statusBox.textContent =
+    "No valid HTTPS news links available.";
+  }
+
+ } catch (error) {
   list.replaceChildren();
-  const empty=document.createElement("div");
-  empty.className="empty";
-  empty.textContent="News এখনো তৈরি হয়নি। GitHub Actions চালু করো।";
+
+  const empty = document.createElement("div");
+  empty.className = "empty";
+  empty.textContent =
+   "News data পাওয়া যাচ্ছে না। পরে আবার চেষ্টা করো।";
+
   list.append(empty);
-  statusBox.textContent="Waiting for automatic news update.";
- }finally{
-  refresh.disabled=false;
-  refresh.textContent="↻ Refresh News";
+
+  statusBox.textContent =
+   "Unable to load news. Please try again.";
+
+ } finally {
+  refresh.disabled = false;
+  refresh.textContent = "↻ Refresh News";
  }
 }
 
-document.querySelectorAll("[data-filter]").forEach(btn=>{
- btn.addEventListener("click",()=>{
-  document.querySelectorAll("[data-filter]").forEach(b=>b.classList.remove("active"));
+/* Category buttons */
+document.querySelectorAll("[data-filter]").forEach(btn => {
+ btn.addEventListener("click", () => {
+  document.querySelectorAll("[data-filter]").forEach(b => {
+   b.classList.remove("active");
+  });
+
   btn.classList.add("active");
-  filter=btn.dataset.filter;
+  filter = btn.dataset.filter;
   render();
  });
 });
 
-refresh.addEventListener("click",loadNews);
+/* Refresh */
+refresh.addEventListener("click", loadNews);
+
+/* Initial load */
 loadNews();
-setInterval(loadNews,300000);
+
+/* Automatic refresh every 5 minutes */
+setInterval(loadNews, 300000);
 </script>
 
 </body>
