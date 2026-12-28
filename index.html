@@ -1,249 +1,462 @@
-
 <!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#070b18">
-<title>IMRAN CYBER ACADEMY | Learn Cyber Security</title>
-<meta name="description" content="বাংলা ভাষায় Cyber Security, Ethical Hacking Awareness, Digital Safety এবং Cyber Career Learning Platform.">
+<meta name="theme-color" content="#080b19">
+<title>IMRAN CYBER ACADEMY | Explore Cyber World</title>
+<meta name="description" content="Explore Cyber Security, Technology, Digital Safety and Career Learning in Bangla.">
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:#070b18;color:#edf4ff;font-family:Arial,sans-serif;line-height:1.7}
-a{color:inherit}
-header{position:sticky;top:0;z-index:100;background:#091226ee;backdrop-filter:blur(12px);border-bottom:1px solid #243858}
-.nav{max-width:1150px;margin:auto;padding:13px 18px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-.logo{font-weight:900;color:#5ce7ff;font-size:18px;text-decoration:none}
-.navlinks{display:flex;gap:8px;flex-wrap:wrap}
-.navlinks a{color:#c9d8f0;text-decoration:none;font-size:13px;padding:7px 10px;border-radius:7px}
-.navlinks a:hover{background:#142a49;color:#5ce7ff}
-.hero{min-height:540px;padding:90px 18px 75px;text-align:center;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 20%,#16396b 0%,#101738 38%,#070b18 75%);position:relative;overflow:hidden}
-.hero-content{max-width:850px;position:relative;z-index:2}
-.eyebrow{display:inline-block;color:#64eaff;border:1px solid #286083;background:#0c2339;padding:6px 14px;border-radius:30px;font-size:12px;letter-spacing:2px}
-.hero h1{font-size:clamp(34px,7vw,65px);line-height:1.15;margin:22px 0;color:#fff}
-.hero h1 span{color:#59e5ff}
-.hero p{color:#bdcbe3;max-width:680px;margin:0 auto 25px;font-size:16px}
-.btn{display:inline-block;text-decoration:none;padding:12px 20px;border-radius:9px;font-weight:bold;margin:5px;font-size:14px}
-.primary{background:linear-gradient(100deg,#15bce8,#7655ef);color:#fff}
-.secondary{border:1px solid #4d6e9e;color:#dcecff}
-section{max-width:1150px;margin:0 auto;padding:55px 18px}
-.section-title{text-align:center;margin-bottom:28px}
-.section-title h2{font-size:29px;color:#5ce5ff}
-.section-title p{color:#9eafca;margin-top:6px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:850px;margin:25px auto 0}
-.stat{background:#101c34;border:1px solid #263f65;border-radius:12px;padding:18px}
-.stat strong{display:block;color:#60e8ff;font-size:22px}
-.stat span{color:#aabbd7;font-size:12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.card{background:linear-gradient(145deg,#111e38,#0c1428);border:1px solid #253d61;border-radius:15px;padding:22px;transition:.2s}
-.card:hover{transform:translateY(-4px);border-color:#45c9f1}
-.card .emoji{font-size:28px}
-.card h3{color:#e6f5ff;font-size:18px;margin:9px 0}
-.card p{color:#aebdd5;font-size:14px;margin-bottom:13px}
-.card a{color:#59e5ff;text-decoration:none;font-size:14px;font-weight:bold}
-.about{background:linear-gradient(120deg,#101d3a,#151234);border:1px solid #293e69;border-radius:18px;padding:28px}
-.about p{color:#c2d0e7;margin-top:10px}
-.notice{background:#0b293a;border-left:4px solid #42d9ff;border-radius:8px;padding:15px;color:#d4eaff;margin-top:16px;font-size:14px}
-.tool{background:#0d1830;border:1px solid #263d61;border-radius:14px;padding:20px}
-.tool h3{color:#60e6ff;margin-bottom:8px}
-input{width:100%;padding:12px;border-radius:8px;border:1px solid #355478;background:#080f20;color:white;margin:8px 0}
-.action{background:#17658a;color:white;border:0;padding:11px 15px;border-radius:8px;cursor:pointer;margin-top:5px}
-.result{color:#66e8ff;margin-top:10px;min-height:24px;font-size:14px}
-.quiz-options button{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;background:#14233e;color:#e7f2ff;border:1px solid #345071;border-radius:8px;cursor:pointer}
-footer{border-top:1px solid #243653;background:#080e1d;text-align:center;padding:35px 15px;color:#9aabc7}
-footer a{color:#59e5ff;text-decoration:none;margin:5px 8px;display:inline-block}
-footer p{font-size:13px;margin:7px}
-#matrix{position:absolute;inset:0;width:100%;height:100%;opacity:.14;pointer-events:none}
+body{
+ background:#080b19;color:#f4f7ff;
+ font-family:Arial,sans-serif;line-height:1.7;
+ overflow-x:hidden
+}
+a{text-decoration:none;color:inherit}
+:root{
+ --cyan:#55e8ff;--blue:#428bff;--purple:#9b70ff;
+ --muted:#a9b6d1;--panel:rgba(18,28,55,.72)
+}
+header{
+ position:sticky;top:0;z-index:99;
+ background:rgba(7,12,29,.88);
+ backdrop-filter:blur(18px);
+ border-bottom:1px solid rgba(100,150,255,.18)
+}
+.nav{
+ max-width:1200px;margin:auto;padding:14px 20px;
+ display:flex;align-items:center;justify-content:space-between;
+ gap:15px;flex-wrap:wrap
+}
+.logo{font-size:17px;font-weight:900;color:var(--cyan)}
+.logo span{color:white}
+.navlinks{display:flex;gap:5px;flex-wrap:wrap}
+.navlinks a{
+ padding:7px 10px;color:#c5d1e9;
+ font-size:13px;border-radius:8px;transition:.2s
+}
+.navlinks a:hover{color:var(--cyan);background:#172747}
+
+.hero{
+ min-height:620px;position:relative;overflow:hidden;
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;padding:90px 18px 75px;
+ background:
+ radial-gradient(ellipse at 15% 20%,rgba(25,100,210,.25),transparent 38%),
+ radial-gradient(ellipse at 85% 70%,rgba(117,57,220,.24),transparent 40%),
+ linear-gradient(135deg,#080d20,#10152e 55%,#090d20)
+}
+.hero:before,.hero:after{
+ content:"";position:absolute;border-radius:50%;
+ filter:blur(2px);pointer-events:none
+}
+.hero:before{
+ width:320px;height:320px;top:5%;left:-180px;
+ border:1px solid rgba(70,180,255,.2);
+ box-shadow:0 0 90px rgba(50,130,255,.12)
+}
+.hero:after{
+ width:380px;height:380px;bottom:-220px;right:-160px;
+ border:1px solid rgba(160,100,255,.25);
+ box-shadow:0 0 100px rgba(130,70,255,.15)
+}
+#particles{
+ position:absolute;inset:0;width:100%;height:100%;
+ pointer-events:none;opacity:.55
+}
+.hero-content{max-width:900px;position:relative;z-index:2}
+.eyebrow{
+ display:inline-block;padding:7px 17px;
+ border:1px solid rgba(85,232,255,.35);
+ border-radius:30px;color:var(--cyan);
+ background:rgba(30,100,150,.13);
+ font-size:11px;letter-spacing:2px
+}
+.hero h1{
+ font-size:clamp(38px,7vw,76px);
+ line-height:1.14;margin:25px 0 18px;
+ font-weight:900;letter-spacing:-1.5px
+}
+.gradient-text{
+ background:linear-gradient(90deg,#55e8ff,#6b9aff,#bd83ff);
+ -webkit-background-clip:text;background-clip:text;
+ color:transparent
+}
+.hero p{
+ max-width:700px;margin:auto;color:#bac8e1;
+ font-size:16px
+}
+.actions{margin-top:28px}
+.btn{
+ display:inline-block;padding:12px 22px;
+ border-radius:10px;font-size:14px;
+ font-weight:bold;margin:5px;transition:.25s
+}
+.btn-primary{
+ color:#071322;
+ background:linear-gradient(100deg,#55e8ff,#8b9cff,#b58aff);
+ box-shadow:0 8px 30px rgba(72,156,255,.2)
+}
+.btn-outline{
+ color:#e4edff;border:1px solid #52658c;
+ background:rgba(255,255,255,.04)
+}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
+.hero-note{
+ margin:42px auto 0;display:flex;
+ justify-content:center;gap:12px;flex-wrap:wrap
+}
+.note-item{
+ min-width:145px;padding:13px 20px;
+ background:rgba(20,35,68,.55);
+ border:1px solid rgba(120,160,230,.2);
+ border-radius:12px;backdrop-filter:blur(10px)
+}
+.note-item strong{display:block;color:var(--cyan);font-size:14px}
+.note-item span{font-size:11px;color:#aab8d2}
+
+section{max-width:1180px;margin:auto;padding:65px 20px}
+.section-heading{text-align:center;margin-bottom:32px}
+.section-heading small{
+ color:var(--purple);letter-spacing:2px;font-weight:bold
+}
+.section-heading h2{
+ font-size:clamp(25px,4vw,36px);
+ color:#f2f6ff;margin:5px 0
+}
+.section-heading p{color:var(--muted);font-size:14px}
+
+.glass{
+ background:linear-gradient(135deg,rgba(24,39,75,.75),rgba(15,21,46,.78));
+ border:1px solid rgba(119,158,231,.2);
+ border-radius:19px;backdrop-filter:blur(12px);
+ box-shadow:0 15px 45px rgba(0,0,0,.13)
+}
+.about{padding:30px}
+.about h2{color:var(--cyan);margin-bottom:12px}
+.about p{color:#c1cce1;margin:10px 0;font-size:15px}
+.about-tag{
+ display:inline-block;margin-top:12px;padding:7px 13px;
+ border-radius:8px;background:rgba(72,130,255,.12);
+ color:#a8c8ff;font-size:12px
+}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));
+ gap:17px
+}
+.card{
+ padding:23px;border-radius:17px;
+ background:linear-gradient(145deg,rgba(24,39,75,.78),rgba(12,18,40,.92));
+ border:1px solid rgba(113,150,219,.19);
+ transition:.3s;position:relative;overflow:hidden
+}
+.card:before{
+ content:"";position:absolute;top:0;left:0;width:100%;height:2px;
+ background:linear-gradient(90deg,transparent,var(--cyan),var(--purple),transparent);
+ opacity:.7
+}
+.card:hover{
+ transform:translateY(-6px);
+ border-color:rgba(85,232,255,.55);
+ box-shadow:0 15px 35px rgba(36,103,210,.13)
+}
+.card-icon{
+ width:48px;height:48px;display:grid;place-items:center;
+ border-radius:13px;background:rgba(72,135,255,.13);
+ font-size:25px;margin-bottom:15px
+}
+.card h3{font-size:18px;margin-bottom:8px;color:#f0f5ff}
+.card p{font-size:13px;color:#aab9d4;min-height:65px}
+.card a{display:inline-block;color:var(--cyan);font-size:13px;font-weight:bold;margin-top:13px}
+.card a:hover{color:white}
+
+.feature-row{
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:18px
+}
+.feature-box{padding:25px}
+.feature-box h3{color:var(--cyan);margin-bottom:8px}
+.feature-box p{color:#b6c4dc;font-size:14px}
+.feature-icon{font-size:27px;margin-bottom:10px}
+
+.cta{
+ text-align:center;padding:42px 20px;
+ background:
+ radial-gradient(ellipse at top left,rgba(52,132,255,.2),transparent 55%),
+ linear-gradient(130deg,#111c3c,#20163f);
+ border:1px solid rgba(129,145,255,.28);
+ border-radius:20px
+}
+.cta h2{font-size:28px;color:#fff}
+.cta p{color:#b8c7df;margin:9px 0 18px}
+
+footer{
+ background:#060a16;border-top:1px solid #1e3151;
+ padding:35px 15px;text-align:center;color:#8999b8
+}
+footer strong{color:var(--cyan);font-size:17px}
+footer a{display:inline-block;margin:7px;color:#b8c8e4;font-size:13px}
+footer a:hover{color:var(--cyan)}
+footer p{font-size:12px;margin:7px}
+
 @media(max-width:650px){
  .nav{justify-content:center}
  .navlinks{justify-content:center}
- .hero{min-height:470px;padding:65px 16px}
- .stats{grid-template-columns:1fr}
- section{padding:40px 15px}
+ .hero{min-height:570px;padding:65px 16px}
+ .hero h1{letter-spacing:-.5px}
+ .hero p{font-size:14px}
+ .note-item{min-width:120px;padding:11px}
+ section{padding:45px 15px}
+ .about{padding:22px}
+ .feature-row{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{transition:none!important}
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="nav">
-<a class="logo" href="index.html">IMRAN CYBER ACADEMY</a>
-<nav class="navlinks">
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="courses.html">Courses</a>
-<a href="news.html">Cyber News</a>
-<a href="career.html">Career</a>
-<a href="universe.html">Universe</a>
-<a href="legal.html">Legal</a>
-</nav>
-</div>
+ <div class="nav">
+  <a class="logo" href="index.html">IMRAN <span>CYBER ACADEMY</span></a>
+  <nav class="navlinks">
+   <a href="index.html">Home</a>
+   <a href="#about">About</a>
+   <a href="courses.html">Courses</a>
+   <a href="news.html">Cyber News</a>
+   <a href="career.html">Career</a>
+   <a href="universe.html">Universe</a>
+   <a href="legal.html">Legal</a>
+  </nav>
+ </div>
 </header>
 
 <main>
+
 <div class="hero" id="home">
-<canvas id="matrix"></canvas>
-<div class="hero-content">
-<div class="eyebrow">BANGLA CYBER SECURITY EDUCATION</div>
-<h1>Explore the World of <span>Cyber Security</span></h1>
-<p>শিখুন, অনুশীলন করুন এবং ডিজিটাল পৃথিবীকে নিরাপদ রাখতে নিজের দক্ষতা তৈরি করুন। সাইবার নিরাপত্তা শেখার যাত্রা শুরু হোক আজ থেকেই।</p>
-<a class="btn primary" href="courses.html">Explore Courses →</a>
-<a class="btn secondary" href="career.html">Career Roadmap</a>
-<div class="stats">
-<div class="stat"><strong>Learn</strong><span>Knowledge & Skills</span></div>
-<div class="stat"><strong>Practice</strong><span>Authorized Labs</span></div>
-<div class="stat"><strong>Protect</strong><span>Digital Safety</span></div>
-</div>
-</div>
+ <canvas id="particles"></canvas>
+ <div class="hero-content">
+  <div class="eyebrow">✦ IMRAN TECH BD PRESENTS ✦</div>
+
+  <h1>
+   Explore The<br>
+   <span class="gradient-text">Cyber Security World</span>
+  </h1>
+
+  <p>
+   প্রযুক্তির বিশাল জগৎকে জানুন নতুনভাবে।
+   বাংলা ভাষায় Cyber Security, Networking,
+   Digital Safety এবং Technology সম্পর্কে
+   জ্ঞান অর্জনের যাত্রা শুরু হোক এখান থেকেই।
+  </p>
+
+  <div class="actions">
+   <a class="btn btn-primary" href="courses.html">Explore Academy →</a>
+   <a class="btn btn-outline" href="universe.html">Discover Universe ↗</a>
+  </div>
+
+  <div class="hero-note">
+   <div class="note-item">
+    <strong>EDUCATION</strong>
+    <span>Knowledge for Everyone</span>
+   </div>
+   <div class="note-item">
+    <strong>TECHNOLOGY</strong>
+    <span>Discover New Ideas</span>
+   </div>
+   <div class="note-item">
+    <strong>CAREER</strong>
+    <span>Build Your Future</span>
+   </div>
+  </div>
+ </div>
 </div>
 
 <section id="about">
-<div class="section-title">
-<h2>About Our Academy</h2>
-<p>Learn Ethically. Protect Responsibly.</p>
-</div>
-<div class="about">
-<h2 style="color:#5ce5ff">Welcome to IMRAN CYBER ACADEMY</h2>
-<p>IMRAN CYBER ACADEMY একটি শিক্ষামূলক প্ল্যাটফর্ম। এখানে বাংলা ভাষায় Cyber Security Awareness, Defensive Security, Networking এবং Digital Safety শেখার সুযোগ তৈরি করা হচ্ছে।</p>
-<p>আমাদের উদ্দেশ্য হলো শিক্ষার্থীদের প্রযুক্তিগত জ্ঞান, দায়িত্বশীলতা এবং নিরাপদ ডিজিটাল অভ্যাস গড়ে তুলতে সাহায্য করা।</p>
-<div class="notice">Founder & Platform Initiative: Imran</div>
-</div>
+ <div class="section-heading">
+  <small>WHO WE ARE</small>
+  <h2>Welcome to Our Academy</h2>
+  <p>জ্ঞান ও প্রযুক্তির নতুন দিগন্ত</p>
+ </div>
+
+ <div class="glass about">
+  <h2>IMRAN CYBER ACADEMY</h2>
+  <p>
+   IMRAN CYBER ACADEMY একটি স্বাধীন শিক্ষামূলক প্ল্যাটফর্ম।
+   এখানে বাংলা ভাষায় Cyber Security Awareness, Networking,
+   Digital Safety এবং প্রযুক্তি বিষয়ক শিক্ষামূলক কনটেন্ট
+   প্রকাশ করা হয়।
+  </p>
+  <p>
+   আমাদের লক্ষ্য হলো প্রযুক্তি সম্পর্কে সঠিক ধারণা তৈরি করা,
+   শিক্ষার্থীদের জ্ঞান বাড়াতে সহায়তা করা এবং দায়িত্বশীল
+   ডিজিটাল নাগরিক হিসেবে গড়ে উঠতে উৎসাহ দেওয়া।
+  </p>
+  <span class="about-tag">✦ Independent Educational Initiative</span>
+ </div>
 </section>
 
-<section id="learning">
-<div class="section-title">
-<h2>Explore Learning</h2>
-<p>তোমার শেখার যাত্রা শুরু করো</p>
-</div>
-<div class="grid">
-<div class="card"><div class="emoji">🎓</div><h3>Cyber Security Courses</h3><p>শুরু থেকে ধাপে ধাপে সাইবার নিরাপত্তা শেখো।</p><a href="courses.html">Explore Courses →</a></div>
-<div class="card"><div class="emoji">📰</div><h3>Cyber News</h3><p>প্রকাশিত সাইবার নিরাপত্তার খবর ও আপডেট পড়ো।</p><a href="news.html">Read News →</a></div>
-<div class="card"><div class="emoji">🌐</div><h3>Cyber Universe</h3><p>সাইবার ইন্টেলিজেন্স ও নিরাপত্তা তথ্যের কেন্দ্র।</p><a href="universe.html">Explore Universe →</a></div>
-<div class="card"><div class="emoji">🧭</div><h3>Career Roadmap</h3><p>Cyber Security Career শুরু করার ধাপে ধাপে গাইড।</p><a href="career.html">View Roadmap →</a></div>
-<div class="card"><div class="emoji">🛡️</div><h3>Digital Safety</h3><p>অনলাইন প্রতারণা, ফিশিং ও অ্যাকাউন্ট সুরক্ষা সম্পর্কে জানো।</p><a href="#tools">Explore Safety Tools →</a></div>
-<div class="card"><div class="emoji">⚖️</div><h3>Legal & Safety Center</h3><p>Ethical Use Policy, Privacy Policy ও Terms পড়ো।</p><a href="legal.html">Read Policies →</a></div>
-</div>
+<section id="explore">
+ <div class="section-heading">
+  <small>DISCOVER MORE</small>
+  <h2>Explore Our Platform</h2>
+  <p>এক জায়গায় প্রয়োজনীয় শিক্ষামূলক বিভাগ</p>
+ </div>
+
+ <div class="grid">
+
+  <div class="card">
+   <div class="card-icon">🎓</div>
+   <h3>Academy & Courses</h3>
+   <p>Cyber Security ও Networking-এর মৌলিক ধারণা এবং শিক্ষামূলক বিষয় জানুন।</p>
+   <a href="courses.html">Explore Courses →</a>
+  </div>
+
+  <div class="card">
+   <div class="card-icon">📰</div>
+   <h3>Cyber News</h3>
+   <p>বাংলাদেশ ও বিশ্বের সাইবার নিরাপত্তা বিষয়ক প্রকাশিত খবর পড়ুন।</p>
+   <a href="news.html">Read Latest News →</a>
+  </div>
+
+  <div class="card">
+   <div class="card-icon">🌐</div>
+   <h3>Cyber Universe</h3>
+   <p>Cyber Intelligence ও Vulnerability সম্পর্কিত তথ্য ঘুরে দেখুন।</p>
+   <a href="universe.html">Explore Universe →</a>
+  </div>
+
+  <div class="card">
+   <div class="card-icon">🚀</div>
+   <h3>Career Roadmap</h3>
+   <p>Cyber Security ক্যারিয়ারের জন্য প্রয়োজনীয় জ্ঞান ও শেখার পথ জানুন।</p>
+   <a href="career.html">Discover Career →</a>
+  </div>
+
+  <div class="card">
+   <div class="card-icon">⚖️</div>
+   <h3>Legal & Safety</h3>
+   <p>গোপনীয়তা, প্ল্যাটফর্মের নীতিমালা ও দায়িত্বশীল ব্যবহার সম্পর্কে জানুন।</p>
+   <a href="legal.html">View Policies →</a>
+  </div>
+
+ </div>
 </section>
 
-<section id="tools">
-<div class="section-title">
-<h2>Security Learning Tools</h2>
-<p>নিরাপদ শিক্ষামূলক টুল</p>
-</div>
-<div class="grid">
-<div class="tool">
-<h3>🔐 Password Strength Checker</h3>
-<p style="color:#adbed8;font-size:13px">এই পরীক্ষা শুধু তোমার ব্রাউজারে হয়। কোনো পাসওয়ার্ড সার্ভারে পাঠানো হয় না। বাস্তব পাসওয়ার্ড এখানে ব্যবহার না করাই ভালো।</p>
-<input id="password" type="password" placeholder="Sample password only">
-<button class="action" onclick="checkPassword()">Check Strength</button>
-<div class="result" id="passwordResult"></div>
-</div>
-<div class="tool">
-<h3>🧠 Cyber Safety Quiz</h3>
-<p style="color:#adbed8;font-size:14px" id="question">ফিশিং ইমেইল পেলে কী করবে?</p>
-<div class="quiz-options" id="answers">
-<button onclick="answer(false)">লিংকে ক্লিক করব</button>
-<button onclick="answer(true)">প্রেরক ও লিংক যাচাই করব</button>
-<button onclick="answer(false)">পাসওয়ার্ড পাঠাব</button>
-</div>
-<div class="result" id="quizResult"></div>
-</div>
-</div>
+<section>
+ <div class="section-heading">
+  <small>OUR VISION</small>
+  <h2>Building Digital Awareness</h2>
+  <p>নিরাপদ প্রযুক্তি ব্যবহারের জন্য সচেতনতা</p>
+ </div>
+
+ <div class="feature-row">
+  <div class="glass feature-box">
+   <div class="feature-icon">🔷</div>
+   <h3>Knowledge & Education</h3>
+   <p>
+    প্রযুক্তি ও সাইবার নিরাপত্তা সম্পর্কে
+    সহজ ভাষায় শিক্ষামূলক ধারণা ছড়িয়ে দেওয়া।
+   </p>
+  </div>
+
+  <div class="glass feature-box">
+   <div class="feature-icon">🛡️</div>
+   <h3>Responsible Digital World</h3>
+   <p>
+    অনলাইন নিরাপত্তা, গোপনীয়তা এবং
+    আইনসম্মত প্রযুক্তি ব্যবহারে সচেতনতা তৈরি।
+   </p>
+  </div>
+ </div>
 </section>
 
-<section id="safety">
-<div class="section-title">
-<h2>Our Ethical Commitment</h2>
-<p>সাইবার নিরাপত্তা শিখি দায়িত্বশীলভাবে</p>
-</div>
-<div class="about">
-<p>আমাদের সব শিক্ষামূলক কনটেন্ট আইনসম্মত ও প্রতিরক্ষামূলক ব্যবহারের জন্য। নিজের বা লিখিত অনুমতি পাওয়া সিস্টেম ছাড়া কোনো নিরাপত্তা পরীক্ষা করা যাবে না।</p>
-<div class="notice">অননুমোদিত প্রবেশ, তথ্য চুরি, ফিশিং, ম্যালওয়্যার ছড়ানো বা অন্যের ক্ষতি করা সমর্থন করা হয় না। বিস্তারিত জানতে Legal & Safety Center পড়ুন।</div>
-<p><a class="btn secondary" href="legal.html">Read Legal Policies</a></p>
-</div>
+<section>
+ <div class="cta">
+  <h2>Your Journey Starts Here</h2>
+  <p>নতুন জ্ঞান অর্জন করুন, প্রযুক্তির জগৎ আবিষ্কার করুন।</p>
+  <a class="btn btn-primary" href="courses.html">Start Exploring →</a>
+  <a class="btn btn-outline" href="career.html">View Career Roadmap</a>
+ </div>
 </section>
 
-<section id="contact">
-<div class="section-title">
-<h2>Start Your Journey</h2>
-<p>আজ থেকেই শেখা শুরু করো</p>
-</div>
-<div class="about" style="text-align:center">
-<h2 style="color:#5ce5ff">Build Skills. Stay Ethical.</h2>
-<p>নতুন কোর্স ও শিক্ষামূলক বিষয় ধাপে ধাপে যুক্ত করা হবে।</p>
-<a class="btn primary" href="courses.html">Start Learning</a>
-<a class="btn secondary" href="career.html">Career Roadmap</a>
-</div>
-</section>
 </main>
 
 <footer>
-<p><strong>IMRAN CYBER ACADEMY</strong></p>
-<p>Learn Ethically. Protect Responsibly.</p>
-<p>
-<a href="index.html">Home</a>
-<a href="courses.html">Courses</a>
-<a href="news.html">Cyber News</a>
-<a href="career.html">Career</a>
-<a href="universe.html">Universe</a>
-<a href="legal.html">Legal & Safety</a>
-</p>
-<p>© <span id="year"></span> IMRAN CYBER ACADEMY. Educational platform.</p>
+ <p><strong>IMRAN CYBER ACADEMY</strong></p>
+ <p>IMRAN TECH BD PRESENTS</p>
+ <p>
+  <a href="index.html">Home</a>
+  <a href="courses.html">Courses</a>
+  <a href="news.html">Cyber News</a>
+  <a href="career.html">Career</a>
+  <a href="universe.html">Universe</a>
+  <a href="legal.html">Legal & Safety</a>
+ </p>
+ <p>© <span id="year"></span> IMRAN CYBER ACADEMY. Independent Educational Platform.</p>
 </footer>
 
 <script>
-document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("year").textContent =
+ new Date().getFullYear();
 
-function checkPassword(){
- const p=document.getElementById("password").value;
- const out=document.getElementById("passwordResult");
- if(!p){out.textContent="একটি নমুনা পাসওয়ার্ড লিখো।";return;}
- let score=0;
- if(p.length>=12)score++;
- if(/[a-z]/.test(p)&&/[A-Z]/.test(p))score++;
- if(/[0-9]/.test(p))score++;
- if(/[^A-Za-z0-9]/.test(p))score++;
- const labels=["Weak","Fair","Good","Strong","Very Strong"];
- out.textContent="Estimated strength: "+labels[score];
-}
-
-let answered=false;
-function answer(correct){
- if(answered)return;
- answered=true;
- document.getElementById("quizResult").textContent=
- correct?"সঠিক উত্তর! সন্দেহজনক লিংক যাচাই করা জরুরি।":"ভুল উত্তর। অচেনা লিংকে ক্লিক করবে না।";
-}
-
-const canvas=document.getElementById("matrix");
+const canvas=document.getElementById("particles");
 const ctx=canvas.getContext("2d");
-let drops=[],fontSize=14,columns=0;
-function resizeMatrix(){
+let points=[];
+let animationId=null;
+
+function resizeCanvas(){
  canvas.width=window.innerWidth;
  canvas.height=canvas.parentElement.offsetHeight;
- columns=Math.floor(canvas.width/fontSize);
- drops=Array(columns).fill(1);
+ points=Array.from({length:Math.min(65,Math.floor(canvas.width/15))},()=>({
+  x:Math.random()*canvas.width,
+  y:Math.random()*canvas.height,
+  vx:(Math.random()-.5)*.35,
+  vy:(Math.random()-.5)*.35,
+  r:Math.random()*1.7+.5
+ }));
 }
-function drawMatrix(){
- ctx.fillStyle="rgba(7,11,24,0.12)";
- ctx.fillRect(0,0,canvas.width,canvas.height);
- ctx.fillStyle="#36d9a0";
- ctx.font=fontSize+"px monospace";
- const chars="01アイウエオ";
- for(let i=0;i<drops.length;i++){
-  const char=chars[Math.floor(Math.random()*chars.length)];
-  ctx.fillText(char,i*fontSize,drops[i]*fontSize);
-  if(drops[i]*fontSize>canvas.height&&Math.random()>0.975)drops[i]=0;
-  drops[i]++;
+
+function draw(){
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+ for(let i=0;i<points.length;i++){
+  const p=points[i];
+  p.x+=p.vx;p.y+=p.vy;
+  if(p.x<0||p.x>canvas.width)p.vx*=-1;
+  if(p.y<0||p.y>canvas.height)p.vy*=-1;
+
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+  ctx.fillStyle="#65dfff";
+  ctx.fill();
+
+  for(let j=i+1;j<points.length;j++){
+   const q=points[j];
+   const dx=p.x-q.x,dy=p.y-q.y;
+   const dist=Math.sqrt(dx*dx+dy*dy);
+   if(dist<115){
+    ctx.beginPath();
+    ctx.moveTo(p.x,p.y);
+    ctx.lineTo(q.x,q.y);
+    ctx.strokeStyle="rgba(85,180,255,"+(1-dist/115)*.22+")";
+    ctx.stroke();
+   }
+  }
  }
+ animationId=requestAnimationFrame(draw);
 }
-resizeMatrix();
-window.addEventListener("resize",resizeMatrix);
+
+resizeCanvas();
 if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
- setInterval(drawMatrix,90);
+ draw();
 }
+window.addEventListener("resize",resizeCanvas);
 </script>
 
 <script src="ai-assistant.js"></script>
