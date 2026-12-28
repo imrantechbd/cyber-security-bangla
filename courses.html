@@ -2,278 +2,1155 @@
 <html lang="bn">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Courses | IMRAN CYBER ACADEMY</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d1c">
+<title>Cyber Security Courses | IMRAN CYBER ACADEMY</title>
+<meta name="description" content="বাংলায় Cyber Security, Networking, Ethical Hacking এবং Digital Safety শেখার স্বাধীন শিক্ষামূলক প্ল্যাটফর্ম।">
+
 <style>
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
 body{
- margin:0;
- background:#080d1c;
- color:#e8f2ff;
- font-family:Arial,sans-serif;
- line-height:1.8;
+ background:#080d1c;color:#eaf2ff;
+ font-family:Arial,sans-serif;line-height:1.8;
+ overflow-x:hidden
 }
+:root{
+ --cyan:#55e8ff;--blue:#438cff;
+ --purple:#a477ff;--muted:#aabbd5;
+ --panel:#121c35;--border:#29496b
+}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+
+/* HEADER */
 header{
- text-align:center;
- padding:55px 18px;
- background:linear-gradient(135deg,#101d3d,#182b50,#241746);
- border-bottom:1px solid #42d9ff;
+ text-align:center;padding:48px 18px 35px;
+ background:
+ radial-gradient(ellipse at top,rgba(48,119,255,.25),transparent 65%),
+ linear-gradient(135deg,#101d3d,#182b50,#241746);
+ border-bottom:1px solid var(--cyan)
 }
-header h1{color:#55e7ff;font-size:30px}
-header p{color:#c3d8ef}
+.brand{
+ color:var(--cyan);font-size:clamp(23px,5vw,35px);
+ font-weight:900
+}
+header h2{
+ font-size:clamp(20px,4vw,29px);
+ margin-top:8px;color:white
+}
+header p{color:#c3d8ef;margin-top:8px}
+.header-tag{
+ display:inline-block;margin-top:15px;
+ border:1px solid #4e7197;border-radius:30px;
+ padding:5px 14px;color:#aeefff;font-size:11px
+}
+
+/* NAV */
 nav{
- display:flex;justify-content:center;flex-wrap:wrap;
- gap:12px;padding:16px;background:#0d1428;
- position:sticky;top:0;z-index:5;
+ position:sticky;top:0;z-index:20;
+ display:flex;justify-content:flex-start;
+ gap:9px;padding:13px 14px;
+ background:rgba(9,17,36,.97);
+ border-bottom:1px solid #233d5b;
+ overflow-x:auto;white-space:nowrap;
+ scrollbar-width:thin
 }
 nav a{
- color:#60e5ff;text-decoration:none;
- border:1px solid #245a79;padding:8px 14px;
- border-radius:9px;
+ flex-shrink:0;color:var(--cyan);
+ border:1px solid #245a79;
+ padding:8px 14px;border-radius:10px;
+ font-size:13px;transition:.2s
 }
-main{max-width:900px;margin:auto;padding:20px}
-h2{color:#65e8ff}
+nav a:hover,nav a:focus{
+ background:#17405a;color:white;
+ border-color:var(--cyan)
+}
+
+/* LAYOUT */
+main{max-width:1050px;margin:auto;padding:20px}
+.intro{
+ background:linear-gradient(140deg,#142747,#171b3c);
+ border:1px solid #315477;
+ border-radius:18px;padding:23px;
+ margin:20px 0
+}
+.intro h2{color:var(--cyan);margin-bottom:8px}
+.intro p{color:#c2d0e6;font-size:14px}
+
+/* STATS */
+.stats{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:12px;margin:20px 0
+}
+.stat{
+ text-align:center;padding:16px 8px;
+ background:#111d35;border:1px solid #29496b;
+ border-radius:13px
+}
+.stat strong{
+ display:block;font-size:24px;color:var(--cyan)
+}
+.stat span{font-size:11px;color:#aabbd5}
+
+/* PROGRESS */
+.progress-box{
+ padding:19px;background:#111d35;
+ border:1px solid #29496b;border-radius:15px;
+ margin:20px 0
+}
+.progress-title{
+ display:flex;justify-content:space-between;
+ gap:10px;flex-wrap:wrap
+}
+.progress-title strong{color:var(--cyan)}
+.progress-track{
+ height:11px;background:#07101e;
+ border-radius:20px;overflow:hidden;margin-top:12px
+}
+#progress-fill{
+ height:100%;width:0%;
+ background:linear-gradient(90deg,#00d9ff,#9c73ff);
+ transition:width .3s
+}
+
+/* SEARCH */
+.search-box{
+ margin:25px 0 15px
+}
+.search-box label{
+ display:block;color:var(--cyan);
+ font-weight:bold;margin-bottom:8px
+}
+#lesson-search{
+ width:100%;padding:14px 16px;
+ background:#101a30;border:1px solid #315477;
+ color:white;border-radius:12px;outline:none
+}
+#lesson-search:focus{border-color:var(--cyan)}
+#lesson-search::placeholder{color:#8398b6}
+.search-hint{font-size:11px;color:#8ea4c2;margin-top:6px}
+
+/* COURSE */
 .course{
  background:linear-gradient(145deg,#111d35,#15172e);
  border:1px solid #29496b;
- border-radius:15px;padding:20px;
- margin:22px 0;
+ border-radius:17px;padding:23px;
+ margin:23px 0;
  box-shadow:0 8px 25px #0005;
+ scroll-margin-top:145px
 }
-.course h2{margin-top:0}
+.course h2{
+ color:var(--cyan);
+ font-size:clamp(20px,4vw,28px);
+ margin-bottom:8px
+}
+.course-desc{
+ color:#aebed7;font-size:13px;
+ margin-bottom:16px
+}
+.level{
+ display:inline-block;
+ padding:4px 10px;border-radius:20px;
+ background:#20365b;color:#aeefff;
+ font-size:11px;margin-bottom:12px
+}
+
+/* LESSON */
 .lesson{
  background:#0b1427;
  border:1px solid #273e5b;
- border-radius:10px;
- margin:12px 0;
- overflow:hidden;
+ border-radius:12px;
+ margin:12px 0;overflow:hidden
 }
 .lesson summary{
- cursor:pointer;padding:14px;
+ cursor:pointer;padding:14px 16px;
  color:#80eaff;font-weight:bold;
+ font-size:15px;list-style-position:inside
 }
-.lesson-content{padding:5px 16px 16px}
-.lesson-content h3{color:#a78bfa}
-button{
- background:linear-gradient(90deg,#087fa5,#6846c7);
- color:white;border:0;padding:11px 18px;
- border-radius:8px;cursor:pointer;font-size:15px;
+.lesson summary:hover{background:#12233d}
+.lesson-content{
+ padding:5px 17px 18px;
+ color:#d0dbee;font-size:14px
 }
+.lesson-content h3{
+ color:#b79aff;margin:13px 0 7px
+}
+.lesson-content p{margin:9px 0}
+.lesson-content ul,.lesson-content ol{
+ padding-left:23px;margin:10px 0
+}
+.lesson-content li{margin:5px 0}
+.lesson-content strong{color:#8fefff}
+.tip{
+ margin:13px 0;padding:13px;
+ border-left:3px solid var(--cyan);
+ background:#10263b;border-radius:7px
+}
+.warning{
+ margin:13px 0;padding:13px;
+ border-left:3px solid #ffbd69;
+ background:#2a2130;border-radius:7px
+}
+.complete-btn{
+ margin-top:13px;padding:9px 13px;
+ border:1px solid #3c718e;
+ background:#102c42;color:#8fefff;
+ border-radius:8px;cursor:pointer;font-size:12px
+}
+.complete-btn.done{
+ background:#16432e;color:#9cffc2;
+ border-color:#3d9567
+}
+
+/* ROADMAP */
+.roadmap{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:12px;margin:18px 0
+}
+.road-step{
+ background:#111d35;border:1px solid #29496b;
+ border-radius:12px;padding:16px
+}
+.road-step strong{color:var(--cyan)}
+.road-step p{font-size:12px;color:#afbed5;margin-top:5px}
+
+/* QUIZ */
+.quiz{
+ background:linear-gradient(135deg,#172747,#211a42);
+ border:1px solid #4a5489;
+ border-radius:17px;padding:22px;margin:25px 0
+}
+.quiz h2{color:var(--cyan);margin-bottom:8px}
+.quiz-question{
+ padding:15px 0;border-bottom:1px solid #ffffff18
+}
+.quiz-question p{font-weight:bold;margin-bottom:10px}
+.quiz-question label{
+ display:block;padding:7px 10px;
+ margin:6px 0;border:1px solid #334b6b;
+ border-radius:8px;font-size:13px;
+ cursor:pointer
+}
+.quiz-question label:hover{background:#26345a}
+.quiz-question input{margin-right:7px}
+#quiz-result{
+ margin-top:15px;color:#9fffd0;
+ font-weight:bold
+}
+
+/* GLOSSARY */
+.glossary{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:10px;margin-top:15px
+}
+.glossary-item{
+ background:#111d35;border:1px solid #29496b;
+ border-radius:10px;padding:13px
+}
+.glossary-item strong{color:var(--cyan)}
+.glossary-item p{font-size:12px;color:#b9c7dc}
+
+/* FOOTER */
 footer{
- text-align:center;padding:30px;
- background:#0d1428;color:#9db4cf;
- margin-top:40px;
+ margin-top:45px;text-align:center;
+ padding:32px 15px;background:#0d1428;
+ border-top:1px solid #263d5b;color:#9db4cf
+}
+footer h3{color:var(--cyan)}
+footer a{display:inline-block;margin:6px;color:#aeefff;font-size:13px}
+
+@media(max-width:600px){
+ main{padding:12px}
+ header{padding:35px 12px 27px}
+ .course{padding:17px}
+ .stats{gap:7px}
+ .stat strong{font-size:20px}
+ .stat span{font-size:10px}
+ .roadmap{grid-template-columns:1fr}
+ .glossary{grid-template-columns:1fr}
+ .lesson summary{font-size:14px;padding:13px}
+ .lesson-content{padding:5px 13px 16px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{transition:none!important}
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<h1>💎 IMRAN CYBER ACADEMY</h1>
-<h2>CYBER SECURITY COURSES</h2>
-<p>বাংলায় শিখুন • বুঝুন • নিরাপদ থাকুন</p>
+ <div class="brand">💎 IMRAN CYBER ACADEMY</div>
+ <h2>CYBER SECURITY LEARNING CENTER</h2>
+ <p>বাংলায় শিখুন • বুঝুন • নিরাপদ থাকুন</p>
+ <div class="header-tag">✦ IMRAN TECH BD PRESENTS ✦</div>
 </header>
 
-<nav>
-<a href="index.html">Home</a>
-<a href="#basic">Basics</a>
-<a href="#ethical">Ethical Hacking</a>
-<a href="#network">Networking</a>
-<a href="#phishing">Phishing</a>
-<a href="#password">Password</a>
+<nav aria-label="Course navigation">
+ <a href="index.html">⌂ Home</a>
+ <a href="#basic">Basics</a>
+ <a href="#ethical">Ethical Hacking</a>
+ <a href="#network">Networking</a>
+ <a href="#phishing">Phishing</a>
+ <a href="#password">Password</a>
+ <a href="#mobile">Mobile</a>
+ <a href="#web">Web Security</a>
+ <a href="#malware">Malware</a>
+ <a href="#cloud">Cloud</a>
+ <a href="#career">Career</a>
 </nav>
 
 <main>
 
-<h2>📚 আমাদের কোর্সসমূহ</h2>
-<p>প্রতিটি লেসন খুলে বিস্তারিত পড়ুন। Beginner শিক্ষার্থীদের জন্য সাজানো হয়েছে।</p>
+<div class="intro">
+ <h2>🎓 Welcome to Cyber Security Academy</h2>
+ <p>
+ এখানে একদম Beginner পর্যায় থেকে Cyber Security শেখা শুরু করতে পারবে।
+ প্রতিটি Module-এর Lesson খুলে পড়ো, প্রয়োজনীয় নোট তৈরি করো এবং
+ শেষে Quiz দিয়ে নিজের জ্ঞান যাচাই করো।
+ </p>
+</div>
 
+<div class="stats">
+ <div class="stat">
+  <strong>15+</strong>
+  <span>Learning Modules</span>
+ </div>
+ <div class="stat">
+  <strong>50+</strong>
+  <span>Lessons & Topics</span>
+ </div>
+ <div class="stat">
+  <strong>100%</strong>
+  <span>Self Learning</span>
+ </div>
+</div>
+
+<div class="progress-box">
+ <div class="progress-title">
+  <strong>📊 Your Learning Progress</strong>
+  <span id="progress-text">0 Lessons Completed</span>
+ </div>
+ <div class="progress-track">
+  <div id="progress-fill"></div>
+ </div>
+ <p class="search-hint">Lesson শেষে Mark as Completed চাপলে Progress আপডেট হবে।</p>
+</div>
+
+<div class="search-box">
+ <label for="lesson-search">🔎 Search Courses & Lessons</label>
+ <input id="lesson-search" type="search"
+ placeholder="যেমন: Phishing, Password, Networking, HTTPS...">
+ <p class="search-hint">কোর্স বা Lesson-এর নাম লিখে খুঁজে দেখো।</p>
+</div>
+
+<h2 style="color:#65e8ff;margin:25px 0 10px">📚 Our Learning Modules</h2>
+
+<!-- 01 -->
 <section class="course" id="basic">
-<h2>01. Cyber Security Fundamentals</h2>
-<p>Cyber Security-এর প্রাথমিক ধারণা।</p>
+ <span class="level">BEGINNER</span>
+ <h2>01. Cyber Security Fundamentals</h2>
+ <p class="course-desc">সাইবার নিরাপত্তার ভিত্তি ও মৌলিক ধারণা।</p>
 
-<details class="lesson">
-<summary>Lesson 1: Cyber Security কী?</summary>
-<div class="lesson-content">
-<h3>Cyber Security পরিচিতি</h3>
-<p>Cyber Security হলো কম্পিউটার, মোবাইল, নেটওয়ার্ক, সার্ভার এবং ডিজিটাল তথ্যকে অননুমোদিত প্রবেশ, ক্ষতি ও আক্রমণ থেকে রক্ষা করার পদ্ধতি।</p>
-<p>উদাহরণ: নিজের Facebook Account-এ শক্তিশালী Password ও 2FA ব্যবহার করা।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 1: Cyber Security কী?</summary>
+  <div class="lesson-content">
+   <h3>Cyber Security পরিচিতি</h3>
+   <p>Cyber Security হলো Computer, Mobile, Network, Server এবং Digital Information-কে অননুমোদিত প্রবেশ, ক্ষতি ও আক্রমণ থেকে রক্ষা করার পদ্ধতি।</p>
+   <p>উদাহরণ: নিজের Account-এ শক্তিশালী Password এবং 2FA ব্যবহার করা।</p>
+   <div class="tip">💡 মনে রাখবে: Cyber Security শুধু Hacker থেকে বাঁচা নয়; নিজের Digital Life নিরাপদ রাখাও এর অংশ।</div>
+  </div>
+ </details>
 
-<details class="lesson">
-<summary>Lesson 2: কেন Cyber Security প্রয়োজন?</summary>
-<div class="lesson-content">
-<p>আমরা প্রতিদিন Internet ব্যবহার করি। ব্যক্তিগত ছবি, ব্যাংকিং তথ্য, ইমেইল ও গুরুত্বপূর্ণ ফাইল অনলাইনে থাকে। এগুলো নিরাপদ রাখতে Cyber Security প্রয়োজন।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 2: কেন Cyber Security প্রয়োজন?</summary>
+  <div class="lesson-content">
+   <p>ব্যক্তিগত ছবি, ব্যাংকিং তথ্য, Email, Password ও গুরুত্বপূর্ণ ফাইল নিরাপদ রাখতে Cyber Security প্রয়োজন।</p>
+   <ul><li>ব্যক্তিগত তথ্যের গোপনীয়তা রক্ষা।</li><li>অনলাইন প্রতারণা থেকে সচেতন থাকা।</li><li>ডিভাইস ও নেটওয়ার্ক নিরাপদ রাখা।</li><li>প্রতিষ্ঠানের তথ্য সুরক্ষা করা।</li></ul>
+  </div>
+ </details>
 
-<details class="lesson">
-<summary>Lesson 3: CIA Triad</summary>
-<div class="lesson-content">
-<h3>তিনটি গুরুত্বপূর্ণ নীতি</h3>
-<ul>
-<li>Confidentiality: তথ্য গোপন রাখা।</li>
-<li>Integrity: তথ্যের সঠিকতা বজায় রাখা।</li>
-<li>Availability: প্রয়োজনের সময় তথ্য পাওয়া।</li>
-</ul>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 3: CIA Triad</summary>
+  <div class="lesson-content">
+   <h3>তিনটি গুরুত্বপূর্ণ নীতি</h3>
+   <ul>
+    <li><strong>Confidentiality:</strong> তথ্য গোপন রাখা।</li>
+    <li><strong>Integrity:</strong> তথ্যের সঠিকতা বজায় রাখা।</li>
+    <li><strong>Availability:</strong> প্রয়োজনের সময় তথ্য পাওয়া।</li>
+   </ul>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 4: Threat, Vulnerability ও Risk</summary>
+  <div class="lesson-content">
+   <ul>
+    <li><strong>Threat:</strong> ক্ষতি করার সম্ভাব্য কারণ বা ঘটনা।</li>
+    <li><strong>Vulnerability:</strong> সিস্টেমের দুর্বলতা।</li>
+    <li><strong>Risk:</strong> দুর্বলতা কাজে লাগলে ক্ষতি হওয়ার সম্ভাবনা ও প্রভাব।</li>
+   </ul>
+  </div>
+ </details>
 </section>
 
+<!-- 02 -->
 <section class="course" id="ethical">
-<h2>02. Ethical Hacking Introduction</h2>
-<p>অনুমতি নিয়ে নিরাপত্তা পরীক্ষা করার প্রাথমিক শিক্ষা।</p>
+ <span class="level">BEGINNER TO INTERMEDIATE</span>
+ <h2>02. Ethical Hacking Introduction</h2>
+ <p class="course-desc">অনুমতি নিয়ে নিরাপত্তা পরীক্ষা করার প্রাথমিক শিক্ষা।</p>
 
-<details class="lesson">
-<summary>Lesson 1: Ethical Hacking কী?</summary>
-<div class="lesson-content">
-<p>Ethical Hacking হলো মালিকের স্পষ্ট অনুমতি নিয়ে কোনো সিস্টেমের নিরাপত্তা দুর্বলতা খুঁজে বের করা, যাতে সেগুলো ঠিক করা যায়।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 1: Ethical Hacking কী?</summary>
+  <div class="lesson-content">
+   <p>মালিকের স্পষ্ট অনুমতি নিয়ে কোনো সিস্টেমের নিরাপত্তা দুর্বলতা খুঁজে বের করাকে Ethical Hacking বলে। উদ্দেশ্য হলো দুর্বলতা ঠিক করতে সাহায্য করা।</p>
+   <div class="warning">⚠️ অনুমতি ছাড়া অন্যের Account, Website বা Network পরীক্ষা করবে না।</div>
+  </div>
+ </details>
 
-<details class="lesson">
-<summary>Lesson 2: Hacker-এর ধরন</summary>
-<div class="lesson-content">
-<ul>
-<li>White Hat: অনুমতি নিয়ে নিরাপত্তা পরীক্ষা করে।</li>
-<li>Black Hat: ক্ষতিকর বা বেআইনি উদ্দেশ্যে আক্রমণ করে।</li>
-<li>Grey Hat: অনুমতি ছাড়া পরীক্ষা করতে পারে, যা ঝুঁকিপূর্ণ ও অননুমোদিত হতে পারে।</li>
-</ul>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 2: Hacker-এর ধরন</summary>
+  <div class="lesson-content">
+   <ul>
+    <li><strong>White Hat:</strong> অনুমতি নিয়ে নিরাপত্তা পরীক্ষা করে।</li>
+    <li><strong>Black Hat:</strong> ক্ষতিকর বা বেআইনি উদ্দেশ্যে কাজ করে।</li>
+    <li><strong>Grey Hat:</strong> কখনো অনুমতি ছাড়া পরীক্ষা করতে পারে; এতে আইনগত ও নৈতিক ঝুঁকি রয়েছে।</li>
+   </ul>
+  </div>
+ </details>
 
-<details class="lesson">
-<summary>Lesson 3: Ethical Rules</summary>
-<div class="lesson-content">
-<p>সবসময় লিখিত অনুমতি নাও। অন্যের Account, Website বা Network-এ অনুমতি ছাড়া প্রবেশের চেষ্টা করবে না।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 3: Ethical Hacking Rules</summary>
+  <div class="lesson-content">
+   <ul><li>লিখিত অনুমতি নিতে হবে।</li><li>নির্ধারিত Scope মেনে কাজ করতে হবে।</li><li>ব্যক্তিগত তথ্যের গোপনীয়তা রক্ষা করতে হবে।</li><li>পাওয়া দুর্বলতা দায়িত্বশীলভাবে জানাতে হবে।</li></ul>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 4: Ethical Hacking-এর ধাপ</summary>
+  <div class="lesson-content">
+   <ol><li>Planning ও Scope নির্ধারণ।</li><li>অনুমোদিত Information Gathering।</li><li>নিরাপত্তা পরীক্ষা।</li><li>ফলাফল বিশ্লেষণ।</li><li>Report তৈরি ও Fix যাচাই।</li></ol>
+  </div>
+ </details>
 </section>
 
+<!-- 03 -->
 <section class="course" id="network">
-<h2>03. Computer Networking</h2>
+ <span class="level">BEGINNER</span>
+ <h2>03. Computer Networking</h2>
+ <p class="course-desc">Network, IP, DNS ও Internet-এর ভিত্তি।</p>
 
-<details class="lesson">
-<summary>Lesson 1: Network কী?</summary>
-<div class="lesson-content">
-<p>একাধিক কম্পিউটার বা ডিভাইস একে অপরের সঙ্গে তথ্য আদান-প্রদান করলে তাকে Network বলা হয়।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 1: Network কী?</summary>
+  <div class="lesson-content">
+   <p>একাধিক Computer বা Device একে অপরের সঙ্গে তথ্য আদান-প্রদান করলে তাকে Network বলে।</p>
+   <p>উদাহরণ: বাসার Wi-Fi-তে Mobile, Laptop ও Smart TV সংযুক্ত থাকা।</p>
+  </div>
+ </details>
 
-<details class="lesson">
-<summary>Lesson 2: IP Address</summary>
-<div class="lesson-content">
-<p>IP Address হলো Network-এ কোনো ডিভাইসকে শনাক্ত করার একটি Address। যেমন: 192.168.1.1 একটি Private IPv4 Address-এর উদাহরণ।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 2: IP Address</summary>
+  <div class="lesson-content">
+   <p>IP Address হলো Network-এ Device শনাক্ত ও যোগাযোগের জন্য ব্যবহৃত Address।</p>
+   <p>উদাহরণ: 192.168.1.1 একটি Private IPv4 Address।</p>
+   <h3>IP-এর ধরন</h3>
+   <ul><li>IPv4</li><li>IPv6</li><li>Private IP</li><li>Public IP</li></ul>
+  </div>
+ </details>
 
-<details class="lesson">
-<summary>Lesson 3: DNS কী?</summary>
-<div class="lesson-content">
-<p>DNS Domain Name-কে IP Address-এ রূপান্তর করতে সাহায্য করে। ফলে Website-এর নাম লিখে সহজে প্রবেশ করা যায়।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 3: DNS কী?</summary>
+  <div class="lesson-content">
+   <p>DNS Domain Name-কে IP Address-এ রূপান্তর করতে সাহায্য করে। যেমন Website-এর নাম দিয়ে Server খুঁজে পাওয়া যায়।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 4: Router ও Switch</summary>
+  <div class="lesson-content">
+   <p><strong>Router:</strong> বিভিন্ন Network-এর মধ্যে Traffic পরিচালনা করে।</p>
+   <p><strong>Switch:</strong> Local Network-এর Device-গুলোর মধ্যে যোগাযোগে সাহায্য করে।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 5: TCP ও UDP</summary>
+  <div class="lesson-content">
+   <p><strong>TCP:</strong> নির্ভরযোগ্য ও সংযোগভিত্তিক Data Delivery নিশ্চিত করতে কাজ করে।</p>
+   <p><strong>UDP:</strong> Connectionless; কম Overhead-এ Data পাঠাতে ব্যবহৃত হয়।</p>
+  </div>
+ </details>
 </section>
 
+<!-- 04 -->
 <section class="course" id="phishing">
-<h2>04. Phishing Awareness</h2>
+ <span class="level">BEGINNER</span>
+ <h2>04. Phishing Awareness</h2>
+ <p class="course-desc">অনলাইন প্রতারণা শনাক্ত ও প্রতিরোধের শিক্ষা।</p>
 
-<details class="lesson">
-<summary>Lesson 1: Phishing কী?</summary>
-<div class="lesson-content">
-<p>Phishing হলো ভুয়া Email, Message বা Website ব্যবহার করে Password, OTP বা ব্যক্তিগত তথ্য হাতিয়ে নেওয়ার প্রতারণামূলক চেষ্টা।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 1: Phishing কী?</summary>
+  <div class="lesson-content">
+   <p>Phishing হলো ভুয়া Email, Message বা Website ব্যবহার করে Password, OTP বা ব্যক্তিগত তথ্য হাতিয়ে নেওয়ার প্রতারণামূলক চেষ্টা।</p>
+   <div class="tip">উদাহরণ: ভুয়া Login Page দিয়ে Account-এর তথ্য নেওয়ার চেষ্টা।</div>
+  </div>
+ </details>
 
-<details class="lesson">
-<summary>Lesson 2: Phishing চিনবে কীভাবে?</summary>
-<div class="lesson-content">
-<ul>
-<li>অচেনা Sender থেকে Message আসা।</li>
-<li>জরুরি ভয় দেখিয়ে Link-এ ক্লিক করতে বলা।</li>
-<li>Password বা OTP চাওয়া।</li>
-<li>ভুল বানানের Domain ব্যবহার করা।</li>
-</ul>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 2: Phishing চিনবে কীভাবে?</summary>
+  <div class="lesson-content">
+   <ul><li>অচেনা Sender থেকে Message।</li><li>জরুরি ভয় দেখিয়ে Link-এ ক্লিক করতে বলা।</li><li>Password বা OTP চাওয়া।</li><li>ভুল বানানের Domain।</li><li>অস্বাভাবিক পুরস্কার বা অফারের প্রলোভন।</li></ul>
+  </div>
+ </details>
 
-<details class="lesson">
-<summary>Lesson 3: কীভাবে নিরাপদ থাকবে?</summary>
-<div class="lesson-content">
-<p>লিংকের ঠিকানা যাচাই করো। অচেনা ওয়েবসাইটে Login করো না। OTP ও Password কখনো কাউকে দেবে না।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 3: Email Security</summary>
+  <div class="lesson-content">
+   <p>Sender Address যাচাই করো, সন্দেহজনক Attachment খুলো না এবং অপ্রত্যাশিত Login Link-এ তথ্য দিও না।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 4: Phishing থেকে সুরক্ষা</summary>
+  <div class="lesson-content">
+   <ul><li>Website Address নিজে টাইপ করো।</li><li>OTP শেয়ার করো না।</li><li>2FA চালু রাখো।</li><li>সন্দেহজনক Message Report করো।</li></ul>
+  </div>
+ </details>
 </section>
 
+<!-- 05 -->
 <section class="course" id="password">
-<h2>05. Password & Account Security</h2>
+ <span class="level">BEGINNER</span>
+ <h2>05. Password & Account Security</h2>
+ <p class="course-desc">নিজের Online Account নিরাপদ রাখার শিক্ষা।</p>
 
-<details class="lesson">
-<summary>Lesson 1: Strong Password</summary>
-<div class="lesson-content">
-<p>দীর্ঘ, ইউনিক এবং অনুমান করা কঠিন Password ব্যবহার করো। প্রতিটি Account-এর জন্য আলাদা Password রাখো।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 1: Strong Password</summary>
+  <div class="lesson-content">
+   <p>দীর্ঘ, Unique এবং অনুমান করা কঠিন Password ব্যবহার করো। প্রতিটি Account-এর জন্য আলাদা Password রাখো।</p>
+  </div>
+ </details>
 
-<details class="lesson">
-<summary>Lesson 2: Two-Factor Authentication</summary>
-<div class="lesson-content">
-<p>2FA হলো Login করার সময় Password-এর পাশাপাশি আরেকটি যাচাইকরণ ধাপ। এটি Account-কে বাড়তি সুরক্ষা দেয়।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 2: Two-Factor Authentication</summary>
+  <div class="lesson-content">
+   <p>2FA হলো Login করার সময় Password-এর পাশাপাশি আরেকটি যাচাইকরণ ধাপ। এটি Account-কে বাড়তি সুরক্ষা দেয়।</p>
+  </div>
+ </details>
 
-<details class="lesson">
-<summary>Lesson 3: Password Manager</summary>
-<div class="lesson-content">
-<p>Password Manager দিয়ে নিরাপদভাবে বিভিন্ন Account-এর Password সংরক্ষণ ও পরিচালনা করা যায়। একটি শক্তিশালী Master Password ব্যবহার করো।</p>
-</div>
-</details>
+ <details class="lesson">
+  <summary>Lesson 3: Password Manager</summary>
+  <div class="lesson-content">
+   <p>Password Manager দিয়ে বিভিন্ন Account-এর Password নিরাপদভাবে সংরক্ষণ ও পরিচালনা করা যায়। শক্তিশালী Master Password ব্যবহার করো।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 4: Account Recovery</summary>
+  <div class="lesson-content">
+   <p>Recovery Email ও Phone Number আপডেট রাখো। Backup Codes নিরাপদ জায়গায় রাখো। সন্দেহজনক Login Alert গুরুত্ব দাও।</p>
+  </div>
+ </details>
 </section>
 
+<!-- 06 -->
 <section class="course" id="mobile">
-<h2>06. Mobile Security</h2>
-<details class="lesson">
-<summary>Lesson 1: Mobile নিরাপদ রাখার নিয়ম</summary>
-<div class="lesson-content">
-<p>Screen Lock ব্যবহার করো, নিয়মিত Update দাও এবং বিশ্বস্ত Source থেকে App Install করো।</p>
-</div>
-</details>
+ <span class="level">BEGINNER</span>
+ <h2>06. Mobile Security</h2>
+ <p class="course-desc">Android ও Smartphone নিরাপদ রাখার নিয়ম।</p>
+
+ <details class="lesson">
+  <summary>Lesson 1: Mobile নিরাপদ রাখার নিয়ম</summary>
+  <div class="lesson-content">
+   <ul><li>Screen Lock ব্যবহার করো।</li><li>নিয়মিত Software Update দাও।</li><li>বিশ্বস্ত Source থেকে App Install করো।</li><li>অপ্রয়োজনীয় Permission বন্ধ রাখো।</li></ul>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 2: App Permission</summary>
+  <div class="lesson-content">
+   <p>কোনো App Camera, Microphone, Location বা Contact-এর Permission চাইলে তার প্রয়োজনীয়তা যাচাই করো।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 3: Public Wi-Fi Safety</summary>
+  <div class="lesson-content">
+   <p>অবিশ্বস্ত Public Wi-Fi-তে Banking বা সংবেদনশীল Account ব্যবহার এড়িয়ে চলো। প্রয়োজন হলে Mobile Data ব্যবহার করো।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 4: Lost Phone Protection</summary>
+  <div class="lesson-content">
+   <p>Device-এর Find My Device সুবিধা চালু রাখো। Screen Lock ব্যবহার করো এবং হারালে নিজের Account থেকে Device সুরক্ষিত করার ব্যবস্থা নাও।</p>
+  </div>
+ </details>
 </section>
 
+<!-- 07 -->
 <section class="course" id="web">
-<h2>07. Web Security Fundamentals</h2>
-<details class="lesson">
-<summary>Lesson 1: HTTPS কী?</summary>
-<div class="lesson-content">
-<p>HTTPS Browser ও Website-এর মধ্যে তথ্য এনক্রিপ্ট করে আদান-প্রদানে সাহায্য করে। তবে HTTPS থাকলেই Website সম্পূর্ণ নিরাপদ—এমন নয়।</p>
-</div>
-</details>
+ <span class="level">INTERMEDIATE</span>
+ <h2>07. Web Security Fundamentals</h2>
+ <p class="course-desc">Website ও Browser Security-এর মৌলিক ধারণা।</p>
+
+ <details class="lesson">
+  <summary>Lesson 1: HTTPS কী?</summary>
+  <div class="lesson-content">
+   <p>HTTPS Browser ও Website-এর মধ্যে তথ্য এনক্রিপ্ট করে আদান-প্রদানে সাহায্য করে। তবে HTTPS থাকলেই Website সম্পূর্ণ নিরাপদ—এমন নয়।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 2: Cookies কী?</summary>
+  <div class="lesson-content">
+   <p>Cookies হলো Browser-এ সংরক্ষিত ছোট Data, যা Login Session ও User Preference মনে রাখতে সাহায্য করে।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 3: SQL Injection পরিচিতি</summary>
+  <div class="lesson-content">
+   <p>SQL Injection হলো Database Query-তে অনিরাপদ User Input ব্যবহারের ফলে তৈরি হতে পারে এমন Vulnerability।</p>
+   <p>প্রতিরোধ: Parameterized Queries, নিরাপদ Input Handling এবং সীমিত Database Permission।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 4: Cross-Site Scripting (XSS)</summary>
+  <div class="lesson-content">
+   <p>XSS হলো এমন Web Vulnerability যেখানে Website-এর মাধ্যমে ক্ষতিকর Script অন্য User-এর Browser-এ চলতে পারে।</p>
+   <p>প্রতিরোধে Output Encoding, নিরাপদ Input Handling এবং Content Security Policy গুরুত্বপূর্ণ।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 5: Secure Website Practices</summary>
+  <div class="lesson-content">
+   <ul><li>Software Update রাখা।</li><li>Secure Authentication ব্যবহার।</li><li>নিরাপদ Session Management।</li><li>Backup ও Monitoring।</li></ul>
+  </div>
+ </details>
 </section>
 
+<!-- 08 -->
 <section class="course" id="fraud">
-<h2>08. Online Fraud Protection</h2>
-<details class="lesson">
-<summary>Lesson 1: Online Scam থেকে বাঁচার উপায়</summary>
-<div class="lesson-content">
-<p>অচেনা ব্যক্তিকে টাকা পাঠিও না। OTP, PIN বা ব্যাংকিং তথ্য শেয়ার করো না। সন্দেহজনক অফার যাচাই করো।</p>
-</div>
-</details>
+ <span class="level">BEGINNER</span>
+ <h2>08. Online Fraud Protection</h2>
+ <p class="course-desc">ডিজিটাল প্রতারণা থেকে সচেতন থাকার শিক্ষা।</p>
+
+ <details class="lesson">
+  <summary>Lesson 1: Online Scam থেকে বাঁচার উপায়</summary>
+  <div class="lesson-content">
+   <p>অচেনা ব্যক্তিকে টাকা পাঠিও না। OTP, PIN বা Banking Information শেয়ার করো না। সন্দেহজনক অফার যাচাই করো।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 2: Fake Job & Investment Scam</summary>
+  <div class="lesson-content">
+   <p>চাকরি বা বিনিয়োগের নামে আগে টাকা চাওয়া, অস্বাভাবিক লাভের প্রতিশ্রুতি এবং ব্যক্তিগত তথ্য চাওয়া প্রতারণার লক্ষণ হতে পারে।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 3: Social Media Safety</summary>
+  <div class="lesson-content">
+   <p>অপরিচিত Link এড়িয়ে চলো, Profile Privacy সেটিংস যাচাই করো এবং ব্যক্তিগত তথ্য প্রকাশে সতর্ক থাকো।</p>
+  </div>
+ </details>
 </section>
 
-<div class="course">
-<h2>🎯 তোমার শেখার লক্ষ্য</h2>
-<p>প্রতিদিন একটি Lesson পড়ো, নোট তৈরি করো এবং নিরাপদ অনুশীলনের মাধ্যমে জ্ঞান বাড়াও।</p>
+<!-- 09 -->
+<section class="course" id="malware">
+ <span class="level">INTERMEDIATE</span>
+ <h2>09. Malware & Ransomware Awareness</h2>
+ <p class="course-desc">ক্ষতিকর Software ও Data Protection সম্পর্কে জানো।</p>
+
+ <details class="lesson">
+  <summary>Lesson 1: Malware কী?</summary>
+  <div class="lesson-content">
+   <p>Malware হলো ক্ষতিকর Software, যা তথ্য চুরি, ডিভাইসের ক্ষতি বা অননুমোদিত কাজ করতে পারে।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 2: Malware-এর ধরন</summary>
+  <div class="lesson-content">
+   <ul><li>Virus</li><li>Worm</li><li>Trojan</li><li>Spyware</li><li>Ransomware</li><li>Adware</li></ul>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 3: Ransomware কী?</summary>
+  <div class="lesson-content">
+   <p>Ransomware হলো এমন Malware যা ফাইল এনক্রিপ্ট করে মুক্তিপণ দাবি করতে পারে।</p>
+   <p>নিয়মিত Backup এবং Software Update গুরুত্বপূর্ণ প্রতিরোধ ব্যবস্থা।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 4: Backup Strategy</summary>
+  <div class="lesson-content">
+   <p>গুরুত্বপূর্ণ ফাইলের একাধিক Backup রাখো। একটি Backup আলাদা Device বা নিরাপদ Offline জায়গায় রাখার কথা বিবেচনা করো।</p>
+  </div>
+ </details>
+</section>
+
+<!-- 10 -->
+<section class="course" id="linux">
+ <span class="level">BEGINNER TO INTERMEDIATE</span>
+ <h2>10. Linux Fundamentals</h2>
+ <p class="course-desc">Linux Operating System-এর পরিচিতি।</p>
+
+ <details class="lesson">
+  <summary>Lesson 1: Linux কী?</summary>
+  <div class="lesson-content">
+   <p>Linux একটি Open-source Kernel, যার ওপর বিভিন্ন Linux Distribution তৈরি হয়েছে। এটি Server, Desktop ও Embedded Device-এ ব্যবহৃত হয়।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 2: Linux File System</summary>
+  <div class="lesson-content">
+   <p>Linux-এ File ও Directory একটি Hierarchical Structure-এ সাজানো থাকে। Root Directory হলো /</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 3: Basic Terminal Concepts</summary>
+  <div class="lesson-content">
+   <p>Terminal দিয়ে File Management, Navigation ও System Information-এর মতো কাজ করা যায়। Command ব্যবহারের আগে তার কাজ বুঝে নাও।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 4: User & Permission</summary>
+  <div class="lesson-content">
+   <p>Linux-এ User, Group ও Permission ব্যবহার করে File এবং System Resource-এর Access নিয়ন্ত্রণ করা হয়।</p>
+  </div>
+ </details>
+</section>
+
+<!-- 11 -->
+<section class="course" id="cloud">
+ <span class="level">INTERMEDIATE</span>
+ <h2>11. Cloud Security Basics</h2>
+ <p class="course-desc">Cloud Service ও Data Protection-এর প্রাথমিক ধারণা।</p>
+
+ <details class="lesson">
+  <summary>Lesson 1: Cloud Computing কী?</summary>
+  <div class="lesson-content">
+   <p>Internet-এর মাধ্যমে Server, Storage ও Computing Resource ব্যবহার করাকে Cloud Computing বলে।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 2: Cloud Security</summary>
+  <div class="lesson-content">
+   <ul><li>Access Control।</li><li>Data Encryption।</li><li>Backup।</li><li>Monitoring।</li><li>Secure Configuration।</li></ul>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 3: Shared Responsibility</summary>
+  <div class="lesson-content">
+   <p>Cloud Provider ও Customer-এর মধ্যে Security Responsibility ভাগ করা থাকে। কোন অংশ কে দেখবে তা Service Model অনুযায়ী পরিবর্তিত হয়।</p>
+  </div>
+ </details>
+</section>
+
+<!-- 12 -->
+<section class="course" id="privacy">
+ <span class="level">BEGINNER</span>
+ <h2>12. Digital Privacy & Data Protection</h2>
+ <p class="course-desc">নিজের তথ্য ও অনলাইন পরিচয় সুরক্ষিত রাখো।</p>
+
+ <details class="lesson">
+  <summary>Lesson 1: Digital Footprint</summary>
+  <div class="lesson-content">
+   <p>Internet ব্যবহারের সময় তৈরি হওয়া বিভিন্ন তথ্য ও কার্যকলাপের চিহ্নকে Digital Footprint বলা হয়।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 2: Personal Data</summary>
+  <div class="lesson-content">
+   <p>নাম, ফোন নম্বর, ঠিকানা, ছবি ও Account Information ব্যক্তিগত তথ্য হতে পারে। প্রয়োজন ছাড়া এসব তথ্য প্রকাশ করো না।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 3: Privacy Settings</summary>
+  <div class="lesson-content">
+   <p>Social Media এবং Online Account-এর Privacy Settings নিয়মিত যাচাই করো। অপ্রয়োজনীয় Public Sharing বন্ধ রাখো।</p>
+  </div>
+ </details>
+</section>
+
+<!-- 13 -->
+<section class="course" id="incident">
+ <span class="level">INTERMEDIATE</span>
+ <h2>13. Incident Response Basics</h2>
+ <p class="course-desc">সন্দেহজনক Security Incident ঘটলে কী করবে।</p>
+
+ <details class="lesson">
+  <summary>Lesson 1: Security Incident কী?</summary>
+  <div class="lesson-content">
+   <p>তথ্যের গোপনীয়তা, সঠিকতা বা Availability ক্ষতিগ্রস্ত হওয়ার মতো ঘটনা Security Incident হতে পারে।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 2: Suspicious Account Activity</summary>
+  <div class="lesson-content">
+   <ul><li>অপরিচিত Login Session যাচাই করো।</li><li>বিশ্বস্ত Device থেকে Password পরিবর্তন করো।</li><li>2FA চালু করো।</li><li>Recovery Information যাচাই করো।</li></ul>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 3: Basic Response Plan</summary>
+  <div class="lesson-content">
+   <ol><li>ঘটনা শনাক্ত করো।</li><li>প্রভাবিত Account বা Device সুরক্ষিত করো।</li><li>প্রয়োজনীয় তথ্য সংরক্ষণ করো।</li><li>বিশ্বস্ত Support বা সংশ্লিষ্ট কর্তৃপক্ষকে জানাও।</li><li>পুনরায় এমন ঘটনা ঠেকানোর ব্যবস্থা নাও।</li></ol>
+  </div>
+ </details>
+</section>
+
+<!-- 14 -->
+<section class="course" id="ai">
+ <span class="level">INTERMEDIATE</span>
+ <h2>14. AI & Cyber Security Awareness</h2>
+ <p class="course-desc">Artificial Intelligence এবং নতুন ডিজিটাল ঝুঁকি সম্পর্কে জানো।</p>
+
+ <details class="lesson">
+  <summary>Lesson 1: Artificial Intelligence কী?</summary>
+  <div class="lesson-content">
+   <p>AI হলো এমন প্রযুক্তি যা বিভিন্ন কাজ যেমন Pattern Recognition, ভাষা বোঝা ও তথ্য বিশ্লেষণে সাহায্য করতে পারে।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 2: Deepfake Awareness</summary>
+  <div class="lesson-content">
+   <p>AI ব্যবহার করে তৈরি বা পরিবর্তিত ছবি, ভিডিও ও অডিও বাস্তব বলে মনে হতে পারে। পরিচয় ও তথ্য আলাদা উৎস থেকে যাচাই করো।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 3: AI Privacy</summary>
+  <div class="lesson-content">
+   <p>AI Tool-এ Password, OTP, ব্যক্তিগত নথি বা গোপন তথ্য দেওয়ার আগে Data Policy ও Privacy ঝুঁকি বিবেচনা করো।</p>
+  </div>
+ </details>
+</section>
+
+<!-- 15 -->
+<section class="course" id="career">
+ <span class="level">CAREER DEVELOPMENT</span>
+ <h2>15. Cyber Security Career Roadmap</h2>
+ <p class="course-desc">নিজের শেখার যাত্রা এবং ক্যারিয়ার প্রস্তুতি সাজাও।</p>
+
+ <details class="lesson">
+  <summary>Lesson 1: Career Opportunities</summary>
+  <div class="lesson-content">
+   <ul>
+    <li>Security Analyst</li>
+    <li>Security Engineer</li>
+    <li>Network Security Specialist</li>
+    <li>Incident Responder</li>
+    <li>Application Security Analyst</li>
+    <li>Cloud Security Specialist</li>
+   </ul>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 2: প্রয়োজনীয় Skills</summary>
+  <div class="lesson-content">
+   <ul><li>Networking Fundamentals।</li><li>Linux Fundamentals।</li><li>Programming Basics।</li><li>Web Security।</li><li>Communication ও Report Writing।</li></ul>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 3: Portfolio তৈরি</summary>
+  <div class="lesson-content">
+   <p>নিজের শেখার নোট, অনুমোদিত Lab-এর Project, Documentation এবং শিক্ষামূলক কাজ দিয়ে Portfolio তৈরি করতে পারো।</p>
+  </div>
+ </details>
+
+ <details class="lesson">
+  <summary>Lesson 4: Responsible Practice</summary>
+  <div class="lesson-content">
+   <p>শুধু নিজের Lab অথবা লিখিত অনুমতি থাকা Environment-এ Practice করবে। অন্যের System পরীক্ষা করবে না।</p>
+  </div>
+ </details>
+</section>
+
+<!-- ROADMAP -->
+<section class="course">
+ <h2>🗺️ Beginner to Advanced Roadmap</h2>
+ <p class="course-desc">শেখার জন্য প্রস্তাবিত ক্রম।</p>
+
+ <div class="roadmap">
+  <div class="road-step">
+   <strong>01. Beginner</strong>
+   <p>Computer Basics, Networking, Cyber Security ও Digital Safety।</p>
+  </div>
+  <div class="road-step">
+   <strong>02. Intermediate</strong>
+   <p>Linux, Web Security, Malware Awareness ও Cloud Basics।</p>
+  </div>
+  <div class="road-step">
+   <strong>03. Advanced</strong>
+   <p>Security Analysis, Incident Response, Documentation ও অনুমোদিত Lab।</p>
+  </div>
+ </div>
+</section>
+
+<!-- QUIZ -->
+<section class="quiz" id="quiz">
+ <h2>🧠 Cyber Security Knowledge Quiz</h2>
+ <p class="course-desc">প্রশ্নগুলোর উত্তর দিয়ে নিজের জ্ঞান যাচাই করো।</p>
+
+ <form id="quiz-form">
+
+  <div class="quiz-question">
+   <p>1. CIA Triad-এর C কী বোঝায়?</p>
+   <label><input type="radio" name="q1" value="a"> Computer</label>
+   <label><input type="radio" name="q1" value="b"> Confidentiality</label>
+   <label><input type="radio" name="q1" value="c"> Connection</label>
+  </div>
+
+  <div class="quiz-question">
+   <p>2. Phishing-এর প্রধান উদ্দেশ্য কী?</p>
+   <label><input type="radio" name="q2" value="a"> তথ্য চুরি করার প্রতারণা</label>
+   <label><input type="radio" name="q2" value="b"> ছবি সম্পাদনা</label>
+   <label><input type="radio" name="q2" value="c"> গান শোনা</label>
+  </div>
+
+  <div class="quiz-question">
+   <p>3. 2FA কী দেয়?</p>
+   <label><input type="radio" name="q3" value="a"> দ্রুত Internet</label>
+   <label><input type="radio" name="q3" value="b"> অতিরিক্ত Login Verification</label>
+   <label><input type="radio" name="q3" value="c"> বেশি Storage</label>
+  </div>
+
+  <div class="quiz-question">
+   <p>4. DNS কী কাজে সাহায্য করে?</p>
+   <label><input type="radio" name="q4" value="a"> ছবি তৈরি</label>
+   <label><input type="radio" name="q4" value="b"> Password পরিবর্তন</label>
+   <label><input type="radio" name="q4" value="c"> Domain Name থেকে IP খুঁজে পাওয়া</label>
+  </div>
+
+  <div class="quiz-question">
+   <p>5. Ethical Hacking-এর জন্য কী প্রয়োজন?</p>
+   <label><input type="radio" name="q5" value="a"> স্পষ্ট অনুমতি</label>
+   <label><input type="radio" name="q5" value="b"> গোপনে প্রবেশ</label>
+   <label><input type="radio" name="q5" value="c"> অন্যের Password</label>
+  </div>
+
+  <button type="submit">Submit Quiz</button>
+  <button type="reset" id="quiz-reset" style="background:#354665;margin-left:5px">Reset</button>
+
+ </form>
+
+ <div id="quiz-result" aria-live="polite"></div>
+</section>
+
+<!-- GLOSSARY -->
+<section class="course" id="glossary">
+ <h2>📖 Cyber Security Glossary</h2>
+ <p class="course-desc">কিছু গুরুত্বপূর্ণ শব্দের সহজ অর্থ।</p>
+
+ <div class="glossary">
+
+  <div class="glossary-item">
+   <strong>Firewall</strong>
+   <p>Network Traffic নিয়ন্ত্রণের Security ব্যবস্থা।</p>
+  </div>
+
+  <div class="glossary-item">
+   <strong>Encryption</strong>
+   <p>তথ্যকে নির্দিষ্ট পদ্ধতিতে অপাঠযোগ্য রূপে পরিবর্তন।</p>
+  </div>
+
+  <div class="glossary-item">
+   <strong>Authentication</strong>
+   <p>ব্যবহারকারীর পরিচয় যাচাই।</p>
+  </div>
+
+  <div class="glossary-item">
+   <strong>Authorization</strong>
+   <p>কোন Resource ব্যবহারের অনুমতি আছে তা নির্ধারণ।</p>
+  </div>
+
+  <div class="glossary-item">
+   <strong>Vulnerability</strong>
+   <p>সিস্টেমের নিরাপত্তা দুর্বলতা।</p>
+  </div>
+
+  <div class="glossary-item">
+   <strong>Patch</strong>
+   <p>Software-এর সমস্যা বা দুর্বলতা ঠিক করার Update।</p>
+  </div>
+
+  <div class="glossary-item">
+   <strong>Backup</strong>
+   <p>মূল তথ্যের অতিরিক্ত সংরক্ষিত কপি।</p>
+  </div>
+
+  <div class="glossary-item">
+   <strong>Zero-Day</strong>
+   <p>প্রস্তুতকারকের কাছে অজানা বা সংশোধন না হওয়া Vulnerability-এর জন্য ব্যবহৃত শব্দ।</p>
+  </div>
+
+  <div class="glossary-item">
+   <strong>VPN</strong>
+   <p>Virtual Private Network।</p>
+  </div>
+
+  <div class="glossary-item">
+   <strong>IDS</strong>
+   <p>Intrusion Detection System।</p>
+  </div>
+
+ </div>
+</section>
+
+<div class="intro">
+ <h2>🎯 Keep Learning, Keep Growing!</h2>
+ <p>
+ প্রতিদিন একটি Lesson পড়ো, নিজের ভাষায় নোট তৈরি করো,
+ Quiz দাও এবং নিরাপদ ও অনুমোদিত পরিবেশে শেখা চালিয়ে যাও।
+ </p>
 </div>
 
 </main>
 
 <footer>
-<h3>💎 IMRAN CYBER ACADEMY</h3>
-<p>Founder: Imran</p>
-<p>LEARN • SECURE • PROTECT</p>
-<p>© 2026 IMRAN CYBER ACADEMY</p>
+ <h3>💎 IMRAN CYBER ACADEMY</h3>
+ <p>IMRAN TECH BD PRESENTS</p>
+ <p>LEARN • UNDERSTAND • STAY SAFE</p>
+ <p>
+  <a href="index.html">Home</a>
+  <a href="news.html">Cyber News</a>
+  <a href="career.html">Career</a>
+  <a href="legal.html">Legal & Safety</a>
+ </p>
+ <p>© 2026 IMRAN CYBER ACADEMY</p>
+ <p>Independent Educational Platform</p>
 </footer>
+
+<script>
+/* LESSON SEARCH */
+
+const search = document.getElementById("lesson-search");
+const courses = [...document.querySelectorAll(".course")];
+
+search.addEventListener("input", function() {
+ const query = this.value.trim().toLowerCase();
+
+ courses.forEach(course => {
+  const match = course.textContent.toLowerCase().includes(query);
+  course.style.display = match ? "" : "none";
+
+  if(query && match) {
+   course.querySelectorAll("details").forEach(lesson => {
+    lesson.open = lesson.textContent.toLowerCase().includes(query);
+   });
+  } else if(!query) {
+   course.querySelectorAll("details").forEach(lesson => {
+    lesson.open = false;
+   });
+  }
+ });
+});
+
+/* LESSON PROGRESS */
+
+const lessonButtons = document.querySelectorAll(".complete-btn");
+
+function updateProgress() {
+ const total = document.querySelectorAll(".lesson").length;
+ const completed = document.querySelectorAll(".complete-btn.done").length;
+ const percent = total ? Math.round(completed / total * 100) : 0;
+
+ document.getElementById("progress-fill").style.width = percent + "%";
+ document.getElementById("progress-text").textContent =
+  completed + " Lessons Completed · " + percent + "%";
+}
+
+/* Add completion buttons automatically */
+document.querySelectorAll(".lesson").forEach((lesson,index) => {
+ const button = document.createElement("button");
+ button.type = "button";
+ button.className = "complete-btn";
+ button.textContent = "✓ Mark as Completed";
+ button.dataset.lesson = "imran-course-" + index;
+
+ lesson.querySelector(".lesson-content").appendChild(button);
+
+ const saved = localStorage.getItem(button.dataset.lesson);
+
+ if(saved === "yes") {
+  button.classList.add("done");
+  button.textContent = "✓ Completed";
+ }
+
+ button.addEventListener("click",() => {
+  const done = button.classList.toggle("done");
+
+  if(done) {
+   localStorage.setItem(button.dataset.lesson,"yes");
+   button.textContent = "✓ Completed";
+  } else {
+   localStorage.removeItem(button.dataset.lesson);
+   button.textContent = "✓ Mark as Completed";
+  }
+
+  updateProgress();
+ });
+});
+
+updateProgress();
+
+/* QUIZ */
+
+document.getElementById("quiz-form").addEventListener("submit",function(e) {
+ e.preventDefault();
+
+ const answers = {
+  q1:"b",
+  q2:"a",
+  q3:"b",
+  q4:"c",
+  q5:"a"
+ };
+
+ let score = 0;
+
+ Object.keys(answers).forEach(key => {
+  const selected = this.querySelector('input[name="' + key + '"]:checked');
+
+  if(selected && selected.value === answers[key]) {
+   score++;
+  }
+ });
+
+ const result = document.getElementById("quiz-result");
+
+ result.textContent =
+  "তোমার স্কোর: " + score + "/5 — " +
+  (score === 5 ? "Excellent! 🎉" :
+   score >= 3 ? "Good job! আরও অনুশীলন করো।" :
+   "আরও Lesson পড়ো এবং আবার চেষ্টা করো।");
+});
+
+document.getElementById("quiz-reset").addEventListener("click",() => {
+ document.getElementById("quiz-result").textContent = "";
+});
+</script>
 
 </body>
 </html>
