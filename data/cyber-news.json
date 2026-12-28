@@ -1,24 +1,447 @@
 {
   "academy": "IMRAN CYBER ACADEMY",
-  "updated": "2026-12-28T11:12:51.145128+00:00",
+  "updated": "2026-12-28T21:40:44.087344+00:00",
   "total": 60,
   "news": [
     {
-      "title": "Samsung hit by data breach: Hackers steal 1,625 employee records through vendor, South Korea launches probe - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSDhPeW1LcDZ6T05iakp1UHRQOFlKeWRGS25qeWo4R2ZzQUpOYlNIZ2VHLWNIOGFyUmM4MkdBS29SQ2RCcnU4c1RsYWtvQzRlZnVNYkRXZ0EwX2RsblJ6eGdhdGxBdW43bFZiZnpNTnU1MnJQSXJpanhNZUthVUp6RGtVMHlIRFFWWklpNTJSV2JvQnlFdEkydkFJaUs0UWRrbllUTm9pY0NWTFg5UHR5eGlBRkVrNU81R3p2NDk4aGpZcFRYMkE2ZDdMSlhsUk1qY2c3YUNIOFpFZzRSQWpIZzdfcW1uWXJUT3pDY2ZsbnpTb1Jtc25oS9IB_gFBVV95cUxOV1VmS3FLYlpMQndFbGF2eUQ1UUJlSExOeVR1VTlyYWJqa2hYRUpnTXJUTjc5UW1Ob3hRQ3AyV25YZ3BUR2U1ZUFkRjhEY0dZczhOMWZHNWNQYzlvNDlLSUNJOHBvd3JVUm54OEw1LVliMHp1T09Tc2trb0JZMl9KM1hzdHhwYnYzNmxsVjBfNzhiVDFzcGNtX2JuUnc3YmdPeDIzdFgtYkRaT1MwV24yQnVvaW91WTJmRkJuQ2dSd1k5UDYzUjM3Q0hGN0ZIdG5id0ktaHlvTk1ldjd0NmJaRFBCNW1NT0x4TFFyMzlraW94R2FrRFdnZk12SzNBUQ?oc=5",
-      "date": "Mon, 28 Dec 2026 11:02:46 GMT",
-      "description": "Samsung hit by data breach: Hackers steal 1,625 employee records through vendor, South Korea launches probe Livemint",
-      "publisher": "Livemint",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "date": "Mon, 28 Dec 2026 16:37:41 -0500",
+      "description": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "TrueBlue Data Breach Exposes Personal and Financial Info - Claim Depot",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3WExPYnp0LVdwOTBMckNCbHA5N0hqeDdDRnV6Rm1XeFJvemg5dFV4RWdzRmlDeEhWREJVYmZ3aGo5UWtjRGtzNFhZTnIwNF9nOXlKTVpOSGVVOG5SSjlXNFFKZkdpQQ?oc=5",
+      "date": "Mon, 28 Dec 2026 21:14:44 GMT",
+      "description": "TrueBlue Data Breach Exposes Personal and Financial Info Claim Depot",
+      "publisher": "Claim Depot",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
-      "title": "Rogue AI, an Alleged Spy, and a $6.3 Billion Heist: The 8 Biggest Breaches of 2026 - PCMag",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQckszSVpRajdEV2ZINFhtMnBacU9JdWFSN2VPMU5wbjhmeERtVDVTQmlsWFhwMWNhN3RBbGItTDROdW5IWmplZG9jOHA4bDRQV2NGb0tDaGNFYjBCS2pPYjU5Xy1UNDhPNHhQcXdKa0xsYjVVSGRfZHFFQ3EwREtxT2RERGtxWWZpY2JGM0I4VzVEMDVkUG53RDVDYUZ4NHlp?oc=5",
-      "date": "Mon, 28 Dec 2026 11:00:29 GMT",
-      "description": "Rogue AI, an Alleged Spy, and a $6.3 Billion Heist: The 8 Biggest Breaches of 2026 PCMag",
-      "publisher": "PCMag",
+      "title": "Spark says 85,000 customers' data accessed in cyber-attack - 1News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzBLYm5BcXdHeUtCcjEzZ2JnU054MVVWcHJoZERORm5Jby1VQTBZeUVaWGhLMlZLa3NsZUY4T1dXNElXYXQ0cUU1dDluVGdHVTJ2cUhTVXVTU0thNWg5Q0t2MWVWV2x6WUZvYlVTd3B2YTZfQmtGVm83d3BFU24yYlFwTGg3X015THc?oc=5",
+      "date": "Mon, 28 Dec 2026 20:58:23 GMT",
+      "description": "Spark says 85,000 customers' data accessed in cyber-attack 1News",
+      "publisher": "1News",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "City of Shawnee investigating ransomware attack - KOKH",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2ZsLU1abmxCV18tNlBuQm9oSHk2ZS0xT0s2cmJXekRmaEpmRzdNLTgyblQwbHUxNkRLclFVaTZKZEwtSDVPM1Zxdm5ZMGdRa2cwb2pIRDFIQUMtVVVfMkVpY2ZTX2lfWHpQZWVuZXlFV0s1cElSbVdna2VJQTU1aDFFUQ?oc=5",
+      "date": "Mon, 28 Dec 2026 20:30:45 GMT",
+      "description": "City of Shawnee investigating ransomware attack KOKH",
+      "publisher": "KOKH",
       "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Ransomware group claims it's selling University Hospitals data from cybersecurity incident - Ideastream",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONDdvTnVMZkhxdGxGTG93NEZhbGRQamY3UVNVNzRTTDh5Y1hTYjNzNlRudnF2UGNYU2o2d0k5UDNkT1RvU29mUE5GaWQ2MUxYN1JHSFRRM3pNSTZEOFdhUkZ4QjAtdUFxZXhfTHBtWDJ6bkl3VVkwZlQxMm1iZGZVWEkyQXpPSGhLTllyT2w3SE0yU2MwcTh1cFUtZTlKM0wzbmhodUtJQ0ZWWXFmNFNNd0g1a25OM3RCREp5Ni1abkN5RGF1aEpqNVJ6aWF4NFU?oc=5",
+      "date": "Mon, 28 Dec 2026 20:18:00 GMT",
+      "description": "Ransomware group claims it's selling University Hospitals data from cybersecurity incident Ideastream",
+      "publisher": "Ideastream",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "What CEOs Should Ask Their Cybersecurity Consultancy After Deloitte - Security Boulevard",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcndZNFlzdzVsQXpOOGgtVnhZOGQwa0JzLXhvelRaMm4wel9WOXdnRFpDQWhRLTlkVE1iQm9nUGN6NUltME1ueGNzaU1zXzdkWnRPLXF3RThzZ3VqcHdsbVZ3dXdOa1QtLVlCdF95T2ZLaTJRcDFoLVhLaDROWXdRZWFRbG1vUklHYjBsNlNwbDBPT1VuUVFKNVdLVm9abFpCbjZsUU1EbVBJQQ?oc=5",
+      "date": "Mon, 28 Dec 2026 20:03:45 GMT",
+      "description": "What CEOs Should Ask Their Cybersecurity Consultancy After Deloitte Security Boulevard",
+      "publisher": "Security Boulevard",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Single-entry point - PPC Land",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5TGduTE0zeE95UWd2Q0NPNGFTQXNYMG1kQXlFX3UzdzRuM1l4Z2NwazdMYmhudGtFaXpuZk5JaFhUR2xucEtwNlI2enA?oc=5",
+      "date": "Mon, 28 Dec 2026 20:02:51 GMT",
+      "description": "Single-entry point PPC Land",
+      "publisher": "PPC Land",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "date": "Mon, 28 Dec 2026 14:59:35 -0500",
+      "description": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "vulnerability"
+    },
+    {
+      "title": "The Gentlemen claims cyberattack on Barcelona’s Sagrada Família and threatens to leak stolen data - Escudo Digital",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX09yWnpiLWthNlNMak9Fb3RQZjhWWHMzRldOWmVHeG1kYWp6a1FHWEFxZ0N5V1FTVmRiendUZWZFOUUwbDJBc3ZVOVZBakxKR0t2QjFOX0RnTGhJaEY0djlLZmtwOTdEdUxBelR5dVdTeFVjaWxyODYtLTctbFRoODhoVWc5X1FrZ0JEby0wdWxkTHZHTmZqUEFSQlM2dlRNbUloN0NzN2ZaN0dLb2c2LVllQWZRQzV0RGlSeHdKeXFJZmQtaWdkM2tHcXhMMVRtZU15bW95cXFVdHlQM3JqcFFn?oc=5",
+      "date": "Mon, 28 Dec 2026 19:42:28 GMT",
+      "description": "The Gentlemen claims cyberattack on Barcelona’s Sagrada Família and threatens to leak stolen data Escudo Digital",
+      "publisher": "Escudo Digital",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "AI-assisted cyber attack sparks regional conversations around cybersecurity - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXJRQkxTOXpFTDU3TGlNd2RmWDBwSkV1ZkVLd0c5VlJrUW4zMTE2Wk8ycFl1ZjIyNlAzd1U4cXR6UUIweFNqYW5oTHZmX19SeWMyWUhPRC1TM1Q3NGl3SlYxR05pSnlqZ2paSVdtMTBZenRtZXRaczRGVHI1T1NyYg?oc=5",
+      "date": "Mon, 28 Dec 2026 19:30:14 GMT",
+      "description": "AI-assisted cyber attack sparks regional conversations around cybersecurity AOL.com",
+      "publisher": "AOL.com",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "VettaFi's TRQMS Index Rotates Into Cybersecurity, Omnichannel Retail & Financial Exchanges - ETF Database",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOG1sLWRaRnhNeUhaV1F6c2RtSVdXYldEZFJqUUZXX2dPTmhqTmcwM3FNTWVIZEdrRTEtTDdTQkdESmhlRFJGS0ZHcHFNeHZULTdYSi1BSFR5aGlmczJBZVVNWGJ6MUlLRGdpSWZ1SlRmcTZSQWZGU0RYSGdYRzhaX0FVOUw2SUlOQi1QaVdNSGlwNm9ZbF9lVlo1bHhTMDFoN2xB?oc=5",
+      "date": "Mon, 28 Dec 2026 18:56:15 GMT",
+      "description": "VettaFi's TRQMS Index Rotates Into Cybersecurity, Omnichannel Retail & Financial Exchanges ETF Database",
+      "publisher": "ETF Database",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Abrigo Data Breach Exposes Social Security Numbers of Customers - Claim Depot",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54UVFUUk8yZVhNQ1l5RnlPeHIxSG1UdGFOWkRna0NzMTYtclFaUG5IV3hJeXZVREpXamgtVF9DSjJVazZrbWQtQ3N4NjctMWNCV1VVR2tvMEQ3NnMtTEpzRGNsOA?oc=5",
+      "date": "Mon, 28 Dec 2026 18:50:05 GMT",
+      "description": "Abrigo Data Breach Exposes Social Security Numbers of Customers Claim Depot",
+      "publisher": "Claim Depot",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Teachers On Reserve Data Breach Lawsuit Investigation - Claim Depot",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNW5FVUNlSUczYnYzS2hiN0hMRWpwUGtUT3NzSkJFZDJCdnhoVy0xaVYxNFdJdGZaeHRjX1Y4SmFaVk1pQWM4NnJ4NlZ5V1JSNml5STUxd2EwS1ZtZEVGRWZFWVhEWDZWN2dmX2swRXZrM0FhT2lKQVpUNjJiVzRWdnpOcGY?oc=5",
+      "date": "Mon, 28 Dec 2026 18:10:03 GMT",
+      "description": "Teachers On Reserve Data Breach Lawsuit Investigation Claim Depot",
+      "publisher": "Claim Depot",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "USPS Cyberattack - eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVlhGdVQ4OEMxQ2p3V3BJU1JUMlV1aFhXUEYwOHhoWjlxRl91ZzdpZWJaRUJoVXhKVmxDOGZMZktPVFdSdExjbERORl9kWXR0ZVB5ZXFBRnZPNUNfb3hwVFRuT0w5c2FsZHFUT283UnlOSDhkbUowNDJndkV2U2ZTM25R?oc=5",
+      "date": "Mon, 28 Dec 2026 18:01:37 GMT",
+      "description": "USPS Cyberattack eSecurity Planet",
+      "publisher": "eSecurity Planet",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Was Ridgewood's mysterious cyber event an attack? Here's the latest - Bergen Record",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMDMyMEFpbHRMTzVJSzBqa1hnNTBpZHRjMjY5Z2ViM1BEekROY1dveTFIczBtU2UybUc0enIyN25oTk1VQjFvcllZMXc4SFBydklhdWlPQnoySUxKQVY3eXpyX2l5by1aZjRPTWRybkVieEt5dzdHRjhqRUJqNGhyUTNKMmFmMWp1SjdKd1FqN3NOYWRlWTJRbTFVYWF0QzNvR0dENk5FcWZHa2RVOWVNRi1nbE5jN3o4bmNLWWl0eGgwVndRRUY1UDlKWkotVHVLWGM1RUR1amp4VmM?oc=5",
+      "date": "Mon, 28 Dec 2026 17:49:00 GMT",
+      "description": "Was Ridgewood's mysterious cyber event an attack? Here's the latest Bergen Record",
+      "publisher": "Bergen Record",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Japan’s 2nd STREET Breach Exposes Card Data in 54,059 Records - eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTM2eHdSZ1hUMFVTeUdydkkxeDYzN0lDWDZoZlFIbDhqQlduVUtOZFBOQXFrbTdEb0YwRnlVVkwxN21tai1RRDh4dWY4YTRhUHhTLXNIS2lQMWFsb21VSlE3ZXUxWGJSdzRmRmRjblQtUXp2UjQxYUVqWGVNcDgzTUdNbWZxWUFwblROVkdLUS02QQ?oc=5",
+      "date": "Mon, 28 Dec 2026 17:39:35 GMT",
+      "description": "Japan’s 2nd STREET Breach Exposes Card Data in 54,059 Records eSecurity Planet",
+      "publisher": "eSecurity Planet",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Teachers On Reserve Data Breach Affects 10,876 People in U.S. - Claim Depot",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqNGg4QWlzU0luUzVuV2JFWkFqdGY3QW9RN3Q5MHpNV3RURFhxV2o3Nm9YcXFWcjNMMTJwNFlVblRFNDlSNkQ2VXZLbENabG1HNzlMYzNVYWJIbzBrUTB2SGUwQjk4WTA4TXpaT05OVDR5R1k1?oc=5",
+      "date": "Mon, 28 Dec 2026 17:26:29 GMT",
+      "description": "Teachers On Reserve Data Breach Affects 10,876 People in U.S. Claim Depot",
+      "publisher": "Claim Depot",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Banks’ new No. 1 priority: Keeping hackers out, whatever it costs - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzRBcXdKQUV5X0hOUG13dTlHVlhTQ0tob3ZUQWR5M0REazJTSU5WVnlRWURpZHJQaEItY3pvZEdSRlZkQmVoalZDM3VfOWo4eVZzQUJJQlMxQXhEelRNNk04eFFGNGNndFNsclBoaWpxUzRDODNxR1dXMU80Y1F3Q1F6eE9taWw5TncwUG5NRnZ0ZVVrTUV5WTdaay1JMWhkenR0cmc5QXBhVGNXbTlab0YwWTJQNkQ5Q2kyUDgtR3pHTktDTFhkQ0pQTHY?oc=5",
+      "date": "Mon, 28 Dec 2026 17:06:51 GMT",
+      "description": "Banks’ new No. 1 priority: Keeping hackers out, whatever it costs Reuters",
+      "publisher": "Reuters",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "BOV Confirms Customer Data Breach Following Suspected Cybersecurity Incident - Lovin Malta",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTU5fWUJ0Zm80M3BQMFpRbjdHUFNvRnl3LVBrM0ZBSXQyWHhCVUtSaUgzY3JHeHhOdUtGWW5iNUxyT1dmQWNRcmpXd09lSE9mcGozZ240MEFMSlUxQmJQclhVNFNKNzdkbk1CY0NEVWxQbkJPLTZ5em50Y3JhdHFnT0xlNUpsQW5LWThsd0xPU01PYVhKandjeWVxWDVKRF9SRDk1TnpwMEE?oc=5",
+      "date": "Mon, 28 Dec 2026 17:00:44 GMT",
+      "description": "BOV Confirms Customer Data Breach Following Suspected Cybersecurity Incident Lovin Malta",
+      "publisher": "Lovin Malta",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "date": "Mon, 28 Dec 2026 22:30:39 +0530",
+      "description": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "security"
+    },
+    {
+      "title": "Idemia Data Breach: SSNs Exposed - Claim Depot",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84VnRIalZRcVRXNlFTU0NrZFFFb0ZwUWY3azZBQmY5aHFIajJ1WjFZUEJJdTkzaEdtbXB2ZXlQdnpLVkZTWTlFRk1JRHBrZzdfNjZvek0yTks2SWVpQjM1M1hiSQ?oc=5",
+      "date": "Mon, 28 Dec 2026 16:49:59 GMT",
+      "description": "Idemia Data Breach: SSNs Exposed Claim Depot",
+      "publisher": "Claim Depot",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "XEFI: a French cybersecurity giant targeted by hackers - French Breaches",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUFVreXVpVDdoaUZ6OGZuOUltVHRrWFh6Skg4MzVrX1B1WkF2eUxpZzExdVhrXzVQUFdFalYwdkdaQ2VUSXllS0UxTExHT3pFd09jUmprbWJ3Z2RzRUJCaklnNExzVFVHRWQyOHk5eXlHdjFyRnBBRVhiUHFsUGtjc0tCVjJEUEgxUHl2cDl1OEJ3bDBhNm1nOFBuTHNWWVNLSXBJ?oc=5",
+      "date": "Mon, 28 Dec 2026 16:49:00 GMT",
+      "description": "XEFI: a French cybersecurity giant targeted by hackers French Breaches",
+      "publisher": "French Breaches",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
+      "date": "Mon, 28 Dec 2026 16:47:57 GMT",
+      "description": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says Reuters",
+      "publisher": "Reuters",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "date": "Mon, 28 Dec 2026 21:57:40 +0530",
+      "description": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "security"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "date": "Mon, 28 Dec 2026 21:39:24 +0530",
+      "description": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "security"
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "date": "Mon, 28 Dec 2026 21:34:50 +0530",
+      "description": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "security"
+    },
+    {
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "date": "Mon, 28 Dec 2026 21:17:05 +0530",
+      "description": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "security"
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "date": "Mon, 28 Dec 2026 10:45:22 -0500",
+      "description": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "Mobile Security settings often overlooked before setting up an Android 17 Smartphone - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnl2YXJDTU4tbGpTTURsS0MxRHhVaFVzUWtjdWpmX2dJYnh6Q3VJUEt4ckFWcExoTWZWWi1ZcW12ZldhMmJvcWpaeEFKdWRiVUtuV25BQ2FRSXNwcXloelN5ZHNRTTc0ZmktUlJKeEhJRjRERmpnTTQxczRYdTdqZWZuZTRKZWpLMVotd01vX05iUzF6OGxTNXNOYmxvQTBvSmNlRXFaekxvRjAxRUMzcUhmbnhGUHlCMTB0VzRHRmE1UQ?oc=5",
+      "date": "Mon, 28 Dec 2026 15:30:22 GMT",
+      "description": "Mobile Security settings often overlooked before setting up an Android 17 Smartphone Cybersecurity Insiders",
+      "publisher": "Cybersecurity Insiders",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Europe's unexpected AI winners: 3 cybersecurity stocks that soared by up to 288% - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQekdhVzlOT3puZXdPUzZ5NFF1aENoTS05SVNBMTBVRUE5WnVWTmt0SVhOWmZhY2NPSWRBU2NOVUpGLUZ3a0xiWVhzVWNnY1FGR3NLdnlRMGRuYjE2bkZpb2xfcjhqR21qOWUtZDQ3Vk83ZEF3SnpXbGRQWUNMZjhnZ0E1V3pGd3hOa3NJRE9FX1NhMWY5WVJ3by1OS3p2UXZMR2RvdmRrWmRjTjFfS0k5cFNCUQ?oc=5",
+      "date": "Mon, 28 Dec 2026 15:28:08 GMT",
+      "description": "Europe's unexpected AI winners: 3 cybersecurity stocks that soared by up to 288% Euronews.com",
+      "publisher": "Euronews.com",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Rogers TV and Internet customers affected by major data breach - TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFpvTzAxU190cy03aExNT1hPYk1YWnJJQ2FxZWJxZF81MEVCbmV5MllTZ1pJT0tqZGJJUVRwV3FPQUw1b1hNUC1oQmtYeHhmMFBLczVlS3ZtdHQ2ekI2RVowRkFnOFdhcjlyZldIMmhWODRUbEtJRlRQODcyU0RObTdGSW5MTEdsOVNJVG5XeTg3TXlQSFdMUWNLT2RFRXpfeENr?oc=5",
+      "date": "Mon, 28 Dec 2026 15:25:00 GMT",
+      "description": "Rogers TV and Internet customers affected by major data breach TechRadar",
+      "publisher": "TechRadar",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "date": "Mon, 28 Dec 2026 10:23:54 -0500",
+      "description": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM01kMXdkNktBaDRWQXppUXBFN1FMTEFwT2xMSjFtX01KQ1doU0Y0M0o3RTl1MHFuWHZKRThTUDFtTUhqUHctOFVuN013aXVuUy10WGIwYnFrNHZXamJpWUZmanBQMmpqSHozS0pDM25qRk5wQ21JckpRand5eVlXQ0VB0gGHAUFVX3lxTFB6RnBrU0lmR0ZXWTlGWUJJdjE1UnpGbC11MFUzVldkN0txM0U5c2dCaDBTNWt4U1ZZVWkxVDI5QTZ2MjQwQ2FhczYydGlBYnFwbzk2OG9YNGl1cnh5WVR5aVl3dmFWakpkakpLTU9jRFYwNHJHQlR6a2JvQkRIeU9sSlZZUjJ5WQ?oc=5",
+      "date": "Mon, 28 Dec 2026 15:06:43 GMT",
+      "description": "New Android Malware Disguised as File Manager Can Spy Through Cameras and Steal SMS Codes CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSl9rcWgxWkpKcUtxaHEzYnVvT1dLaWRuRTRqcTNSNUFBbkdPc0x1Z0JObnlHSTlVVENLb2dvVGdRNVpFZ094QkJPaHZUc3gzSmZvY2xMdEd5V0Nz0gFiQVVfeXFMUHJNZFdiTi1zYWN4dGpNbUtBWTBvLV9GaVRQcVZvVE1vOWZveTdSS3dqS0FTZldXdG9LZ3JYT0tDQ0ZhWTJQeENna2N2dmJ2NHJkSkhYbVpmRUVmU2dScFhqcGc?oc=5",
+      "date": "Mon, 28 Dec 2026 15:06:43 GMT",
+      "description": "AI Hacking Agents Break Into Dozens of Government and Business Systems in Just 16 Hours CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Crystal Ball 2027: You secured your network, but production is stopped by a supply chain cyberattack - Smart Industry",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcXF0R1RDTXJFLXRlM0JnUXpOSTlQVUlsYU9GLUlCSWE0RVItbWxhajFsWnNEMU1CbDQzWnI3YXRYc0FyaTZ2REhQTXVmbEJsclZSLW1rNkFsNUJIc1BycWRPMVdvNUUwUDRmbURYTWhFYlBhYkl5QWdGWGY1Zms3ZlYxYlpwc2dDZnRWc0xvSDRaTGFNSjdFRXEyS3BpVnpIWTYxV2h3OU1veHZqUXQzOEhkcTRKQzN0WnZqRjlpci1CTllnR0lZb0FmR0xjaGFpeThVVXZOYno1ZXgycGItenl0WmVEMUh4WHBRbXdnX3pBY0E?oc=5",
+      "date": "Mon, 28 Dec 2026 14:50:45 GMT",
+      "description": "Crystal Ball 2027: You secured your network, but production is stopped by a supply chain cyberattack Smart Industry",
+      "publisher": "Smart Industry",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "date": "Mon, 28 Dec 2026 09:39:18 -0500",
+      "description": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "Another day, another data breach, another lame apology - Washington Times",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVW9YZUdzM1JZaXdES3dhdmpYZUFiMFZJWERLMkdvcEdXU21EREZqNWswNUNRdDZBNXhobE1ubnVNeV9nRV9WRzdlb0gtbm1JZmNxTGw3NmUxTG5ad2RRTEh0XzEyNjVPZWVFT1dqTXF0Tk5xWW1jaFYyb3lwSFJaLVJjVGV1MDFBa0hNZ3RidHoxV3NKUFdFTVBCQmVIMjJBYzVndA?oc=5",
+      "date": "Mon, 28 Dec 2026 14:00:15 GMT",
+      "description": "Another day, another data breach, another lame apology Washington Times",
+      "publisher": "Washington Times",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Vodafone Hack Hits Under 25,000 UK Customers - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbWRyQUFTWFVBWFZ1Mkx5SFk2SU5NNlhsUm5rdERXTG9HQmRpR3dFcFdMMEJmU1MtZWt5amthWUlXTHhlOXZEeGpFbU5qSHVPQU5tY2g0a1dOTTI5TmI4UzlUajBTdm1rQXVNZlJwaEdZYUFYUFhmX21tTU50Zm9Ib1lsMGgyQQ?oc=5",
+      "date": "Mon, 28 Dec 2026 13:33:53 GMT",
+      "description": "Vodafone Hack Hits Under 25,000 UK Customers shattered.io",
+      "publisher": "shattered.io",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Penang detects data breach in state administration system – Exco - The Sun Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMU54OWxPeGpLWW9QZk9qcUNnV3NpOVRKbDhURkUxSGZnd29iczU3RkZ6NTI0YTdZVXJ3SEo1Qm51V3NDWUZIVU04Ym5mOUJhZjF0S0d0cHNUeERYTzJJdXBjT19lNmVleG53dDQ1R0xHenB2eng4ZVRBb09xd3laMFNZWTJJWXlaVzNGQkphNDlYa3VFZ2hiVGFGLVE0WjhkQlE?oc=5",
+      "date": "Mon, 28 Dec 2026 13:30:51 GMT",
+      "description": "Penang detects data breach in state administration system – Exco The Sun Malaysia",
+      "publisher": "The Sun Malaysia",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Microsoft Teams now lets admins block custom file extensions",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "date": "Mon, 28 Dec 2026 08:28:56 -0500",
+      "description": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "Monolith Law Office Expands Cybersecurity Legal Support as Japan’s Data Breach Reports Top Previous Fiscal Year’s Total - EIN News",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRy1MODhBVXI5bTNhQkJyMXJTaEczVE1NeDNpY2VQdWg5bGp6M0otNnRQLVVMblNVd1FoVWQ0bTlaUy1XT0xza1dFLW1rYVBhbmxmb3BDb0MzcG9PekVsVmVkQnoyOGRhcU9Fa3hyZ2ludTE0N2JtVEw2MDhhODh0LUVqRUJaQWl6RGRKNVUtWk5jYmZmV01wa21pdVlYbU1tbnRHYW9GMUUzd3djVWJkMXRpbk1wcG9CRzNtSVBTRlppLXNnY25EOHR0NjJTYktCTzRoYndBVGJ2ekU5QWJzSVBSMzR4enNpOEVtbk9ObjA0V00?oc=5",
+      "date": "Mon, 28 Dec 2026 13:10:00 GMT",
+      "description": "Monolith Law Office Expands Cybersecurity Legal Support as Japan’s Data Breach Reports Top Previous Fiscal Year’s Total EIN News",
+      "publisher": "EIN News",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Cybersecurity had a terrible 2026. Buckle up for 2027 - PCWorld",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSXFpZW9HZFFya1JTaklRT2pkZF9mbm9sRFpha0VUeVlndGtNUllJNElJWHJxSXJ0YlRuNktYM3NZQnhLRWEyUjhna0dkVjVEcTV0T3RrYURVQmMyM2ZINGFCZFgtZWhtaHFoRlFFRWJxNnZrYVhPTjh4ZlUwT0hIei1La2ZwdFBETTltTTNKbEtZZnVFbnhEY3ZZd1pXcGo4aVBtaGpKZ1NMUHJNYWU0?oc=5",
+      "date": "Mon, 28 Dec 2026 13:00:59 GMT",
+      "description": "Cybersecurity had a terrible 2026. Buckle up for 2027 PCWorld",
+      "publisher": "PCWorld",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBkSGZiaF9OTGlkeUtwLUwtek5vYlhkb0hLMWs3ZE4tenM4Y1hvWkRaTlhhODFwUXJES0h5LVQ0STlLdW5mbXhfX0RfekVodzlOYm1LN1lNdVFHdGx6V0ZKME9R0gFnQVVfeXFMTlZZaDhoSWdMXzVLZ3lqVmltRVVTcHFGb0hfTTlQTlZuNENhT2dCNmE4cVFsNkRMeFlMQWNGejk5WjZ5Z1luRk5oYndySXJvVjc0bXBGZ1JjQ0E3alktdWo5VjJXNHMwWQ?oc=5",
+      "date": "Mon, 28 Dec 2026 12:34:07 GMT",
+      "description": "Linux TCP RCE Exploit Allows Remote Root Access Without Authentication on Older Servers CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
+      "category": "vulnerability"
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "date": "Mon, 28 Dec 2026 07:23:41 -0500",
+      "description": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users - SecurityWeek",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcmFiUDhMVzBMbkRJY00teGdXN3FETTNhRjFyUlhqZmM5Q0xDcXluYjlWLVl3dEJBTGEwdkxVMHVZdE9lNUw3bW5ZNGhSc0gzUzl4WGtBQ1NzSXBrd1FYOTcwaXM5aEtRaUhZVFRfQW11VXVFSExmcjZsZ2kxd2J4Sk9vSmV1Skh6YlliVXNfOXnSAZYBQVVfeXFMTU9IcmxYdWU1UkR4Umk3WmJwdlVPRkZvRnRpNlJqOC1vMW1DQzJtYXFXcWV3ekQyZ1J5d0dZeGZNaVgwQTJ5bEF5OVh0YnR0SVpEZUlvZC1VbnhhcGhneWxtMTJBd2RQUlVXQWFCRG1HMzFGdkJWZThuMVlseXJsNEtXX1RrXzVLVUdZMXBNYnU2MHcxNnhB?oc=5",
+      "date": "Mon, 28 Dec 2026 12:15:22 GMT",
+      "description": "Mistral AI Discloses Security Breach Affecting Vibe Users SecurityWeek",
+      "publisher": "SecurityWeek",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Bank of India Halts Fund Transfers After Suspected Data Breach - Insurance Journal",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uN21kcU9Jbk4xOVh3X2UySTdobXRYenhrSkVwVmFSTFFYTjRFVnk1THdWdFhJME10dzUxVVlzN0Jvd0FVUXJ1dHA0SHhWM0FyV1RCLTF2LTV1Y0haay1wSl9kWVo1cm96MWxuUFgxWFpaajA3b0hkQmVNNjdrQQ?oc=5",
+      "date": "Mon, 28 Dec 2026 11:31:25 GMT",
+      "description": "Bank of India Halts Fund Transfers After Suspected Data Breach Insurance Journal",
+      "publisher": "Insurance Journal",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Cybersecurity Incidents Hit Vodafone, Electrolux, Springer Nature - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGNKWS1BUGZUVkJ4TW1ELWhfM0ZhUWFNOVVtWjVnUE9DcEpGZFFNNGYyRng0b0xGR0xHejJMdTR3al9vX1pZclo5aFlJbEFVY0tYVEM0R3VlbUtvbUU4UEIzelFUQ2xoNXR4ekdtMGFuR2g3dzR3Wk14TEhKQXB5RnNGOWtEZDl0ZWtNQ3N4RHF1TkRrTzYxQ1haTlo?oc=5",
+      "date": "Mon, 28 Dec 2026 11:31:13 GMT",
+      "description": "Cybersecurity Incidents Hit Vodafone, Electrolux, Springer Nature Yahoo Finance UK",
+      "publisher": "Yahoo Finance UK",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Zurich Life Japan hack exposes up to 1.5 million customer records - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84VmtFTzNkR3lMd2FYcG9QbnNKZkpNU2ptaS1fenB2RGxRTE1CN2hyNHdyTXdmQ0VMVHRsZmZnWnozdWVTaTBtbjhUcVk4UVNEMzJBVVBkN1hLa2hwSDhZTlZQR3gzclJsanFERnp1NjByUGlIazBwdDlnOA?oc=5",
+      "date": "Mon, 28 Dec 2026 11:30:35 GMT",
+      "description": "Zurich Life Japan hack exposes up to 1.5 million customer records Pasquale Pillitteri",
+      "publisher": "Pasquale Pillitteri",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Cybersecurity ETF (WCBR) Hits New 52-Week High - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSE5xd2xaei1zcjdhc1ZFcjdmRXhKeEcwcmFRVUtiQlhmQ1pIZU9yS1VrblJETlI3bld4TnB5eWhicC1ZeGF1WnFtV21iUkVtdi13c2pld0F2LXJ1T3JIaUx6WC1ySVBwaThjNjNwdXhEZXNzNl83d2dzcUdyOW51eUNnWDRoWnVNQVBlT29LTWxNM2duM0RpYkJtTnh2bmhyTWc?oc=5",
+      "date": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "description": "Cybersecurity ETF (WCBR) Hits New 52-Week High TradingView",
+      "publisher": "TradingView",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -31,11 +454,20 @@
       "category": "security"
     },
     {
-      "title": "India news: Cybersecurity incidents hit Indian banks, raising concerns over financial sector - DW.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHlQN0U1aXlCNGFFYm5NaGxsckZjcm42VXZxS2FUZUJsTW5EUFI0cFAteWNmNlIxNko1QU9KT3ZWQnhOeEloSlkwME9wLWFqa0J6Yy1JUHA4cHhtM3pxVnROb3o4TjMtZnVWelpyN09kejU4U0ZzZF9KRjlsek9ScHV0N1ZacXZYREh4YzJ0U3FhWEpOUm1BaGtCUQ?oc=5",
-      "date": "Mon, 28 Dec 2026 10:37:47 GMT",
-      "description": "India news: Cybersecurity incidents hit Indian banks, raising concerns over financial sector DW.com",
-      "publisher": "DW.com",
+      "title": "Axis Bank latest to report cybersecurity incident as 8 Indian banks targeted in 14 days: What was affected and how did banks respond? - NewsGram",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkVmRnZVbDdPdEpQUWJFRllVMEhHeTBXZk5ON1dJY0U2MFNET0ppRjZxRmxqUzJJNnpPcEhUc1pDU1NoSzdOa09MWUEtYWUxck1IajB5S2VhRERhMVJ2OHlxTE52Y3lFOXRHZXJLbGdPdDhTWUVJazlneG5nbHlOdzYtM1Jxc1nSAZQBQVVfeXFMUG5zWjllWWhRazJhWDFlMFRZUW1OZEF4dWNTOGxEOE1GejBYV0hmMUlUbk42cXhlTm1YMm5PODhoRlY0X0F6MnhBczhRNkNhS3BEclhkN0Z6bC11dFN3eGFZZU5iQTViX1pjbm1pWVBGdjlwZVBqdDQ4Q3BPMGZUSXdUQ1FtSkhNZ1hzYjZBcUtjWWsxRw?oc=5",
+      "date": "Mon, 28 Dec 2026 10:30:00 GMT",
+      "description": "Axis Bank latest to report cybersecurity incident as 8 Indian banks targeted in 14 days: What was affected and how did banks respond? NewsGram",
+      "publisher": "NewsGram",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
+      "date": "Mon, 28 Dec 2026 10:19:05 GMT",
+      "description": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
@@ -58,21 +490,12 @@
       "category": "security"
     },
     {
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack - SecurityWeek",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmJmb3hXbTh5NXM4OVFaclJPZ0g1WTJqREt0M3htbW9KR1pSY1VqSk5lb1lxR1RqN295VnNPUlNPM3ZuOG45VXYzdW4tc0tWYWJDZEdoVjh6S2lsWGlZbTFmX1owbmZJLXZRdVZqdkRmRU9GUjNnNkFGa0JQNGVWV3E1eXJvUGNRRHN4eVV2TFpoeGdVai1yRjA4bXR5aUxacTBVX0dQZVozYVhHOW5ubNIBtgFBVV95cUxPR1pIeDBHNFR4Y0lZbjNTaU5feWNvaGxSM3dLWU9DSmh4VUtwcC0tcFpCUEFWcEVLa2RNallNM1BVVWVIQzdzMlh6Z3dwenF6R0JlWm9SYW1fQV9IbmU0WGF6TC04dnVpNld6U2FZS0NmQ0xRU0wtek95RzdjVG5oS2hPenZ2NElWMWVsbHRObWc1TUhqZFRaNGl4eFhzdWN5YzAyWlFjZEd2RVRSb256cko5dWNvZw?oc=5",
-      "date": "Mon, 28 Dec 2026 09:57:23 GMT",
-      "description": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack SecurityWeek",
-      "publisher": "SecurityWeek",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Mistral Vibe Breach: Who Should Change Their Keys - Technology Org",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGJBbWFWSmYzZnNyZkFsQ21USUp0d2Z4MV9HbzhmQjB1TzE2cFhHZENZaVRXME54cmhsNlZMYnZOcFVoTFNIVmtvc0VjeDkwTFZmaE42eHZWdDJoVnBXNXdWblZOOWREQkl2TEt5ZFIxWU9iclBZeDFDQ1Q4RDBqMEY5by1pb2JiaENXSlhXbk5XRnJBLTd5UzNWUGRzTDg?oc=5",
-      "date": "Mon, 28 Dec 2026 09:39:00 GMT",
-      "description": "Mistral Vibe Breach: Who Should Change Their Keys Technology Org",
-      "publisher": "Technology Org",
-      "sourceFeed": "Global Cyber News",
+      "title": "HYFLOCK Ransomware Targets Mexico's Energy Sector With Tools for Network Takeover - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sNEFWRXRfaUozc2FfdGlsUUdLMkNRb092MHl0Z2J6YTg1WVpOS1Y4czNWZURuekliSUFjN1FWdmc4NkFIcDBJZXJzUjZ3ZGFFZ0hJR041MnFsSzJQd0hzZ3BMRkFOOXVv0gFuQVVfeXFMTUhQcEVpbWdNMUJtcFp0M19WUDFYTU15cllfSWNYNVRXM2FzaTY3Q3hybkdZWVNBTXlYT1JwSXo2RnJZTDEzaHpaeUVnOGNmdEZ6RFUyVGpKa2FTTHRNdnFYaEFBNUxjUXctVUF1Umc?oc=5",
+      "date": "Mon, 28 Dec 2026 09:49:05 GMT",
+      "description": "HYFLOCK Ransomware Targets Mexico's Energy Sector With Tools for Network Takeover CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -81,6 +504,15 @@
       "date": "Mon, 28 Dec 2026 09:32:22 GMT",
       "description": "Kyobo Securities data leak exposes personal information of 992 people Korea JoongAng Daily",
       "publisher": "Korea JoongAng Daily",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "AI-powered cyberattacks hit 80 US websites, over 50 Chinese payment firms - https://internationalfinance.com/",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3A0amtqa3ZJcmhMSnZyWE1Na0pYWHRtTUl1Q09nT1ljLWJaN1U1VkloWklDajBlcmZnNDM2dmROV2F3Vk9uOWpGNWdKVDR0VDJMaFRjQ3FFNlV4WjVGQjFneE1xc0xoTWlUZ3FOcHZPYUVRbzMxYjNPUEpnX2VTOGlmbjNiZkM1NVd3VG1FcjZDb1FGcG8wcVNET0FLaDRjRG4yd2MzdXVOZkd6ZE13MGZIdXJaYzV3?oc=5",
+      "date": "Mon, 28 Dec 2026 09:31:14 GMT",
+      "description": "AI-powered cyberattacks hit 80 US websites, over 50 Chinese payment firms https://internationalfinance.com/",
+      "publisher": "https://internationalfinance.com/",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
@@ -108,438 +540,6 @@
       "date": "Mon, 28 Dec 2026 09:22:28 GMT",
       "description": "Samsung’s cloud servers breached, employee data exposed in cyber attack: What we know The Indian Express",
       "publisher": "The Indian Express",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Samsung suffers data breach after hackers compromise external partner - Neowin",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1BRZXE5TXhjR2NBeDY2cXBDMl81NzZzeTZuckZ2X2h0RWJFVG1oVFVXejVIeTVicVlyUndZdGJ0S1V3NWZXSXdtZEFlNm9tU25HU3IzT2U4eW9ZMXZmT2RFTW9CUUYyc1NPMXlUVkxjdGQ1UUFkczVITXNnSVFBRkJKZVJ3cml4aS1HVGx5ZnpmMG9HVkY4bUdfQ2t6eHc?oc=5",
-      "date": "Mon, 28 Dec 2026 09:10:01 GMT",
-      "description": "Samsung suffers data breach after hackers compromise external partner Neowin",
-      "publisher": "Neowin",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "MyHome.ie Down: Cyberattack, 6,600 Phishing Emails - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRzJISmNsdlJEUjY0Q3ZZRnpMNWdjMmF6c0lGQ2FNcVlCdy1LUXF0Q2RZR0xlbTk3MkpJRWl1U2VIMVotd251UEF0d1RmRGN3V2RwSVpyMU9QNFlTVE1HZGtmdlRoc3ljTXpiMlIzdmI5cnpBNEhSZnBybEVLcUxnZWE1cU04dw?oc=5",
-      "date": "Mon, 28 Dec 2026 09:08:53 GMT",
-      "description": "MyHome.ie Down: Cyberattack, 6,600 Phishing Emails shattered.io",
-      "publisher": "shattered.io",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage - SecurityWeek",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRFk5aEZhejR2VHZGQUVtX0xVWmttWkFRR0R1MEU3NS1JU2JsYnFlSmIxYXQ2WFlaaVhwdENkVHIxYm9BRWkyVVRTaUF5V0dRaHlPakQ1RFo0MGQ3SlMyLTR3VWE1OF9OcldtZEpGWnJHN25DdFNZdHhOMHY4UFk2aEVsdGtjdTl0eHRPdk5kZzIzQdIBlwFBVV95cUxPMDJmS2pkVmdfQ1NNSmF6U3hiWXQ0SEpwa3FuUkdVOWQ5Mk1pLWlyMThBSUlyRjBnS19KMFNZUmRGbjlSTXVaUDVwQ1pTQlhpVllXWk16RzF6VjRvaVBMb3hXTk1EcWlUTWp4M3pCZk82azg3aXBDNHdrQkF1aUNxcWZBWUNpWnVDeUdkNDBxNkxGREp0Wm8w?oc=5",
-      "date": "Mon, 28 Dec 2026 09:04:53 GMT",
-      "description": "Blackboard Breach Triggers Global Learning Platform Outage SecurityWeek",
-      "publisher": "SecurityWeek",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Rogers discloses data breach to customers after cybersecurity incident - Telecompaper",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd2pKLTdodnRxYjhERGJiYl82MV9oZTRkNFB6dnJnaVB4RkpWZk90dUxuNGxveWhwdWVJZkJjN00xZklROUt3bDlIVDd6VlVvcGFVU3JDRDA3NkxhRC1fLUl0QjYwSlZNVjNBbXY4VzVybFNyRnJTQWtPU3Q4SGx5eENZX2xGN3BxN3JDZi1Fb1IyZzBYVmtRZUlPOXFlUlIyUEZHY2FocFpMX3RPWGJoQkZiVQ?oc=5",
-      "date": "Mon, 28 Dec 2026 09:00:43 GMT",
-      "description": "Rogers discloses data breach to customers after cybersecurity incident Telecompaper",
-      "publisher": "Telecompaper",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "adesso SE cyberattack takes project Jira and Confluence offline - Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVg3SVNZX0s4ZWtvZ2duS0ZXdjlRb3dZRnI5OXBqdUR2dUZVelhpNmJmaXFXNjN5a1JwV2d5UzJBTV9FeFVNSFpBVlY3NXJ2enBYSk1MZFhxYkNhbEtuU3VNX1BpRHpzemQwRWl3UHVxQ3dTRk5TVEVjOTEzemw2SkNtcE5IX0E5czkyV0ZWYVpyN00?oc=5",
-      "date": "Mon, 28 Dec 2026 09:00:19 GMT",
-      "description": "adesso SE cyberattack takes project Jira and Confluence offline Pasquale Pillitteri",
-      "publisher": "Pasquale Pillitteri",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Spark says 85,000 customers' data accessed in cyber-attack - 1News",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzBLYm5BcXdHeUtCcjEzZ2JnU054MVVWcHJoZERORm5Jby1VQTBZeUVaWGhLMlZLa3NsZUY4T1dXNElXYXQ0cUU1dDluVGdHVTJ2cUhTVXVTU0thNWg5Q0t2MWVWV2x6WUZvYlVTd3B2YTZfQmtGVm83d3BFU24yYlFwTGg3X015THc?oc=5",
-      "date": "Mon, 28 Dec 2026 08:53:52 GMT",
-      "description": "Spark says 85,000 customers' data accessed in cyber-attack 1News",
-      "publisher": "1News",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Axis Bank Becomes Latest Target as AI-Driven Cyberattacks Hit Indian Lenders - Analytics India Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTDh3MHBhZDRkRVRNYmdJZUM1bjlSRzRua0lRVnpwU2FwNGdSWnphNGRINFFuSGFkUkNITjl5WWNxTFdMVG0yMzloNFZaeEZpbGtQREZfNXROSjVNRmJyQk0yN3JLaEZPTmIxelJ5RU00TWxWdXlYQWktUzc5bmE4ZmViWHpacEliNUc0T0R1QlRCSkEyN0hEQzQtRlk3ZHdVenVDendUbm5ZOXByWWlpSlJiVjdKdGJGdHc?oc=5",
-      "date": "Mon, 28 Dec 2026 08:51:28 GMT",
-      "description": "Axis Bank Becomes Latest Target as AI-Driven Cyberattacks Hit Indian Lenders Analytics India Magazine",
-      "publisher": "Analytics India Magazine",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "AI-powered hacking fuels Korea’s war for cybersecurity talent - KED Global",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XTHJjaWxzN1VUN1pUMXpDbG1wSVFad1AxMU41NEJEX2RIRlVIcUVXcF82T0d4c3JjSmVuRGdZWDZkWEE0WWVtSWtwZmFmRlhSbFJGcHExQUVaa1NLZW13R184VHlUVHlmdTNtQ1hkZw?oc=5",
-      "date": "Mon, 28 Dec 2026 08:33:00 GMT",
-      "description": "AI-powered hacking fuels Korea’s war for cybersecurity talent KED Global",
-      "publisher": "KED Global",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "No breach detected in traveler data systems after South Korea cyberattack - BI - GMA Network",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZWNHVHEwdVkyZXF3TFN5c1lwR2c1Rm9JVWIxamo1TjB0R3d5S3FIRFdCNEtXZnpSQmI1YzVjM3RMT1prR29sWnJ0NXlZRFRkRkg2REdKQnF0eUUtNG9uSnVUOVZiVDZfV1pnRUM1TGloZDByNm1kUUlZOWVMWlM2bjFEMEs1T2MzY3JYeGJCV3NONjBBYlBhazdWdlJtMHAxOWNPWHRKVi1ibFp2WlhVWExNaU5vUS1KN0t3ZVZibm1Va0ZPMkZwR0NPTUdfcVk1R1pkNlBJb2zSAd4BQVVfeXFMTi00aGJFN3pKWGpPNUdTbW5EYnJ1Rkw3bk96ZkFtbWhxd08xWHRnTjVoZjRtTGlJTkgzb2dOalBMVzRraUFtVTdPNUxZc2NyMUhhcHYtcEp5Z3hqUDRMUmc4a0hvTkRUc25iMzlQc2QwUF9LSGtOeHU2djlWUzBEZ1EyX2JCN3ZOUnlkaFlWRmhfUUN5MkNIWXZPMjZlS3hHd0d3alZndzJhWTh4b3dsaTlhOWc1STZZZlhpeXl6V0dTanlmVHpCd2ljUU52SWdQVG9BenI1Sks2STZ5LUtR?oc=5",
-      "date": "Mon, 28 Dec 2026 08:25:10 GMT",
-      "description": "No breach detected in traveler data systems after South Korea cyberattack - BI GMA Network",
-      "publisher": "GMA Network",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "What the Spark Data Breach Means for 85,000 Customers in New Zealand - Around Prague",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3lIRlRPUVpEV21TVW9BcDZ4dHkySjZRdHNwTXNDQUJkUGh1bldrOG44VWtJRTliZkh5aGFRd2otemRiMHB5YWJVZ0FqVnFOQzBsbFhZc09BaDk5YTk5MlR4S3VXMl9kRDlGM01tY0c1bkNVNzgzXy1RX0VMZXRqLVdvbHY5MGNiOUxJTGRvTUxnc1hzMDIwY1FYMFhubjJMWEY2YnRxTnA1N005ZGNCYw?oc=5",
-      "date": "Mon, 28 Dec 2026 08:15:38 GMT",
-      "description": "What the Spark Data Breach Means for 85,000 Customers in New Zealand Around Prague",
-      "publisher": "Around Prague",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01OFZ0VUVUNVFsMHdXZlZPRk8yT3k5eXZrU1I5NW9NZDRTQjgyZXF5elRYNDhYYkQtNHNFbDJFaFdyV05jT0J4R3pmQTZfdENMMEkydFJuVXFPbmV0TWZnTW1Zd1VBQ2JDQ0HSAW9BVV95cUxPVUpabF9ueXdDOGdnR0pzcHBHdFpYamtaY0FBTU9qM19PVERLZnVyenAxOWI3bkw4aUJPU203TnVDUjMwTG81aWxUZ3BKa25mc0ZmSmRaNlZ2cVJpVVdYNG1RUExRSDZaV3NTVU9hRnc?oc=5",
-      "date": "Mon, 28 Dec 2026 07:55:44 GMT",
-      "description": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Maybank Singapore says cybersecurity breach affects 1,160 customers - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObm94SHBDX0xvc3dLQ1VvdURoRFJfTXlwSnBsaDByYVI2bVRVNXZWUzJURVZET3BWdURhOXZXdzJ2NnF3c3NrQlQxUDNCaGVseC1fQXUzS3NQa0h1VW1GTmhKZmtnbklOOURjendJeVZIMG1nOUtQa21lSklTYkxSbXprRkxjcTVCc1AxVC02YmFDM2hhc20zVGJsTlBXc0pEU0F5bzdwZUNQdERj?oc=5",
-      "date": "Mon, 28 Dec 2026 07:42:15 GMT",
-      "description": "Maybank Singapore says cybersecurity breach affects 1,160 customers Anadolu Ajansı",
-      "publisher": "Anadolu Ajansı",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks - Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3FhUUZzXzE4NGtGckJndjZ2WXUxOE5XcDB2UnhENmZVYlFGTTgyWGo1aExPQ3haZWozeU9YSEhWbmVpM3JXc3czMTRudm5NTktjdmNUS2JTYkFyRTZOUEpqMllkREpGVmR1VWpUUXFhN2RkZEkzRkV6cFIxUklYbGJseklZRkRSMm5pUWR2aUVpY0IwX1hxXzJta2VSR25iZVhmQjk1dV9seVdLZ1kxSkR1ZVpybkJNZWJtbEVFY9IBxAFBVV95cUxNSWdYOEVNVjluM3hzTmFlbmJEUDFxVHJsRENaWjZkbE9NdjZGcEFPcEJfSnJhcW52QnlJNndCT2lfMXVuM1pSdG9DLXozZVQ5QW5uRUttc3JCRWswcmJPdmNzcTQwOGFhQzV0b3hTNVlmZFFHa25uM2tidjVORWNuc05ja2JaMTZaaGZUb29NZDNqY1BCcjBPeWZxY1dIOVpGeUpyMmg0VzFoNkZMLXV6cHBQcWdvcmt4OUo1RE9US1dVVUxs?oc=5",
-      "date": "Mon, 28 Dec 2026 07:29:28 GMT",
-      "description": "Rs 92 crore fraud, dark web data leak: Why Indian banks are facing cyberattacks Firstpost",
-      "publisher": "Firstpost",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tOTlNeDJXQmR5WjdJT28xQ0ZJYzNWUVZSbmhHdi0xTWhDRVcyelBwNklHbVREaTJLTXhpTkNwSTRsQ1BFR1hGR0tHX01vOU1MTmh1b1NpbTQ3Mk5jWEZ2UE1mMjVtWk3SAWxBVV95cUxOb3hmSFhhTi1JdEFxYUY5Q3Z5d2pTejJEUlBNR09UalI0b2pUMEY2OS1DZ3JpVUV2dDlDZTUxUlhLUEY3eFFUT0VaYmZvc3I4SE9vdzhieWg4VDhzR2Z3WnBzeEVtWkxHNGRmUjk?oc=5",
-      "date": "Mon, 28 Dec 2026 07:23:11 GMT",
-      "description": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "New ZR Agent Malware Lets Hackers Spy on Screens and Remotely Control Windows PCs - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12d1hTQjAydXE5OVVYeVRWNlhCM3V6UmUyMzh2MVRaNi1KaW9fMEY0VlhHbnEwUzN4eWtPT3RjQXBOenFnNThDeV9tU2NRZTFybENBSERKTlZnVHBPckNaN9IBZkFVX3lxTE1xNHBxVGNuWk5NUXI1LVhSdDNKdC1ZY01CV3R4NnVTMXhzNFR3bEFILVg5eHB6M1BJM0dXNDFlUjNsdFFVRlhqcml6d2Z0WGpYVkRFbVZMVjFFa3dEemkycUdfZ3AzQQ?oc=5",
-      "date": "Mon, 28 Dec 2026 07:21:03 GMT",
-      "description": "New ZR Agent Malware Lets Hackers Spy on Screens and Remotely Control Windows PCs CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Vodafone UK Data Breach Affects Fewer Than 25,000 Customers, Banking Details at Risk - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IQXNnbjdIWGNBQVdqNVJnemFwYlFaa04xa2ViUVY1RWdjWlAyVUF3bjM5NU9YTlFYVmZPRVdWRWU4cnowOFJ6aXoteWtIYXdPdlp4bDdwMktaYTFnbnI3ZW95TmXSAWpBVV95cUxPYmVhamp0U3JFTGdscXVUM0FLODE2LXNZbjRoU2YtanFEZzFYcS1Wb1pUU1VqSUEzbEhFWkFqZTUtb2RwaUlsNjBmbEl1N2NoNHZZMDJKSlNvTm56MU1VWGMyNzg5MTA5Z1NB?oc=5",
-      "date": "Mon, 28 Dec 2026 07:09:34 GMT",
-      "description": "Vodafone UK Data Breach Affects Fewer Than 25,000 Customers, Banking Details at Risk CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Vim Flaw Lets Hackers Execute Commands Just by Opening a Malicious Text File - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SZDlPVjByQS1fOEg4aS1MQlBjTkhadzZYV2RMT0psUk93bFAtcTQ2WFZOTEVtY0dkWEVWNHhlemQzTUtUQUhGSWZVVU82SGxfbjZqVlVaQUZuclVkWlhlanpkb2RsdF9W0gFuQVVfeXFMUHhwMFYzbDBuQ1RDSUcwWDRZTWdwY0pxZFNFak1rTFpQU2dVY1RhaTZrSUlZcTRDR05zT3lpa3hVclQtQnRCekVXalpoNkNmZDNyNUcyQnIzQXdxVWRXUnB1a3A3a08yajJ4c3gwVGc?oc=5",
-      "date": "Mon, 28 Dec 2026 07:09:05 GMT",
-      "description": "Vim Flaw Lets Hackers Execute Commands Just by Opening a Malicious Text File CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Major Data Breaches reported at Vodafone, Quest Diagnostics and Nexi - Cybersecurity Insiders",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkotWXVfdGt4X1ZNWkUxWFhhaE1sZEFnVVRGdUdBLU1YVmNiTV9VSzJDTFhkSVlIcU1RTVQ1aWIwSjBMeUxlWlVpZVJIM0xteklSc1RmSzBVQ09mTVNoZFU2Z3ZUYnVVWDFKbkhYOUxVQ2hBQUY5TmZ5b3ZLeDVIRmI1Y1Y1akRINEV6Vm52cjBKVmF1RXlLSFhOTjNJaFl6cXRRdXpjQUZSNFE?oc=5",
-      "date": "Mon, 28 Dec 2026 06:36:28 GMT",
-      "description": "Major Data Breaches reported at Vodafone, Quest Diagnostics and Nexi Cybersecurity Insiders",
-      "publisher": "Cybersecurity Insiders",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "From Axis Bank to SBI, several Indian banks face cyber-attack in December - Deccan Herald",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUkRoQ2pRT3JBb3o5QzBMS1BlZlBabUN4UmtKRzFMdEdZYnhXX3d4b2dqMkRqQlEzaXRaX2RhLVFHbEt0MUtURVJqMzd2eHphODZkYnp2cldEZUhXTzRNZ2JXQnlJdXVTQlI3bE9aa2RjVl9VVEEzUnVPN0Z4Nk5xZDhmNWMwRzlDbTVENnltRF9wS3FHdDlMWlZpUFU0N0VZMUhXV3RuQ1VYVzBabnVKNW1CRmRNOGszdGhQc3F1ZlpYZ2NoQ0lj?oc=5",
-      "date": "Mon, 28 Dec 2026 06:35:43 GMT",
-      "description": "From Axis Bank to SBI, several Indian banks face cyber-attack in December Deccan Herald",
-      "publisher": "Deccan Herald",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Axis Bank shares under pressure after cybersecurity incident disclosure; lender says ‘no impact on... - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQalNJWGpXUXJSb3hUWkM0U2ZBVHJGeXRuRWxvcXhldlpUTXV0RVdLd2ZDbVNTam1NUXY2R2ZCYVhWeXVwUkM0c3hBYkVuZU5wQjdYNjNzMEt2TU9qcUFUbTd6YzVNOFdOS1JQLXVfVmprNjBOUlAwT2Z5SndLcjZYRWRDdXl3MlIxbnZUQngyOGN2enZCUzJhY1hKcmlwQkVza0tkYTRQQk1vSFFWMnVTWmJIX3lDbVY1RlRGRTJSd1FadFl3UnB5bVh4dlZhZ210eTRzN0hRaG5HSmVQVUtOY0VhNmFUaHNWZGJOTEFxemdmOGlscGxhN2xGeUlUMF8taGVOcktyYXFsVDdJcEJyci1mS0xlbFFCNmpJS9IBogJBVV95cUxNTTZUVmozMnY1d2hkVmszcmZFeUZuN2dvSzBtb1VMQkVZbFFGNk55dEVIck5obHVGbmxEcHphNXQ3ekl5QmhLOGhKN0hYcXlDSXo1bHVjaHg3WnhsYS1aYVZsM2dxekFaakpoVGtBRDBLT1FPekN2YjRmcGRiS1NVU1FvcmpEcTZCbmFacHFJSTV0dnE4NUVEeGFXZzdrU1ZtcVhaQV9ud0RDSU54cHpmRHZFejRYYk5FbGZoem1zTVdGNF9XckhQVDFUSHdhT01oVUVrdktraWV0a0dxb09IT2MwaHk0UjcxTTVPNTh6RlJGVVVMZzItMmE4WWxKYTZYRlhlclpUejljQUp1THJndmRUUnNvLWtmNDlyX2YyOTF6Zw?oc=5",
-      "date": "Mon, 28 Dec 2026 06:30:56 GMT",
-      "description": "Axis Bank shares under pressure after cybersecurity incident disclosure; lender says ‘no impact on... Moneycontrol.com",
-      "publisher": "Moneycontrol.com",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Blackboard confirms security breach after global shutdown, expects to restore services soon - Neowin",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS2swN1JzaG10RHpDOXVzc0JRU053VExPTzdkb09wQjRHS3lJdE1WTmR6ZS1EOUQ4WUNlNDZmM0RDdVhGUW9tMmlpZEhIYVU0UnlCaDNKUmpHQTFDVTVBWmFhbC1xZnUtX0NGcjg3QUFBT3FIWFFzc1E2b05GVDJkeldhOW9Nd2drT2lxZFFYdFVwcXk4WHNONUhFTGkyZjAtcHBrSkd6RG16VHBabFNwbHEwUlUyVFB2dDVn?oc=5",
-      "date": "Mon, 28 Dec 2026 06:14:01 GMT",
-      "description": "Blackboard confirms security breach after global shutdown, expects to restore services soon Neowin",
-      "publisher": "Neowin",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Cyberattacks at Indian banks: What happened at Axis Bank, Kotak and 6 others in 14 days? - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQkR6QmxjYmZhTjZra1dwSHloOVE3MTY2aXp6VjQtQzdPSkdLeEtiWmQ2YnF6eERlcS1DR0o1U2UwZjZVWFJrVU5PMlJsclZVTEZ2TXQ2T2hpOWRNbU8zNUNWUG8ycXNVTkxfMXlUSmJPSUlrRU9MWDlqUGVtZ0J5WGdJZUdTdUtkTEZKZHl5aHB5RzA1ODE4cHZuTE0wbXh6ODNXZE42dm9mVGVLczNrakJpNWt0S016RHY2dThnakQyMnlJd3VNSFREVktxYUhDT3l2bXdGcjFsU2ZNSmFYZFBRLWlvQlJwY2xF0gHwAUFVX3lxTE9Zd2UzYVhvVkNKcmYzN2Z3elk2WWpQbTdJQWkwTTJBRDg1T2ZLdVA5TUMzWW9zZW9fbXdpaTNJZE1tSEx3VktUM2JEMzlGdDdUNUVyX3lOS0NBTEZ2ZzFVaXhJaWZsTXlkSmlFWkVSckJmbWZHXzdtazlHMWwydG1WSm55NnNmMW9qUUpmSmN4S1hEVEo1aUtVd1Atdl9Ob28tb2hWZ0VLdXpkblYwSU1VNHNXUnFjazBJWEdSMWJULVJrVzFiSS1NQ3ZzQ3BWcXhrOGhaOXlXdzFqNzd6TGVlRlE4S25jRFd4YThvSlhKVw?oc=5",
-      "date": "Mon, 28 Dec 2026 06:03:14 GMT",
-      "description": "Cyberattacks at Indian banks: What happened at Axis Bank, Kotak and 6 others in 14 days? Moneycontrol.com",
-      "publisher": "Moneycontrol.com",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Axis Bank latest to report cyber incident as attacks on financial institutions mount - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZWdiLTZ2d0pRMUgzYmg5TVB4aExqekdiQ0VBRUtVV0N2X3dSN0FQTGxpVlJrM05tXzhtblVPRFk4WExPeFp4eE9VMzBNRF9BNGpTdjBVWWt2RVdyR0N3UUJFZ1UzQmpuRHZHU0hKZy1RRnRNaEx4WjZXTmNtQ3FtNHo4ZmVfTlN0NUpYTGtEYUFaeEZTR3pleDZFMmMxWHE4LWNYZjlWU3k4aW1SaXc5QmJsQlRqM2ZjMzZkR3RpWWRPUUc1Z2tpRTJaUmlGTWlyNVJhWXhFaW5qY1k5U0s2MGRDVmUwYTlRTkNrVjFzNjU0T2JmQ3lkTHJUMy01U1Zp0gGGAkFVX3lxTE9LQktrVDQ0X2ZPRTUwUHM3aDhXNmFiTXVpS2xGWjVHNWlLdTc5T01XNEdZaFZ6WV9vR0FQdi15M1ItODVNTXpLSkc2REpwTXFpbWFaczVCRG9iVF9lalV1cGlvUXBDUjFSeDlVTm5qcEg3NXVLVWNUOWRWVy1PVk1HZnA2bEZJbmJLeE80S3Z5eTJMRHJ1TGRGa3ctWTZSRmZmUnBzZE1MM2FzY1RzbmVLYXVWZ0FieFdlRnRtcThFVDAyaHNTZmg1WmpXWC1RWElwMHNIenlKVHVucFNKeEZKV3k0UEpNVlNtTG1vQUtqTUwyZlZmc0V4ZXNTTVMtT2Q1cTBTSmc?oc=5",
-      "date": "Mon, 28 Dec 2026 05:59:43 GMT",
-      "description": "Axis Bank latest to report cyber incident as attacks on financial institutions mount The Economic Times",
-      "publisher": "The Economic Times",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Axis Bank cyber attack: 9 Indian lenders report breaches in 2 weeks. Are your money and data safe? - Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONFk5b3RVVHduT25WZFJSRlh4cDhCWnlURXVOOGdsVVB1U0ZIT1YwbDVYSmo0V1dFZFhXYlVwNkFYOWVSdU5va2JnMUozUlB4RG91U2dvMEhDY2xSeWg1RVhhYXBBX0NMSmc1RGpuTjc2NG9FbWZVS2g4cW9qTERmOVU1YmE0aHFaT20tS2ZETXBoSm94VlNhV0NJNXh2NmRzOF9fdVBzOHQ3M1VYNVJaYkpEQmxBVl9RQkZTQnIxT29qaG1QSEdqWkZEdkIxZ3REb2UyM3hPR2dDcGkxNlHSAeMBQVVfeXFMT1FUTHhqWUlHQ3M3MmE5MC16cEh6dnZIdlRNNE5VazBETG1nQ3c1Z2V1NDZ3cXBqdlRKTmRCSlJReTBObEl5SlhTLWEyblFfdXFadzhkd1JUaDc3MjJxb18wNFpHZzFOQXBjaGhObnJrUDE2czl0Ulp5ckVtNXk4RnpoZ0ZrZXBzZ0M4anV1WmI2MnloU3RzWTlza1lVV3Q0czdsMEt1eGRYazRKaHFpZzlnSGdnbGplTGJTZHRxQWtHSUxhYWlsZ0lNSlZYX2VlVDRiY1FEYnJjNnNpbmlhZHc2Vjg?oc=5",
-      "date": "Mon, 28 Dec 2026 05:59:10 GMT",
-      "description": "Axis Bank cyber attack: 9 Indian lenders report breaches in 2 weeks. Are your money and data safe? Firstpost",
-      "publisher": "Firstpost",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Samsung, Toss breaches expose cybersecurity risks of outsourcing - The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oNU1IM1I4ajdMWVBTem1rZERVQVVZYUVCZTY2dW9NT2dlYjdCX2JSa2I3dG5kNXcwYUttYmNYYld2T0JmVzlsd2RpT2pkdjI5bk52YS12MA?oc=5",
-      "date": "Mon, 28 Dec 2026 05:48:04 GMT",
-      "description": "Samsung, Toss breaches expose cybersecurity risks of outsourcing The Korea Herald",
-      "publisher": "The Korea Herald",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "date": "Mon, 28 Dec 2026 11:16:55 +0530",
-      "description": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 - SecurityWeek",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU5VVXhGMTJveENhZHZxeWQ1dXpNQkxaLWRoREMzakRoRlNtZkx1UmR4WnVhaFFyWTdxcUhUN3hsVjBYQk9LNnoybktUUU8yc1hFX0J3a3ZsLXZxb0xsSkpyTzk1eXB0aWRqdlppVmZzZEkyVnkyZmtRdlRqTTlSQmtFRkJiWC12amU4d0hxVkZnYWVTR1gxemJ3SUzSAaIBQVVfeXFMUHhLX3B2LVFKLVRWdmlTLW5IbVdJNkl6c3VqWmstRV9zXzVHRVhKTUxPUHpiNHpQSHN5TEJ6ZmlWRWZjXzRzRDJyTndYY0tneUJ3OWVxOUp5b2RMdDNNTlNlTTVHaUlDSWstWkRXMlU5V2RUbXBvbmNXb2UxWDZFMUZFMmItOUNTVFl3MkNGWlFMdjNhMHhnSXV0czhpajVZdDJn?oc=5",
-      "date": "Mon, 28 Dec 2026 05:41:08 GMT",
-      "description": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 SecurityWeek",
-      "publisher": "SecurityWeek",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Axis Bank Joins List Of Indian Lenders Reporting Cybersecurity Incidents And Suspicious Activity - Mashable India",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdWlMR2hvaGltaWdETkdCUS05Q3ZPU1FtWnZXUmdRMkhXR1ZjUnBVWEFFTlJEYmdmaUZPblJhRTNJdzNzQ1lsWTZjeTd1ZUlxTWltSDdnSnpENWsxRDB4MU10Slp5VGpnNEwzdVR3N1phSnM0TmNYVzFZSmtYb3JUZHROckt4Q1hwX0t3a054WnRIc0k4UVYyaWM5Y01DWl9zNUJpOVEzeUdDOWRmYmMtS1dHbERBb2tiQnpBQ2lXWFk0R0Yxb2tvNzIzVGk?oc=5",
-      "date": "Mon, 28 Dec 2026 05:41:00 GMT",
-      "description": "Axis Bank Joins List Of Indian Lenders Reporting Cybersecurity Incidents And Suspicious Activity Mashable India",
-      "publisher": "Mashable India",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Samsung Data Breach Exposes 1,600 Phone Numbers Through Vendor - BW People",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSFJiYnZud3EzM1o3S3l2U3BfVDVDM0toNzVPQVF5YVE1czgwZHBwSlQ4Q2UwTVJaNU5iYTF0UmNDVW93Yno3OG5iWWU4QWFsbHhfVUdCY2xNS2tfSmJlVllDdkh0cUVXNmVmY2JSYUlWekJ2Tko4S1c5YVk5N1k2STFXRWRoeGtXbmhRd0p0NnFYR21MX3hrY2RnLXNWTGU2MXY4?oc=5",
-      "date": "Mon, 28 Dec 2026 05:34:15 GMT",
-      "description": "Samsung Data Breach Exposes 1,600 Phone Numbers Through Vendor BW People",
-      "publisher": "BW People",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Google DeepMind rolls out new Gemini safeguards to prevent AI-powered cyber threats - Telangana Today",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUpyQXZTeVpYWWhERzdHSHhnZjI0ZWowNi0wTmtLQ0dfMXRQWHVNZVFHblBTUHJmSEFSd2lBR1B1VkhDRWwzQ29XenRQa3hLamFvM2tRU1BoQmw1eEI2RDI0MV9HRGFnWkFRXzdGTzNrdThBdktQdlB1aTdYcVA1ODJaUHhqREx6TXE4S05ITzZBeENtYS1XVUZ4RUNjNDVzQ2ctUXNFWVloMXVqTDFN?oc=5",
-      "date": "Mon, 28 Dec 2026 05:30:23 GMT",
-      "description": "Google DeepMind rolls out new Gemini safeguards to prevent AI-powered cyber threats Telangana Today",
-      "publisher": "Telangana Today",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Axis Bank shares decline after lender reports cyber security incident - Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbVFReXpJT2FIaUNoZlpwQ2hvbE1VN0t4N1gyd012MFFFZlpqdTlnVUZ1UHpLRHFjOGl1Qi1xVzczLWV3TkpKbVhFR05LMmI1QnFxZDJheDhsNTlRNVN4UTAxWjZSYnRKZkN3c0pvTFBnbUxyTEE4dUQ2bF9NcGRnUWM1bHFUY20xRU0xVklYejMtSEV0U2tvcUdQR2ZPQ180a09RRVEyZFhURFd0dllXM3B1Q2NzS0Z4Uno2X2E1RHZtbUtiUl85ekRDeE1BYXJFY1HSAdcBQVVfeXFMTWkwTVpZalBaUzI3TXVmRDlSY01JdV9aeEtnUzBLei12S2RpU2VBb2ZKZGR2alR4aC1MTllETi1FRlQyNUdMQjdmRTdMZVNjamdSdzZDYzNZcXFXZkpJSWwtLVVBeS1QWjJIcV9wTDF2OEJ2eTJhcW4xNFVHYm13MmJaeDRMTXRSaXBKTlVDd0pvc0RUc0xyc0JQV3hLMEh3S1BsMmFYYkFwcjVrR21acWt1aHNJOE1iUDFQWWFvZEFyVEoxOGJGc05idFMxNVgxZFNtSDZHTG8?oc=5",
-      "date": "Mon, 28 Dec 2026 05:23:34 GMT",
-      "description": "Axis Bank shares decline after lender reports cyber security incident Business Standard",
-      "publisher": "Business Standard",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Coinbase suffers estimated $85 million theft after attackers exploit platform bug - Escudo Digital",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVzlwNzZLZjl0Qi14a2s3b2RhMzgyMGd1dXlaZWhtM1BaUk4wTWRhYjZjTm9NNkltMll2R3lvVklqNjl2d1FvRzBmeE90czA5d196dUJVUDBscjFNSXRXMlY5WmczazRIaURBS0NoRG9VdG1TejVIZVNENjVCajJfeGJib1ZMVHFWbjRiRDRva0oycjFtM0NGS2NINU4xSmpScS1Ud3pJY1BlWkN6Z2RZQm5ZdThob0Y1bW93MlBFeDFKQTJh?oc=5",
-      "date": "Mon, 28 Dec 2026 05:05:01 GMT",
-      "description": "Coinbase suffers estimated $85 million theft after attackers exploit platform bug Escudo Digital",
-      "publisher": "Escudo Digital",
-      "sourceFeed": "Global Cyber News",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "date": "Mon, 28 Dec 2026 10:04:56 +0530",
-      "description": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "Hackers Deploy New Rust Malware to Spy on Windows Users and Control Their PCs - GBHackers News",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByenFrcHI4aXN0bGdrVEdOenI0di0wUTVLelhoMUxHX0FwVlEyT2FTbGVCNTMyUVlKaFQ5ZmR6NGxSSFhnRmRUclB6bVJtWC1MREdv0gFYQVVfeXFMUDlXSFBkRHRHWWdYLXBCTk1MRWpXekVSWDRUQVNyRTlEd3U4VmxBZ2pQQ2l6VFd3SUl5YkVCcktBSnhiLVo5aHdHVEp4bXQ1NXpUZXVOVDlxMA?oc=5",
-      "date": "Mon, 28 Dec 2026 04:29:25 GMT",
-      "description": "Hackers Deploy New Rust Malware to Spy on Windows Users and Control Their PCs GBHackers News",
-      "publisher": "GBHackers News",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Samsung data breach: How hackers exploited vendor to access 1,600 employee phone numbers and 145 names - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZHR3UEVGLVY4bHRBNXV1c2xrVHVicWpwZDAzbWJyNmpPYUFBMmdJdGVyWkVRMkJ1NExoNXgxWFVNSkhhbHMydlFVT1BYbVFFR1lJVGIySG05RUl0eEU3N2x4Y2loMW1LbFpHMXV1dUtROTBPSFdXM0UxSXN5cExiT093c3hzck9jbXd6aVBNckNUMkRXX3pEY0RxV0g4QndHWE1ZWHh6Y2dkSDVPQ2k1VDdETTV3aFZYQW8zRXlYcWw1OTgtSi0xRVR3TzZYaUY1MjROV1UyMXg2SkQ4cm1pdlFEbjV2YTJQQThNRWhnZUlCdkVlREHSAfsBQVVfeXFMT21uVkhOZ3F0bnQtNlR0OEZJWjhVTUZXeXVhNkI2bklTTE9RUUFzUVBraFp0aFlyMmhEUThNUTh2aEJwT1lQNTFraVpqemtxTDZEV2F3VFhITjU4NjVENFhBTFVfTUhXVlc3QUdnTDQwYndhZ1JpalJIZ1hWZXRoSlVsV09yY2Ita01UUzI0NGhnN2w5QkdFclRBSmppS25XR3JRZE5RN2xHV0RnVTZuZHJNeVFKVTJGalI5TkJJNHN5c3VZbFFiYXBnT1RWSWMxcTlDd1hFa1VpUFptbjU5MXpKMXNSUjlwWUpjbXkyeDhKeXl3Sm5qaThmRDQ?oc=5",
-      "date": "Mon, 28 Dec 2026 04:21:37 GMT",
-      "description": "Samsung data breach: How hackers exploited vendor to access 1,600 employee phone numbers and 145 names Livemint",
-      "publisher": "Livemint",
-      "sourceFeed": "Global Cyber News",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "date": "Mon, 28 Dec 2026 09:46:20 +0530",
-      "description": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Cybersecurity concerns mount for Indian banks; Axis Bank latest to report incident, services unaffected - The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSDI4SmFxSzh3eHBpZGJsSkJ2Nlp0MUtvWEdZRlpTWnNNX1BDdEZYQ0hkcE9RLVVkdVd4YkF6TXpOamJfQjI2REZGUmptQzdDa0E4bWJFZGRWZU1VZFRQaTRnTUxSZDVmTXpSSU4xM2plajBVRWc1TWVRSmF0Rm5yUlJNd2I2SGtWNHBzQlJicXprNXJYN0J0dVJaZExyX2tTa2ZuZ1FiUHdwQkFFUnJuU1hWSk14bkxzQVU4Wl9ZQ1Y1VmlxbktfRtIBzgFBVV95cUxPUkE4aFVJNkNhdjJjNzBaY3FhWVBOcF9JemY3dVpnRF9NSjdRVU5XSVN0TjhHbExYLUdfLVc1ZjlhTDNwSEM3VmZ4YVNBODluam5Fc2RzTzY0dXZjVW5CeUQ4OVVtZHpLclZtdkNkU1pKMlM2U3dYamZ5ajhycHd4R1JTZFZWVUgwbjRKbW44MXlqdHNQN1pzZ2l4OU9NZ1IyYk8yZ0JLaGhrQWM2aFlwb2ZGcmZabXEwZ2N3T0d2ZG44dlZJR0RROW14OEc3Zw?oc=5",
-      "date": "Mon, 28 Dec 2026 04:04:00 GMT",
-      "description": "Cybersecurity concerns mount for Indian banks; Axis Bank latest to report incident, services unaffected The Statesman",
-      "publisher": "The Statesman",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Rogers Data Breach: 6 Days From Detection to Alerts - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYTNDYS1nTHNPejBrRlo2a1Q0bjk3UDFMQ2VtNUtmMUkyZ2w2bnRKM1dxbU1Fa2phSVpWME5rMGxQRFIzQ1lYMnNjWHZfcmpsaFROMEpJQTdrSHZyckozQkNwajFaXzdiek44MFV2RXhma215Um1uX1U3QmRnWEpja0d3VXFaNnVaQ0FNVHltRnRGM1ZkbkhHTEx0N1hUbjcxUkdmSUZheHE?oc=5",
-      "date": "Mon, 28 Dec 2026 03:58:53 GMT",
-      "description": "Rogers Data Breach: 6 Days From Detection to Alerts shattered.io",
-      "publisher": "shattered.io",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Samsung Electronics Security Breach: Hackers Infiltrate Vendor, Leak Employee Information - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTFV4YWlCZk95ckNjR1VUNkg1OHdhbFRna2VXQ09wR2JvN19SSEVtcmYxWUk5c0VnLUE5d2tFd0VQbm1IWHVGbkFLdDVhRzJSXzkzRUhmUWFoRnJEeVQ0T1NxRUlGMXJsYkJPc3ZqdDRtREoycTJ2VlNVWG51bUpicmFBVkRfd2NXZko1b3R3Zy1IeUpoMklWanJFTEZITzBweHdnVHBCUnRjSW1VQU9oQzY4cUlzUHpyQzlNSjd2M0VhLTJhZHBpXzI3d0PSAdQBQVVfeXFMUDBGdGhHVUFReXZJMkEtbkM4Y2lSN2J3Y3FjNGFWTEd3cmM3OUdZT0x2b185ck1MeVpSTGhYLWY4cHBGczBDdHNYNmtteTBjX1FNVXlkWnV2WEpFckx0d2dUc1pyWWxtVGdjLV8wVXlBYVBWTS1wODhIY243UTNnOUVQeFNWekloZWhUTTNXd3NtMGwwSVdZZ2NxNEV3Y2dkbUV6OWM4TzJNMENVbE9jaVZ0YWxGblQ5d2xnSF9Dd2YzblpwOW5MQ3E3VE95YXY2dk0teGY?oc=5",
-      "date": "Mon, 28 Dec 2026 03:57:19 GMT",
-      "description": "Samsung Electronics Security Breach: Hackers Infiltrate Vendor, Leak Employee Information NDTV Profit",
-      "publisher": "NDTV Profit",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "date": "Mon, 28 Dec 2026 09:19:24 +0530",
-      "description": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Singapore Data Breaches Involved AI-Powered Cyberattack Tools, Police Say - Tempo.co English",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcXIzTHVFUWczTWt0R2VhMm9ZRnMtb3pyMUs3OVBXZ0xxbVl0cDlqVzZqZ1FVc1N1Vlhna0RGdzRsUkU2UGlYOHRmakVPQmJwbHQ0YVBGTWlOREZwTWRmUGlPQjVBWWJpdW43Y1FxR2VkdjhfcDdUTGh1R085ckdGbk95N3hsLVZvcHBhcGdDSVdhcy1fS3lFQTlIaFNnOGdRTGVreWVKU3k?oc=5",
-      "date": "Mon, 28 Dec 2026 03:37:27 GMT",
-      "description": "Singapore Data Breaches Involved AI-Powered Cyberattack Tools, Police Say Tempo.co English",
-      "publisher": "Tempo.co English",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Scale of Bunnings cyber attack will take a long time to understand, expert warns - ABC News & Headlines – Australian Broadcasting Corporation",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeVpnNWZKOExtMnhEUm1VTDVIdndXckNmajNubk5vNTQ4ZzBCNzNQRmhhaWlxZnc1V3NteWRmZG1OeEZlOUVlRjJSbk5hSjN2Ti13T25Ea2NtZEk3LTZDOW1zRmNTR2ZONXFMNXl0LVV6TkctRkNyVjBvNEFWLWFRei1HMlVGbFVOVlB3Q2lKWWFkYXo1cmFDSE5kcjRRNHp3YUJuVC1ldzU?oc=5",
-      "date": "Mon, 28 Dec 2026 03:27:09 GMT",
-      "description": "Scale of Bunnings cyber attack will take a long time to understand, expert warns ABC News & Headlines – Australian Broadcasting Corporation",
-      "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Axis Bank detects cybersecurity incident, says operations and payments unaffected - Mathrubhumi English",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSURjbzhlRW5xMmJrc2NtSlY4UWxzQ2gzbDFLbVpwY1BTanpPQ3VtV2ZXY2ZMUVVYNWtXbDJwekJKZDRVeWxXeFZwYUlaemU0WFdzTGpCR2ljZlVBT2NuOWJ5SjRRUTJEZEd5bUFoRHl4N1h6ZTVfcWlDZ0RBTGdOeU04UmxjazhsMXFhX2hLUHRHU1ZaYXN4Y3JrLTlLQUdpRk9xMHFnOHozZFhTNmpZMzNOX2dNM1RyazFTY2plQVFxZTg1bTFxaXBnWDZfeEVW0gHWAUFVX3lxTE5yNGlsZHJvakgtYVFaajR1Q3NWN0RWOUYwY0VvMWg3RGdDdWEyZjk1LXZuNGtNRDNWSHBIVEF3eExoelJJUFNSOEdOU1p1azJjSGN5VXlUby1zYXlCSnFwNHhzTGJDcC1ReHVtb0FHaDZTWWR2VV9CLUFkVFJlUHVKYXo2MnoxcVB4VzdCUG55T3h2blV5d2o4UlU1TFhGX3luOVJsRGs3X2toQmlZVjkyWVV0QjFkcEx3R1VpWTRxM2YtbTQya21WLUlfWVBlWTFVRklSSWc?oc=5",
-      "date": "Mon, 28 Dec 2026 03:18:42 GMT",
-      "description": "Axis Bank detects cybersecurity incident, says operations and payments unaffected Mathrubhumi English",
-      "publisher": "Mathrubhumi English",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Axis Bank reports cyber incident as wave of attacks puts Indian banks on alert - Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUDBSeWg5YS1mcW1VQjEwTTRuYTFBZm13Tk1sREJwbUJUWEVSN3hYMmhPa19HSE4zSDVESmlGZmY5ekp2ZEtiTVdFd1NqaW1CeFJnbHZZUWUxcEVBeE44V3dpbENKQW1VTXFxYmlUeWJoUWdsU2NwZy1NZDZWTHRSNnc3LWpYQkEtLWR5SWdGZEQyNG1RRWhIQk9lb3BWcU9td3NpT3p3a9IBrAFBVV95cUxQRXBJdHliVW1ZYjJiby1UYUx5LUw1Z3Y4WnBoLWJaNG55bkRLWncwWTRWbzFueG8xX2VuU3preXVxNGJlQ3VPZkJKSG93ZHN6RDU3bndVNDJoc19XNDZFSFAtcmVMSEhoVTFPU0dpZjAzVWh0YTdpNk8tVkpsTXpsOUdBaExpU2xmdmwwNEJDdTZQakhkR3ZhdEZZMGU3d2NzOURUTTktX1hORXZ2?oc=5",
-      "date": "Mon, 28 Dec 2026 03:13:07 GMT",
-      "description": "Axis Bank reports cyber incident as wave of attacks puts Indian banks on alert Firstpost",
-      "publisher": "Firstpost",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "date": "Mon, 28 Dec 2026 08:34:29 +0530",
-      "description": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Taiwan's Winbond Electronics Hit by Hackers; Some Systems Accessed Without Authorization, Data Breach Still Under Investigation - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OQm9tUjJLTTZGbFRUTW1wZmlONHUwZEpSTlByaENtQWZpeUY5V2wwdk5ZQzVub1pQS3hpd094ZXEwSmpUMEJlQVBjd2g0ZlkteV9iYVl0LUpzXzdXYWpHbUE1UWhxbTdIbjkwSnJNWTlwekRnc1E?oc=5",
-      "date": "Mon, 28 Dec 2026 02:55:00 GMT",
-      "description": "Taiwan's Winbond Electronics Hit by Hackers; Some Systems Accessed Without Authorization, Data Breach Still Under Investigation BigGo Finance",
-      "publisher": "BigGo Finance",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Samsung Electronics Data Breach: Vendor Hack, 0 Names - shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGN1N3VvdHEtR3IwcW1PeHRsV2pydlJ4dHZ4eWhucExlbXRGUWRwWTBLOEgyOFhNMERVQnRYREdYQ1J5a0xGbE5Gb3JHWDdlNUlkRFFkc3MzeFNsWHdVWHRPRWNuZXFfcGRVUUNCdzVqWndhV296LTJKVVVHa2d6VWpOV1FPLWVLcHBnaUY2aWQtNFc5SDdBY2hfMzVKSXhyd0ZJUks2RWZENTRN?oc=5",
-      "date": "Mon, 28 Dec 2026 02:28:53 GMT",
-      "description": "Samsung Electronics Data Breach: Vendor Hack, 0 Names shattered.io",
-      "publisher": "shattered.io",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CM01HMXUzSEZjVWM2SlJMMXkzVUFlMnhqenBzU1VtYXdoOTBVbTU1RGpRUkVTZ1U3cWt1cV9UV0VsV1JLTmVJdHVwOHhyclVxUVNGaTA4UjVNcjd4NWZMRGZMaE9iWkZfckpyZGtYNUPSAXZBVV95cUxNUWtzRGFjWk44aVU0ZWtwMUVZN1k5MWNiWmx6OC12TzF6UlItZndWbm9RemhmVHVJZ0JZMWU1bDhkZXRWSzYycWFyNnJ2MUNUZFdjNHRkd0VaQ3ZjNVFaSWFPMkV0VGNKYXdPSWZudjRvVVI4SzJn?oc=5",
-      "date": "Mon, 28 Dec 2026 02:14:03 GMT",
-      "description": "Axis Bank Confirms Cybersecurity Incident, Says Digital Banking and Payments Unaffected CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
     }
