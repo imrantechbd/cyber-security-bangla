@@ -1,25 +1,322 @@
 {
   "academy": "IMRAN CYBER ACADEMY",
-  "updated": "2026-12-30T01:51:12.185884+00:00",
+  "updated": "2026-12-30T09:14:06.049517+00:00",
   "total": 60,
   "news": [
     {
-      "title": "About 494,000 Singapore Pools users’ data compromised in cybersecurity incident - CNA",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONzRxeEtVMXhPdjh0Ukt4MU05dDVkcjJFYVh1empOYWZpY19mNHdrc2t6bE9Xd1pwTF9GR1FFckw3dXBTWUFObFVmZF9xZzJaQV9FUDZ2QVc4NVVUN01BSVEwMktNcklDVFZKd1VpeVNiR2FBeTBCRkVOTV9JR1FNX3BHSElGOGpYcEdpd3NXbFFYbjQ?oc=5",
-      "date": "Wed, 30 Dec 2026 01:17:20 GMT",
-      "description": "About 494,000 Singapore Pools users’ data compromised in cybersecurity incident CNA",
-      "publisher": "CNA",
+      "title": "Cyber Magazine’s Best People Top 10s of 2026 - Cyber Magazine",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUVFvVHdCc2NZNVFtZDhnb1lySU1YUDRjdWUxLXliMlRWTTRBLVdHWDJ5bnF2Q1pzWHIzaE5UZG5xSVhxWjVYamZGazZHbG9oc2t0QWNwMnl0YWc0VnNKVDVtSDE1b3laZG1GOG1EQVNQMUtGUW1kVEN3a1VyOENmTQ?oc=5",
+      "date": "Wed, 30 Dec 2026 09:00:00 GMT",
+      "description": "Cyber Magazine’s Best People Top 10s of 2026 Cyber Magazine",
+      "publisher": "Cyber Magazine",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
-      "title": "‼️ New Critical Linux Kernel Vulnerability Allows Attackers To Bypass IPv6 Firewalls - LinkedIn",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5",
-      "date": "Wed, 30 Dec 2026 01:17:17 GMT",
-      "description": "‼️ New Critical Linux Kernel Vulnerability Allows Attackers To Bypass IPv6 Firewalls LinkedIn",
-      "publisher": "LinkedIn",
+      "title": "Blackboard Breach: LMS Down 54 Hours, 7 Customers Hit - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbFlZSk0tS2o3M3RVcXlzMGdpMDBSTVlBOVF1Nkt4ak1maFRnUjFyY0RjM1B4TmRvNW5LRFhJN3pkVWxDcnFQaVlQQ0t6R3RJZUgwdklqTVJUOURVbzNSZkFzalRpNDBmeUVlMExJSlNtWjd0NVgtNi1TRjZ5UUF3TEtBemRKMEpjdjNIdXlHcFU?oc=5",
+      "date": "Wed, 30 Dec 2026 08:51:02 GMT",
+      "description": "Blackboard Breach: LMS Down 54 Hours, 7 Customers Hit shattered.io",
+      "publisher": "shattered.io",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Up to 4,000 profiles may have been exposed after data breach at NTUC Health, Singapore News - AsiaOne.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXhIMmlFRTE2V2hKMnJpemg1Mk5NdjFRRjB0TGgxaVpVUlpINFJRSGliZEx4M3J1MHBUWDlwQTJ0YzJOSFdzS2x4Ykk2Q08tZmtEN01Na3pVRElkalFfTW9oNEF6ekxfUFBGRUlqNUlNekNDWWtjbXlUaWxVOFpkd0RYWjZIcFkyek9jLWNkRzhoR3ZK?oc=5",
+      "date": "Wed, 30 Dec 2026 08:39:00 GMT",
+      "description": "Up to 4,000 profiles may have been exposed after data breach at NTUC Health, Singapore News AsiaOne.com",
+      "publisher": "AsiaOne.com",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Ackman Sounds Cyber Alarm After Google Gemini Breach; CrowdStrike, Palo Alto, Okta Shares Climb - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wQ0tlSnBoMkNQWDFtS0dtdEJuX0MwbUFOdU11cElsMldQeG9jV1hQODhjV2Z6YmhtaXltQnNNRVQ4LWNqTGdQNkVUU2F3VV9rSFk0ZEc5Q2JHY0FFOFZWUzJOYTdrcHk1RG4za0tjeHZKZHB6UkE?oc=5",
+      "date": "Wed, 30 Dec 2026 08:35:00 GMT",
+      "description": "Ackman Sounds Cyber Alarm After Google Gemini Breach; CrowdStrike, Palo Alto, Okta Shares Climb BigGo Finance",
+      "publisher": "BigGo Finance",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Jio Payments Bank Confirms Cyber Incident After Reports of ₹3.63 Crore Stolen in 17 Minutes - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XcDFDY0hvTGFpalhLRHZYVVI1LTRiTEkzOVRic0NWR29CajZLU3d3VlVTWGx5Q0hNNG50dnpZZ0FYRkplM2phRXgyLUJ1T1l0Nmx2dXR6dS1aZ0VRSEhOZ25Jb2NYcmUxM2VzOF9hc3fSAXZBVV95cUxPMF9lUWxZS3RHbWhIczdEbHVPaFRmZEh5YVROV0tOOHdVTFNIRy0zbldsb3pja1RfeHk2VlR3NG5IcXpkakhTVDRfbFYwRXJzSnlQOUxLQ2xrOGxuRXp2a2dVb2V3ZFZNcEJEYkNHSzZYZFNYcU9R?oc=5",
+      "date": "Wed, 30 Dec 2026 08:21:56 GMT",
+      "description": "Jio Payments Bank Confirms Cyber Incident After Reports of ₹3.63 Crore Stolen in 17 Minutes CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "date": "Wed, 30 Dec 2026 03:14:11 -0500",
+      "description": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "AI-assisted cyberattacks push Wyoming to declare a state of emergency - Pasquale Pillitteri",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzZjd3c1NWtMdmdQTTl0MVEwd3R3enNYM3FxTjl1TkxCY05LWGRUa3RSbDBvMUZiTTFlMjV0UW5MRHhBb0tFZjFfNEVVT2Nxek1CSVdEa0VyeGpweXduRjYwQUFjYWJaRWMzT3A1ZjAxT0E2dXFOR1ZxelNaRzNsWWRyNU5rZnNLYmZVbzM3OA?oc=5",
+      "date": "Wed, 30 Dec 2026 08:04:39 GMT",
+      "description": "AI-assisted cyberattacks push Wyoming to declare a state of emergency Pasquale Pillitteri",
+      "publisher": "Pasquale Pillitteri",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "MODA launches lookup tool after MyData breach - Taipei Times",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45ZVNEejNJUkpzUU1VLUFFTkc5MHhRamlYaFF2LUhNUGp6UEZzWDJhdDgtbjVDa2ljNjJhTnJCVUVTNUtZM29nc2VDcUYxN2hTS0hRT0xxektXYnYwMkd6dHF1am9wMUM4MDU0WG11enFiSGd0V19sSA?oc=5",
+      "date": "Wed, 30 Dec 2026 08:03:05 GMT",
+      "description": "MODA launches lookup tool after MyData breach Taipei Times",
+      "publisher": "Taipei Times",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "“Hong Kong’s First Five-Year Plan” Seminar Series – Hong Kong International Data Privacy Academy x HKCERT Seminar on “Best Practices for Personal Data Collection and Retention, and Data Breach Prevention and Response” - HKCERT",
+      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQZk1hbE1ZeUdCV3FWcXJRQjJEUV8tSVlxUDZrdnMyNUVZdzZvQ0pnczNHQzhibzB3WWI1aGswemRsLWo2Z1BVOV9iWklIUlZuS3o1ZUhMdnBHTjItLVFIVmpRd3piRWtFZUYzNjVfeVAtUnNoSW9QQ0lhejktSnZRUm9oUEloZWFyTVVFUTAyTThaYXpHeXJhVHpBb1A2TjdJRUhqaHlURU1aUUVudDJiZGkwMFljcjJqUS1TbmZDRVdqekN5QzJjaGl5Z1VtdGRLMmlQVlJDY2VhUndHdWZmVnZ4NTNQR2dvSnZtSUwtd0VDcEppcTluRV9pSjdIQk5ZY0xhUGFDWjVLeUxDOXFXb2xXaDk3enh6UEdFeDB2RFFuUWpKTnFtaWNhOEFFZnpJeF9hU0ZvUkowSTZiV3cxNzk5Rk1ESmpRNzRYdDNkclE3Z1lIVkNPejBoVQ?oc=5",
+      "date": "Wed, 30 Dec 2026 08:00:59 GMT",
+      "description": "“Hong Kong’s First Five-Year Plan” Seminar Series – Hong Kong International Data Privacy Academy x HKCERT Seminar on “Best Practices for Personal Data Collection and Retention, and Data Breach Prevention and Response” HKCERT",
+      "publisher": "HKCERT",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "date": "Wed, 30 Dec 2026 13:27:59 +0530",
+      "description": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "security"
+    },
+    {
+      "title": "NTUC Health hit by cybersecurity incident, 4,000 profiles potentially exposed - The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHNUNXpyX1UzN2xyTTk1VEpsekoya3pQQW9jRVRuN040Q2EycnhWVVlHamhNTHJZUnZaRUFYTzJoeVo1cVJwNGpQVDhyMm0zTy1YM1JjMGZxcnk1dWRTOEhkZEowVjNzazVXRmMzRGlLMlptVEdUVXRFODZyMHRVZlJSUGNoLW51MFZWU2gtZ2FQSXVnVlFjdXVsM0dod19XMDZSOV9qSDNrMVF3YXlYXzJZRVE?oc=5",
+      "date": "Wed, 30 Dec 2026 07:42:00 GMT",
+      "description": "NTUC Health hit by cybersecurity incident, 4,000 profiles potentially exposed The Straits Times",
+      "publisher": "The Straits Times",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "As cyberattacks go up, RBI issues 'urgent call' to banks on AI threats; announces new rules to protect cu - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQVRWeFJlejZ4dnRXSk45aTRYSTVyanRZRjI2QzhtX1VJRmg1MGVEVGVsT29ub1hhMTEyN181dWk5SFJmLUlGNnNQb1hzQWZwc0FNa01CYnJFdUM5TXpWT3RlLXBXUzBYTzNJZDJDcUpQcjZHYTR3RVAyN2ZjNzZrY2JOSzlaWXpJaFFXX2JVUnJybTFiNHEwT2V6bnVvQjY1WnRxU21VV29wdDBIZExULVpGTjR3Q1E4Zl9ybDJqVHNyM1pKLW0xWjJjOENUYXAwWUdxNTM1a3BVVHJIS1FUNi1nNWd3WXdCNUEwbldZX1VmNGF1UmVpT1FpMTJzbHJDbzlJejBnR2MwWGNWYXowYno4Umdzb0hJR09F0gGgAkFVX3lxTE51cV9DUE50MjluN2kzY1Y1UmoyME8tanJONHM1X1czMGYwVjVpTGpzakpfZEVrTDFHalVMeGJaeGtUeVFMNDBUMEx5d3hNRWFJaDdhXzRQTDNmdVo5enY3YU9fQ1hjejc3SDVYSUpSTFpvb3hhNzl1QVljQmdpRDlvT3N6bkhLTzlIblZkejd0SWNxOXVPZFVfZzM3YldObklrbnh4VGJldGp0VkdhdFRSY2NGaWZuY1VVdjRJeDU2dFdva1VISFkwNHZ4aEZGVlptYUJFRXZqeXcwTDRUVHcxNzR5dy1JcnVLTjlydDdlNFdLVmdweGd1Z3NuS0FQMmtlaWNHME9TVk11dGtKNDVScU5ieVNFZmtMWTFPV0YxdQ?oc=5",
+      "date": "Wed, 30 Dec 2026 07:42:00 GMT",
+      "description": "As cyberattacks go up, RBI issues 'urgent call' to banks on AI threats; announces new rules to protect cu The Times of India",
+      "publisher": "The Times of India",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People - SecurityWeek",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhPZFU3YWVCV3NkQklIdXVvQ2c2SnhwaTNBa2Y4QVdYMGdzRU9MakgtSDRJaTVXT3ZCd1RXM0dXQl9RMXh2MWxHekViYmx2amxoSTdlUXdTX01XLWJ5ZWVTclpoLUFYanFMVjdzR3ZoVWZBSnE5S0FQQXhJQW1GSmgzazJ4eW_SAYwBQVVfeXFMUGRhSFlSMFJZdE5vSnFYdVZlbk4teTVBZmxlc3Rha21NUk1EbW9INnVPdUw4RDdWR2pZcy1DVjFfaG9YMUJDblh1TGxHVEtwd1R3Z3o4bFoxejU1WGhZWUdkVklMc3VOXzBYR3ZLMUczb1hoYmxuVmRLZ0N3RDRqbDE3UkNteWpLXzVyT2s?oc=5",
+      "date": "Wed, 30 Dec 2026 07:23:20 GMT",
+      "description": "ezTaxReturn Data Breach Impacts 2.6 Million People SecurityWeek",
+      "publisher": "SecurityWeek",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "ARTEX AI Hacking Tool Lets Attackers Run Long-Term Cyberattacks Without Starting Over - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95RUtPaVRGdEI4SzFaZkJ2bVdYb0UtbkQ1aTJpbzFmRGFKMU9fQUdodmhpR2RRLTRuUXhOaldIOEI2NFd5M0FHRmM3bU1VbWVObmR4cVRqeUlSV1JMZXR6b2pB0gFnQVVfeXFMT0htclZkUnl4OV96OG9CVkpGLWhhNEUzWjVQOTJNbC1aa01Sc19XOVNlajFWM1lmUWRJQWxicHlQQWRqSU53YWxUWVBRWEFodDVyY1BKV0owWmc0aTNTNk1UMW43WFJNTQ?oc=5",
+      "date": "Wed, 30 Dec 2026 07:16:56 GMT",
+      "description": "ARTEX AI Hacking Tool Lets Attackers Run Long-Term Cyberattacks Without Starting Over CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach - CGTN",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdzk5MXJ0RkgzUmdrUzdaSkE3M0pWX2U4cHpUYVR1VlpxZWVGLUEtWUc0MElieVV3NGg3dGhzeC1DNmFkQnIwMEVQS0ZpOGUtX0JZUEJzS1ljQXdvckRIQURjTnVjMzRRZ1JEZmJtQ0huSDlIakw4Mi11TEs2eTJLc1VBYjRkNGExZTFVNVhoRjRwUTQzRDI3M1c5WU5hNDJsZ3ZNRklDQkkwd19PWTdna1otQ1NyNEtoaFp5TVg2ZzhibFk?oc=5",
+      "date": "Wed, 30 Dec 2026 07:13:17 GMT",
+      "description": "Google says hacker stole code of two Gemini AI models in data breach CGTN",
+      "publisher": "CGTN",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "The Most Dangerous Countries to be in during a Potential AI Cyber Attack - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVdxZGUwUlk5d3NRV2dxdkxYc2ozUVFRZ0JxQjNVZU9fQU5PdjdYekpHQ2VKdldvejRCZnlzNUtwbHplN2FNanB2NU0wMnFaNVFlbllmYUFUQjB6UDYyamZ1b1V3U25Obml0ZDhfZVRMajk4b0MzY2lzVjlweFk0VjJXTXFzU25ySUpIVUNCRDlHWmZwdG9qV3ZydUVOenFDcV9vRENRQU1VRHRoMUE0OFdB?oc=5",
+      "date": "Wed, 30 Dec 2026 07:07:29 GMT",
+      "description": "The Most Dangerous Countries to be in during a Potential AI Cyber Attack Cybersecurity Insiders",
+      "publisher": "Cybersecurity Insiders",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Queensland Health Data Accessed In Latest Breach - Silicon UK",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OdVRlNHI2R1BqLTBtVzhXRkRwX05yYXppUFliOG9UYXY3bVV6QlpOcS1GZ1BRQUZndkN5MmpBYjRaT0U5RnV0a24wVHNORmpNSVJTSnlBSnUyRVlEcVdRS1FQb0pYaDNNc3Z1dktkR3hEY2lBX093eg?oc=5",
+      "date": "Wed, 30 Dec 2026 07:05:49 GMT",
+      "description": "Queensland Health Data Accessed In Latest Breach Silicon UK",
+      "publisher": "Silicon UK",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Google Gemini reportedly becomes victim of Christmas 2026 Cyberattack - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0hQMUN3eW1wMWNZZzZVTFlIRnctR2lRUnVWb2lpbG1MNEhVeEhzRW1KRDB3S3pDUUU2N01IZnBQclk3MUxzR3BXOFVveEhnUWdiMnJwMXN6SGU3SFRpNzYtd2g1QWlCLXN2eEVMT1A1YURfcS0ydzVQNjVJSXQ5djNaZ3Z6SWtzTkhVMVVBQXJtNFdSTVF3WnhuWFFfU05MUVEwaWRWSHhYelZ0WWc?oc=5",
+      "date": "Wed, 30 Dec 2026 07:02:43 GMT",
+      "description": "Google Gemini reportedly becomes victim of Christmas 2026 Cyberattack Cybersecurity Insiders",
+      "publisher": "Cybersecurity Insiders",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Citrix Endpoint Management Breach: CVE-2026-90436 - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORWtxdjZQUTNVYjN6RGxZVGRYaHQwMlNJVURZbWNkYzlMeUJJZ2Z1cTBKV05pSWVPUFFHdVBuamVGdndsaFJvNnFwUzlUZG4zZ25UOEZWdlhTRkJKYlRoUE5HUGktaTJjZjJ1ZW9kSXlMeWc5RW81akpVeW43NUEtb3lJakRCaWVIUGkzRzZMTUhSdVo5akRNWUh4aw?oc=5",
+      "date": "Wed, 30 Dec 2026 06:40:47 GMT",
+      "description": "Citrix Endpoint Management Breach: CVE-2026-90436 shattered.io",
+      "publisher": "shattered.io",
+      "sourceFeed": "Global Cyber News",
+      "category": "vulnerability"
+    },
+    {
+      "title": "Singapore Raises Cyber Alert After Data Breaches Hit Banks and Airport: 7 outlets compared - NewsCord",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOb2ZFOEhNMW9lZUFQWnlFSmxYR0RWbzhhM1hleGxCWnlCVUJ0Y19kMzk5dUV4Q0xZcE40eHROWFotdE1qSXdwb1ZsbUhMVzk3aTI1UGM5dkd5VE1VZ3FIMUU1ZzhMNi1FSmQ5MXIzUHkxQW1QUGwySGxraDV1WThEUmlETFgyUDYxZXFYMDVPODVodktUejFGTEUxUE42QnZRN0h5ekF4Znk4eDBXelpuRnEtekZNLXNKNXpETHRpSjNTOTMtZXJ0d2VYUWJIMzZfSmRWMFkxNXJKZjNp?oc=5",
+      "date": "Wed, 30 Dec 2026 06:23:46 GMT",
+      "description": "Singapore Raises Cyber Alert After Data Breaches Hit Banks and Airport: 7 outlets compared NewsCord",
+      "publisher": "NewsCord",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "OpenSSH 10.7 Released With Remote Client Vulnerability Fix and Post-Quantum Cryptography - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kMDFueTZYVi1hdTlBSFNsc2hER0JmQ0x2MnhpMW81UTRsSTZfWEZIRzFTQS1DaExnN3VDNkwzOVI4Mnp5Q3VVaDZZMVd0QUFGTFdDemFOcER1MmhmZzNXZUVn0gFnQVVfeXFMUE5MUkZSZThKekZLTk1odnZ2V3F1Q1JwWV9BZG00TDFMUWJxVUNzRm9aVWQxQmJMVVJVdmlOcG04d3ZjOVZORlB4THQtRElQM3NFNEpxQUsyYkZ6aTc4aGk4ajc5VlFERQ?oc=5",
+      "date": "Wed, 30 Dec 2026 06:21:56 GMT",
+      "description": "OpenSSH 10.7 Released With Remote Client Vulnerability Fix and Post-Quantum Cryptography CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
       "sourceFeed": "Google Cyber Security",
       "category": "vulnerability"
+    },
+    {
+      "title": "Hong Kong Health Department Investigates Matilda Hospital Data Breach: 5 outlets compared - NewsCord",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmtWSS1pME5LQVVrWmRTRklrTlQwZ3pNZmZvLTdMWkZ0UGRqdTZ6S3ZIMkNTV1BROUQ5NElGbG1GWGttOXdDLTFiVFNNRDZRZi0zaW94U0J3b3R6dXFsaXgxNjNGYUlldy1BUV82TWNIYXZKX3F6TUNDOS1zcjN2cmhqSDlUTUY2SkkyVk5ZaFRJVTdmV3JDaF90VVdiTEV5WFUwMjJobHFYMno1TlcydjBpLTBjSGF4d0dCcE9pc2NqUFRYdzEtVjdPQ1FaUjlTeXNrdVVyeDdqaFU?oc=5",
+      "date": "Wed, 30 Dec 2026 06:21:13 GMT",
+      "description": "Hong Kong Health Department Investigates Matilda Hospital Data Breach: 5 outlets compared NewsCord",
+      "publisher": "NewsCord",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Korea's immigration data breach: How to protect yourself - The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jQlVDNGtiNDNIaVRPalNuUndIMy1WbnlrdE5NVHV4dDlUQkpCMTh1aTBIVUlIVkN6c1NSbGxHeHlxTVhBWmpMMzZVNHAxU3Fma242eEZnUQ?oc=5",
+      "date": "Wed, 30 Dec 2026 06:06:09 GMT",
+      "description": "Korea's immigration data breach: How to protect yourself The Korea Herald",
+      "publisher": "The Korea Herald",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Nearly 459,000 Taiwanese households potentially affected by government data breach - Rti 中央廣播電臺",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vak9fOFFGNHpGbUNqeUNkVjUwNHp3YmtVR0dweUlZLUFZV1pNTVZ0SUtDZzV3NGtrU1p6RFhmaHJEZnZzTmVSc0lFVjY1Yy1yakxrWi1HbEEzc2VS?oc=5",
+      "date": "Wed, 30 Dec 2026 05:55:05 GMT",
+      "description": "Nearly 459,000 Taiwanese households potentially affected by government data breach Rti 中央廣播電臺",
+      "publisher": "Rti 中央廣播電臺",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
+      "date": "Wed, 30 Dec 2026 05:51:49 GMT",
+      "description": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "date": "Wed, 30 Dec 2026 10:48:45 +0530",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "vulnerability"
+    },
+    {
+      "title": "Over 1 million athletes hit by new Datasport data breach - Escudo Digital",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXpwSGVEQkt6WjN6RDVrai1CVUpKUWJyV0x2Y3kzMDZYN1VqTFJSa1A5Nk9ETXRETkV4Sl9VdlBJXzR2VlE4TVBoX21hMnh3RXUwWkJJVGN6N3ljT01BM28xd3JzQjQzNmtVSTV0RkhPZDZxYy1kbUk1amtIVHNzUF9VX3FKYWQ5cmx1TGhZTE9sTWJ0M3NGdUszRUNod3phS0NCTXhNQ25IR1pU?oc=5",
+      "date": "Wed, 30 Dec 2026 05:10:01 GMT",
+      "description": "Over 1 million athletes hit by new Datasport data breach Escudo Digital",
+      "publisher": "Escudo Digital",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Japan takes Mynaportal offline after data breach exposes 300,000 citizens - TechGig",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUNlWVE1TVZUcGVXaHpRZmlFM0JhQjl2aHdDQm1rQzE5T2RiOVJlaWw5anFsM3F3WUhxeF9TRjZkQkE2ZEJ5djJJTkViTVd3Q1otM0h6UnktNGdHbGFlRlY4bThNcGdmejFGMGtCZUV5TVY3OURZMUJUVUVpTENoUUFGaTQwQ20xai1kM04tZk5WZFhWcktDNXFIMUV6LUFwRVhUdkdNYi1lMWU4SVRRZ29GR1pQMWdXM0lRZ0pn0gHDAUFVX3lxTFBDRkpMNHVHeEJ3NlFCY1lhZVJwNXk4bXliNDBDZy1BRk1EZ3ZDanF3QmlnbDBIU2J6VXBWTG4xSlZ2RjZGamVzejNPVkFSeUhyVlhqZm1GUEFNekhOT1ZIZklmYllHQ255NzIwbWRGbmlUb2V0RFlIWjNuUkZhX24taENiVV9mYnVMcVdhZGhUN1B3YlJ3REZUTGQ2WnpTRTZ0a2QtaWpnRXg1em95UFBlRm5PeThIcl8wM1lRbXNwb3FTRQ?oc=5",
+      "date": "Wed, 30 Dec 2026 04:56:47 GMT",
+      "description": "Japan takes Mynaportal offline after data breach exposes 300,000 citizens TechGig",
+      "publisher": "TechGig",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Endowus says vendor breach exposed client data, no sign of account access - ET CISO",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUkVaVkVQaFAzMlE1NzNuWExFbnJUSjRuWjNVQ0FRaU9NTEZTTnNoZzhFQVBlMXh4bGZvY0ZlOFVWOUN1TlN4bGlpbUZrcnUtWU03YUJjQVlaajFGNDJndFAwYWNsazJsX3BfWjd6a29HclRsQ05icmY1OWpvczloM015TE9aQjJHQ2lyRERtSmNDbjJIWjJzV2dORERjNTRCa3dCaGdDNDY5c3doajBuWUNmbXQwRWloT2tfMU9JT3huNS1UOW1LNXVscWlnLUlnc0VSMWFwTXJwWTTSAeABQVVfeXFMTVhBelVRR0hCZHNEWW5LbnFVVDgzamJwa0h6Y0xBZE1Id2JVX3ZzU21McGVJLTJMV2cyc2FLX2UtOVIzOUpDbVdEWVo2MGVZMkxnVkFtcy10cWNUQ3h2SVJnVU14Nks1cVQwX2tzLVBGOVY4bWh5STlpODFSQVpZbXU1Yi11ZXBodHZqV0NjczB5azhnbFBWOHhmeXFNNy1EVzBfUzNERUlfVEUzVHdVQVhEemlWV2d1U1AxdnFqTmltQlNPRlduWXBuQUFPN1VlX2pMemlObWtWejVyQ21uNE8?oc=5",
+      "date": "Wed, 30 Dec 2026 04:06:43 GMT",
+      "description": "Endowus says vendor breach exposed client data, no sign of account access ET CISO",
+      "publisher": "ET CISO",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5",
+      "date": "Wed, 30 Dec 2026 03:43:45 GMT",
+      "description": "Google says cutting-edge AI code stolen in Christmas hack BBC",
+      "publisher": "BBC",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Global Cybersecurity Industry Chain Panorama 2025: AI Restructures Offense-Defense Landscape, Key Beneficiaries & Market Growth Trends - eu.36kr.com",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5aXVtZmxkQkZFRFJjNUhmbDBLLUxKbVVUMzI2ZkJqSUVqZlNDOTNTdFlSdGU1bkNXQUkzR1o2eVQ1LUotYUNDN1BPZ2l2bURucEM4?oc=5",
+      "date": "Wed, 30 Dec 2026 03:33:55 GMT",
+      "description": "Global Cybersecurity Industry Chain Panorama 2025: AI Restructures Offense-Defense Landscape, Key Beneficiaries & Market Growth Trends eu.36kr.com",
+      "publisher": "eu.36kr.com",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "date": "Wed, 30 Dec 2026 08:08:42 +0530",
+      "description": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "security"
+    },
+    {
+      "title": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxZFFaTmtVQmE5OGJyYWUxSGw2YTdYbjB0aTktQWwybGNfTEh3VW83Ylp4Y3FJNTJrbUI1cDQwYjB3ZV9jUkpOZkFUdjZCYlEtLWFVUUhXWUVGYjdhc3JJbWVYMktXTUVIcWRFbU5Fc2XSAXZBVV95cUxOa1dsaUNqMHhNdUJhdUpTa0l4d3NlUjBObjQtR3JrTWhBZWJ3bkttQmpzNFpKMkwxUlhRazNLR21PdnNIYktjVE1hUnRGN1V0RHB0dzJLVnFNcjNGTW1CZjBKZUEta3FVV1RwRG5PTzMwRl9kUk5n?oc=5",
+      "date": "Wed, 30 Dec 2026 02:36:55 GMT",
+      "description": "26-Year-Old Linux glibc Flaw Lets Users Gain Root Access Without an Admin Password CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "5.3 million threats targeting S’pore’s financial sector blocked in 30 days: Cybersecurity firm - The Straits Times",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcXRweEdPdE93SFBENkdCTnVReERqZ0J5N2ZrVGRLVS0xbzdLZVhURnoxLTZyeTI5OTZDLVoxX29IcGktWUxtN2RuMktsTGxjNUk1UUhKNUd2RWhNX0hSQUREeVgwcWhPMmZhWWt1X1d4bUhaTTN5T3VCcy1RdUs0TldSd3NuUlY5bjYyb0NOTENfN041TjNwdmNwbTdIdUhLRnhIakptMnlSS05NZ0lTSUQyTVRMaEllUnBORjM5YU82aXdYbTRv?oc=5",
+      "date": "Wed, 30 Dec 2026 02:11:00 GMT",
+      "description": "5.3 million threats targeting S’pore’s financial sector blocked in 30 days: Cybersecurity firm The Straits Times",
+      "publisher": "The Straits Times",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1FaTV9BcWVBYmlFR3lmQ1BTUFRYVkNlNTQtNFpmb0p6WVl0MXBBN1FnMVMwendEenNxVUk3ckVwdlVnZ25SU0VyZGh6MGF3emFtS2Q4a09TblV5Um50WFdJSVNoVUVERGFOcEprRDc3TTNpUDRUMmE4NmpWaGxjLdIBhgFBVV95cUxNc0h1YWVhZmRHcHJ6WG5DUEJia3VRQVlvSXppVE9iNllPdXNBNUp1MXFkbmtsTDlEVEQyQkltVC1fWERja1JMQXFNVjltMGFpMXVJdVlZVlNWcGRrLVlHNFhzV2tsMzRBQ0F2Q1hxd3ltWklQNDNta2xEWWRzZUsxcVZ0ZGN0UQ?oc=5",
+      "date": "Wed, 30 Dec 2026 01:42:00 GMT",
+      "description": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits CNBC",
+      "publisher": "CNBC",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
     },
     {
       "title": "Officials still unsure what personal data was stolen from TN agency in cybersecurity breach - WSMV",
@@ -27,6 +324,15 @@
       "date": "Wed, 30 Dec 2026 00:54:00 GMT",
       "description": "Officials still unsure what personal data was stolen from TN agency in cybersecurity breach WSMV",
       "publisher": "WSMV",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Social Security Numbers at Risk? Minnesota Investigates Potential Data Breach - WDIO News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcnFib1I2RHdfWS1RMlBsVHJnbDljcDU3ZDhadElxQlVzcXhLOE90MWJYU0xjU3c4NGE3T0dBSmJLVUZiSV9wTS1RcG9vTVZha2xsRkN4MllPNFFuQjFIUHUwSWJwSkI3UnExSWpCbGRERWdpZ1dxMnZNNnp2V1FSVERqN0lmWTFuWEJlZ0FUQ0daS2tlbGp1eWRWbVdmd3VSc1NzeHZiRy1pTjFZRkRv?oc=5",
+      "date": "Wed, 30 Dec 2026 00:39:16 GMT",
+      "description": "Social Security Numbers at Risk? Minnesota Investigates Potential Data Breach WDIO News",
+      "publisher": "WDIO News",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
@@ -40,20 +346,11 @@
       "category": "security"
     },
     {
-      "title": "Social Security Numbers at Risk? Minnesota Investigates Potential Data Breach - WDIO News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcnFib1I2RHdfWS1RMlBsVHJnbDljcDU3ZDhadElxQlVzcXhLOE90MWJYU0xjU3c4NGE3T0dBSmJLVUZiSV9wTS1RcG9vTVZha2xsRkN4MllPNFFuQjFIUHUwSWJwSkI3UnExSWpCbGRERWdpZ1dxMnZNNnp2V1FSVERqN0lmWTFuWEJlZ0FUQ0daS2tlbGp1eWRWbVdmd3VSc1NzeHZiRy1pTjFZRkRv?oc=5",
-      "date": "Wed, 30 Dec 2026 00:01:56 GMT",
-      "description": "Social Security Numbers at Risk? Minnesota Investigates Potential Data Breach WDIO News",
-      "publisher": "WDIO News",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
-      "date": "Tue, 29 Dec 2026 23:50:53 GMT",
-      "description": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
+      "title": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack - TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNGZhMTducnNuWjI5a3l1ZkpJbUViaS1jWk82UjE5amJLeC1XVHg2X1pnMWVJYVo2MEtYaHFXbl9vNUFzWm5EMWRzT18zZzVuRi1mZG1YQ0xEajhad294aXpud3ZLUndMQXoxNHAwWnZTY1J4MV9qMlNLd1FULVdQb291LVVjTFJaVE83TF96dWg3Z21YTzRBVGZMMWgxRjhDUmpvWHVCdURBSUZJeU9PTVNqS1U1Q3JUNVcwY3JxaTMydkhXYk9GeHowX282LXpFMl9ZdUtSTVRTX3A0bkJKN251dw?oc=5",
+      "date": "Wed, 30 Dec 2026 00:35:56 GMT",
+      "description": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack TechRadar",
+      "publisher": "TechRadar",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
@@ -76,33 +373,6 @@
       "category": "security"
     },
     {
-      "title": "5.3 million cyberthreats targeting Singapore’s financial sector blocked in 30 days: Fortinet - The Business Times",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYzI3WjdSVXhJMEhCdk5mdFZMY3otWmx6TnAtNmlRVG1qUlkzaGJPSWlXZW53RThxRXY2STRrTjlzY3pabUQwV3c0a1JteG9FYnVVUzZQTTFVaF80WHJiZkgtejRHajNRb29GeWdZRWtuRzRlYTFoM0pieXVUXzJBXzNveWEtUmN3MWFnVnF5N2lMU3pONjVGMW1IZDRET1R5cWJaaE1HTmVXcDhXaHU5LXRpbzFLNEpwYmc1MUJFSS1rajJtOEVDQU9R?oc=5",
-      "date": "Tue, 29 Dec 2026 23:00:00 GMT",
-      "description": "5.3 million cyberthreats targeting Singapore’s financial sector blocked in 30 days: Fortinet The Business Times",
-      "publisher": "The Business Times",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Personal data compromised in recent cyberattacks on Wyoming’s state servers - Oil City News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnhqMEl0N3N2eTJiX2pKOGZINlJZR2diY3dvWVdJbHhmWHdoQV9vcUtnRnJSNDlhS2FrbzlxLUVGWU5vQTVBZDZQRHFNYmJrT3hwbEtuZVVrUzVSelBqamo3WFhTX2E0LWxQVHp0TF9QMXg4eUpOZnZ5alpRUEVIdGxIbDYtdnRsc1NuUXVjajNhY3JqcmNPRnJrZHVKRWxWY2lWeHYwaVVVY1l2MW1hcUZnZVNNRWZacmJHdk4zbnQ0UQ?oc=5",
-      "date": "Tue, 29 Dec 2026 22:45:00 GMT",
-      "description": "Personal data compromised in recent cyberattacks on Wyoming’s state servers Oil City News",
-      "publisher": "Oil City News",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "date": "Tue, 29 Dec 2026 22:13:28 GMT",
-      "description": "Google says hacker stole code of two Gemini AI models in data breach Reuters Google says attacker stole code of Gemini AI models in cyber breach CNBC Google confirms hackers stole Gemini 4 AI model code in breach BleepingComputer Google says hacker stole code of two widely available Gemini AI models in data breach New York Post",
-      "publisher": "Reuters",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Hackers Breach Google Testing Environment and Steal Gemini Code - Security Affairs",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcDdob3UtT3lTcGg5QnZhVDgzWHF1dFc3dUFWem9HcFlfb1RXRUxfMDBSNV91TENBN09SWFItd0hPaDByRjB3MWZIaE41WlFNLWVfZTEwRThSTTM0VlVGSlBuWFEzZDB2LXpOX2V3c3RVWVZfVTJ2a0lsX2JCTk9uZm9QNXpNaWV0bUhJSTViQ1MtbEVsNklCbU1laUhmLU9FdGlJcWtaUUV0QdIBrwFBVV95cUxNLWcwbENWbExOTURnWi1YUEVQTkJ0ekN5Uzd5QzVPaFBaTnBCNmdYTmc5Z3kwek1wY1JudF9raUlTX01VdjVHcjdualBDbndQVk9IZFp6RzA5ZTZZbFBjbWViQ0FkdkNHVjZTRHpkYTR1LXBsQzhnVlp1YW1XdkQxTllDeW5uME5fSndVRGgydmk4T3RlejVNVF82elZBY05CaW9rVnd2M2lXdTRfNDRz?oc=5",
       "date": "Tue, 29 Dec 2026 22:08:55 GMT",
@@ -112,13 +382,22 @@
       "category": "security"
     },
     {
-      "title": "The Breachies: The Worst, Weirdest and Most Impactful Data Breaches of the Year - Coachella Valley Independent",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOVlmOHk5NVRDd1BnUUdLN3ZlQ1BQbmhQSEZZSHg5dEdVdzVjbmNYcU4xZDh1RUJhanVFM0RLY2VHMF93Sy1wQW54Y0pRdng0VDIyZmxWRXNYemxMdDN2MU9vUjF6SFZnUXo5bFFYbkdJZ2V3Z2VkUmoyY25vdzJ0S2ZtWlJUT09VTFRTdXQ3Mk1JQmZ2cWdCZDlvTXFzeGpoWmlpQXViX0lsZWFfMjM3ZGxB?oc=5",
-      "date": "Tue, 29 Dec 2026 21:56:53 GMT",
-      "description": "The Breachies: The Worst, Weirdest and Most Impactful Data Breaches of the Year Coachella Valley Independent",
-      "publisher": "Coachella Valley Independent",
+      "title": "The new face of cyber intruders - Nextgov/FCW",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3BMRzd4R3lLaUNoVW5vM2M1azBzbGdHOW5LQnBLUVh1bjlpOU5uZEt2YXdEVGUzTG9qVlJYYXJNMDhTOHZxNTF0Vml2Ukc0NHVwQU94U3hQMWExNGFhQnBGSXZTM3NKWFdJdHhUMkhURFB3MjlrVmhmWS1mbmRhUTdRTWdtVGdwTFFFQmpQZ2ctekRON0ZqZWVFeldKVHp1QVFV?oc=5",
+      "date": "Tue, 29 Dec 2026 21:42:00 GMT",
+      "description": "The new face of cyber intruders Nextgov/FCW",
+      "publisher": "Nextgov/FCW",
       "sourceFeed": "Global Cyber News",
       "category": "security"
+    },
+    {
+      "title": "‼️ New Critical Linux Kernel Vulnerability Allows Attackers To Bypass IPv6 Firewalls - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJTRzdQRGdTaEN4OWlPc1ZFb3F6am85OXRmTDRCcThHVUZDLUNVTjdvajhiWHU1Unp5bnBqYVRwTEtkWTVqU2pQTlJXUHZ2WUR6dEo3Z0QxcGhxeGYwbkVmY3NOYkVsd3lvemFuWlZBLVNQZHdiYndNTFpjbmNNM1RQRDdSSEV1YWJQYw?oc=5",
+      "date": "Tue, 29 Dec 2026 21:30:04 GMT",
+      "description": "‼️ New Critical Linux Kernel Vulnerability Allows Attackers To Bypass IPv6 Firewalls LinkedIn",
+      "publisher": "LinkedIn",
+      "sourceFeed": "Google Cyber Security",
+      "category": "vulnerability"
     },
     {
       "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions - The Record from Recorded Future News",
@@ -139,12 +418,12 @@
       "category": "security"
     },
     {
-      "title": "Rakuten Securities faces damages lawsuit over customer data breach - Digital Watch Observatory",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03Mm4wU29YUGJGQUhRX2kzLUswdGhqUmlpdUMwaWFEc2hOZHZDSXJ3dnFDVU5ad0t1Nm5JWTNhdXhFUng3bTFzMEN3YWxEWnBZb21jM05KVTdKdTZIaUNJbHRmMmRNRFRwejNfOXkxZng2aXY5WUFnelJpZEc?oc=5",
-      "date": "Tue, 29 Dec 2026 21:10:13 GMT",
-      "description": "Rakuten Securities faces damages lawsuit over customer data breach Digital Watch Observatory",
-      "publisher": "Digital Watch Observatory",
-      "sourceFeed": "Global Cyber News",
+      "title": "New AI tool spots heart inflammation years before it can cause heart attack - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGpZWFJDN0h0SUZfUWEwcDFZT044LUhhUFpZcHgtMzM4WVZUdWM2azhHakxwempBVXRESXNCdmJRMmFQMGRyOUpiOTZld0xfalRJLWVVSHQxQkhNT1haNGl0ME9KMUtsUHlsUVlMYWVab0cwa1c4UGNtVVpBU3JhbEI5aVV1Qm9zdXU0YTFoNTI5WTFYWTQwWEF1OVF3UkVTOVRQTTAzM1AwNVpLN2NLM0dreTlKMjdDTHVmLVlPV1Y?oc=5",
+      "date": "Tue, 29 Dec 2026 21:14:00 GMT",
+      "description": "New AI tool spots heart inflammation years before it can cause heart attack The Guardian",
+      "publisher": "The Guardian",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -184,33 +463,6 @@
       "category": "security"
     },
     {
-      "title": "Fidelity's U.K. data breach calls for steps to guard against scams - qz.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTXQ1VGRUX1dXZHlJRF9kMDZiWVhVNFdoVHpnY3JXM0R5LVA0R2tfVFE3dUxfakRXbkQxOTVxOHVLYThlQTVzc2RWUm9sdllrRkNGYkh0aEJYY1ZhbTB2am9ZOHd6T0o4TkVOZ1pDNHIxRmtFMWRiT2p4OVRvakVzNTlnYVN4T2F5V1lV?oc=5",
-      "date": "Tue, 29 Dec 2026 20:14:25 GMT",
-      "description": "Fidelity's U.K. data breach calls for steps to guard against scams qz.com",
-      "publisher": "qz.com",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Town of Clarence warns employees of potential data breach following ransomware attack - WKBW",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQm1NZDdSV1FEUTlCTEE3NUdzc0xKR1k2dnZ1RXlMY0J6Wm9mTE9wZXl0blUyODVKWUprXzdJV0ZjQS1XS1JTbTZDLUI5OEhVR04zNFNhN1ZLejRfdnRNcVcyUUpMMzkwOHFNVU5COWsxZlFNTDRKenJHY1VmWVdwVF9zdkZVU1RLYmdLSkhNMlEyenp0cVZzRk5aWFRNN1d3bEV5OU1oMldFOWxKc0daVTR2RkVKV1ZxcGZnYm5FVlNlRm0xN3NMMFFBY3Rwdw?oc=5",
-      "date": "Tue, 29 Dec 2026 20:12:45 GMT",
-      "description": "Town of Clarence warns employees of potential data breach following ransomware attack WKBW",
-      "publisher": "WKBW",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Dunnes Stores latest retailer to be hit by cyber attack - Irish Mirror",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZEtVby1xcnh2SFRiTW4zc2FLcHdkdE5XLS1zd05kazVxeXI0dlBWbVNScmR4QVQ3MW00RVN6MTZyVWdLd0pRUXUzX2EwNGs0MHc3czlSWnRqeUZNQXE0Z3ZGYzl4NlB4UVV1TjY1dThVSGczal9fSFpDVlNjcWxtVG5kVEZlVjk4cUHSAY8BQVVfeXFMUFpFT1pseTd2d2c2bjlNem1qNnIxb0RtYTdQRFItNjMzOElyQXItOXo2bkgwa0pESGdRVldNMGNNZHVfZzZnR21DTUJQclRJNFFCZGM2S1k5TFhiNnRDNTJKa2dlRXF6bnZJcTdqdlJkZnRncmhZekZJdDV2RzBYLThLeVppWE03dFhlakJoTDQ?oc=5",
-      "date": "Tue, 29 Dec 2026 19:24:21 GMT",
-      "description": "Dunnes Stores latest retailer to be hit by cyber attack Irish Mirror",
-      "publisher": "Irish Mirror",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
       "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
       "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
       "date": "Tue, 29 Dec 2026 14:17:32 -0500",
@@ -234,15 +486,6 @@
       "date": "Tue, 29 Dec 2026 18:50:42 GMT",
       "description": "Ansible Galaxy remains down after attack that went unnoticed for 19 days www.thestack.technology",
       "publisher": "www.thestack.technology",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Oscar Health Data Breach Lawsuit Investigation - Claim Depot",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDUjI1ZHJDLVV2X2NiRWJsRzlKdVhrM0NGV0pGeFRGbE1halBoS3BrcEJ0MEY5MkNxamIzRnNkbTNZQzRZejMyMEdGTjJ5R01nelR1eEVGMk1JUmhlYXVraFAyUF9kLUZGU18wM2N0NkpocHotOVVrLUJaaw?oc=5",
-      "date": "Tue, 29 Dec 2026 18:49:14 GMT",
-      "description": "Oscar Health Data Breach Lawsuit Investigation Claim Depot",
-      "publisher": "Claim Depot",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
@@ -283,6 +526,15 @@
       "category": "security"
     },
     {
+      "title": "Town of Clarence warns employees of potential data breach following ransomware attack - WKBW",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQm1NZDdSV1FEUTlCTEE3NUdzc0xKR1k2dnZ1RXlMY0J6Wm9mTE9wZXl0blUyODVKWUprXzdJV0ZjQS1XS1JTbTZDLUI5OEhVR04zNFNhN1ZLejRfdnRNcVcyUUpMMzkwOHFNVU5COWsxZlFNTDRKenJHY1VmWVdwVF9zdkZVU1RLYmdLSkhNMlEyenp0cVZzRk5aWFRNN1d3bEV5OU1oMldFOWxKc0daVTR2RkVKV1ZxcGZnYm5FVlNlRm0xN3NMMFFBY3Rwdw?oc=5",
+      "date": "Tue, 29 Dec 2026 18:02:00 GMT",
+      "description": "Town of Clarence warns employees of potential data breach following ransomware attack WKBW",
+      "publisher": "WKBW",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
       "title": "OhioHealth Data Breach Affects 3 Million Individuals - The HIPAA Journal",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BTjFpVExwWVpYN1pTQkJpVTA4Nk41STc2eEFLNjN5WUh2ZlRNNU5uRVZaZnA3ZnIwNVpScFA1T2gtclduaTdMc0Y1czFFZUp1S3pOcnVCR041cFJma1ZCMktR?oc=5",
       "date": "Tue, 29 Dec 2026 17:06:05 GMT",
@@ -290,258 +542,6 @@
       "publisher": "The HIPAA Journal",
       "sourceFeed": "Global Cyber News",
       "category": "security"
-    },
-    {
-      "title": "Pincho Nation booking attack may affect 27,600 in Norway - Hacked.com",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXVmdsR3ZNQTBRbURNZGhmRk8xdWdoNjlaaXRETzBYbHJ4RENpMFMyc3pCMVRfWnFsZDJ0U1hxeWJSVXpBRGstdGFnQjd0UExIMEVBdVZnRDFJZEppSmNQVktUQjVWdXg5MFE?oc=5",
-      "date": "Tue, 29 Dec 2026 17:05:27 GMT",
-      "description": "Pincho Nation booking attack may affect 27,600 in Norway Hacked.com",
-      "publisher": "Hacked.com",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Shogakukan ID breach may affect 2.28 million customers - Hacked.com",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PaURRdHBGaU56R3dDUjhycVpRLVJEUUhmdjNhYVBBLUtBTWJHZEN6WlFLYThLR2tjTHUzLXl1dVowdFVITlJXWjhsZGo2VlhDMVVmUEZPR0VhQTZZSElmUEh3QzU1Vk9lLVYw?oc=5",
-      "date": "Tue, 29 Dec 2026 17:05:26 GMT",
-      "description": "Shogakukan ID breach may affect 2.28 million customers Hacked.com",
-      "publisher": "Hacked.com",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "French reports describe data theft at Oneytrust - Hacked.com",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Lb1VqWVhxaDh2WXdHSDhGbzZZalRzZ3hlZFptNkx4bVNPSlNxbnB3cTRxNE50RFZNTzdBQ09DVVlYLVg5d21CY1BPcnpnUTFMOXFwNUpoTGx3TkhhRmc2ajBCWml3UHFldTZGTi1FVQ?oc=5",
-      "date": "Tue, 29 Dec 2026 17:05:22 GMT",
-      "description": "French reports describe data theft at Oneytrust Hacked.com",
-      "publisher": "Hacked.com",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Bandhan Bank detects cybersecurity incident, says banking operations remain unaffected - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTjJ6ejNPX0hKM1UxYUxOYnJYeFk1dk1fdHp4NHl2X2ZQdUZIQThBRzFxcWxCM1FEek1Ybm80ZS1XbjZOM0hkdThMQXBoUUd2TWFOaXdlMmdlWTdhX3c3d0xBdVdQUFJIYzNpX1lRcGx1TEVLdEliaE9fZ3pqOWlRenluUDJicllyNm05WWZqSkRwc1I0MlhOR0J6SU9jYUtSZHF3ME80bGQ2bjhjUlk4eUxXWTRuV1YyQVVtS2tHaDUyeHR6WEEteGx3OFJaVElMTC1B?oc=5",
-      "date": "Tue, 29 Dec 2026 16:55:00 GMT",
-      "description": "Bandhan Bank detects cybersecurity incident, says banking operations remain unaffected ANI News",
-      "publisher": "ANI News",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Endowus says vendor breach exposed client data, no sign of account access - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORFVMMkcweFhHNFZaVHk3SV9zSllsYnlLY2NBU3QwTGt5cktURXpEYmlDZTRYQ0paQVRXRGtLWEdNTjZpdEZ2Nk56M3VaQXY2amZlemJaTm43TmlFdDM2b3R5c1RHTUU2MTc1SFNLQTZxa1N2Rm1vcmZlb1pOUmhuSU05Q20xTTFDenBHYVJLSlJfS0k4M3d3cDhtaTM0NjEzX3MzX3dON0ZSUTlvNnVibmtNS0ZUbkZXM3VIdHh4Vm5Sdw?oc=5",
-      "date": "Tue, 29 Dec 2026 16:50:06 GMT",
-      "description": "Endowus says vendor breach exposed client data, no sign of account access Reuters",
-      "publisher": "Reuters",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "AI Company Mistral Reports Data Breach, Urges Users to Change Passwords - Mezha",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xQWNoR3U0SXpSU2tiUkF3bGJxOWZXcWZwZXVPYVE5WXF1UmZrV2RmMEdOelJEV2RSZkRyN0duY2ZhWXFpU3RtSWs2Y1d4eTAxTGpmX3JhVGxLVTcxUm9Rb0JnRjAzeFBwMnRFU0FjTdIBdEFVX3lxTE1DdWNCTDFpTVRJc1FNdlc2dUI5MWVPaTJ2cGFvdUtySTFHX1pxTVFMQTZiVkJubFlqY2FYdXJsT1ZZMFhIUmdERHBwVnlBWXpOQTFXMUdJcVJWaUw0UGZOUmt5QzJKam1teUFNdmtnSk9CT0l2?oc=5",
-      "date": "Tue, 29 Dec 2026 16:50:00 GMT",
-      "description": "AI Company Mistral Reports Data Breach, Urges Users to Change Passwords Mezha",
-      "publisher": "Mezha",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Google Gemini Hacked - Attackers Steal Data from Two Gemini 4 AI Models - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kbWpMaUo3SVg3a2RpMEJmbERPY29HQUFsMXZOeVBvVEZLcHRqLUgyWjJGQjBoejdoLUdPWUU4R0xyZG5wU25IaWNhZXVEM1hHTGwxQXRuNUlQYmhzdjM1Z9IBZkFVX3lxTE1mbWxMWEpFRjFTQWNOS2x6alozNG1FVUVoUmstU3owVEVfalc4cmw5WFFHUG1kYURJcnF2bnRweDQ3WGl0a3dVWmZBNHkyYjRwV3Q0aE5WUEJPNF9pVkZyUExsYzZLZw?oc=5",
-      "date": "Tue, 29 Dec 2026 16:41:54 GMT",
-      "description": "Google Gemini Hacked - Attackers Steal Data from Two Gemini 4 AI Models CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Dunnes Stores is latest retailer hit by cyber attack as Data Protection Commission launches investigation - Irish Independent",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNX3BIazVXOERLWXRIejBwVDM2WmVOcTdsaGM3dWxkQUhGNWhGc3VfNFFUeVdkbjV4VUZJNUVxXzREVjU2NGNfVWZjcTE5cGFGRDJ0Rmk2VnItdmk4TjhlZUJHLVpMaURYVHZyZjRvaEEzYy05bHVGZ21meVNCcnNVeUNWc2w5MmhycFRrYlhac0VtWmFZTlE5MTdlRVo0MmpvRERvZUFKc0NtbW85MUNhdGt0djJuTmFEdzBNeVRQZHJ4Wldmb2o1NTQxOXl0S0s4VHQ0OUJBSFQwMXU0LVB3SlMwTElPTGFXbUJLQnZLbGkwZw?oc=5",
-      "date": "Tue, 29 Dec 2026 16:36:29 GMT",
-      "description": "Dunnes Stores is latest retailer hit by cyber attack as Data Protection Commission launches investigation Irish Independent",
-      "publisher": "Irish Independent",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "date": "Tue, 29 Dec 2026 11:32:43 -0500",
-      "description": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-      "publisher": "BleepingComputer",
-      "sourceFeed": "BleepingComputer",
-      "category": "security"
-    },
-    {
-      "title": "This new security tool shows users exactly how cybercriminals could use their own information against them - TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR2JDN3QwYzJOMk1odFctX19Oc0xrU3ptb3M5V0w1QVVZYmk5V3p4RXJ3akRNSnlpb014SEZwc280RUlUR0p5NXQ4bDJ0UVItU3BXSkV4cExSTHVYa05EZC1VRjlLaWlTQnpnZ3dZZm9kN3hJWmdKTUhyemtzVExrNm5oRkphODlqeWtVS1V3WG5fRWxJWldjWFNCTkFRVHBNaFY0akc2elhLUC1sUUQtSmhqWmdZeWNrZ05oNFdwWXlETXR4ZkxhaEZUQm51VEg2Ynpvdl91cGFIZ0FIcVE?oc=5",
-      "date": "Tue, 29 Dec 2026 16:20:00 GMT",
-      "description": "This new security tool shows users exactly how cybercriminals could use their own information against them TechRadar",
-      "publisher": "TechRadar",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "date": "Tue, 29 Dec 2026 21:41:48 +0530",
-      "description": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "date": "Tue, 29 Dec 2026 21:41:45 +0530",
-      "description": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
-      "date": "Tue, 29 Dec 2026 16:11:44 GMT",
-      "description": "Google says attacker stole code of Gemini AI models in cyber breach CNBC",
-      "publisher": "CNBC",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "date": "Tue, 29 Dec 2026 21:37:53 +0530",
-      "description": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "Hackers breached Citrix’s cloud service for managing work devices - CyberScoop",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFJmN0NoSWxfM0thTm1VLWp4RDkzOFlRYkc4UXNMRk1GajhTeEdQNlRMWDZNbG5YLWFMa0thT3NkN05PcG5vMlFpX1dUckNfMHE1c09EV3F4SWVyMG51Z3VnVUUwaUZZMER4QzhTa3VmckQzMVA5amVsNUNOWG4wWlZVNXBmNXNaS2NZeGdvWHRoVzJX?oc=5",
-      "date": "Tue, 29 Dec 2026 15:37:29 GMT",
-      "description": "Hackers breached Citrix’s cloud service for managing work devices CyberScoop",
-      "publisher": "CyberScoop",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Is the Evolution of Technology paving the way for more Cyberattacks - Cybersecurity Insiders",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHMzcTZvaEVaX3dtWHA2WVRwV1B1d3cyUTJIRVYwNU5NSFlLR1ZYemNQaHduQ2RJd2ttajBKMUxKbjV2clpzeTllRmVLTHlzd1hIMnc1S2w5OWVTYnNyVjBDX3pVeXpYRl9yNl9KRWhja0plOWdleTFHZVJyTGMyQ1dYOE1QSUFQMDNBWi13MVA3dzdSRnVtR3NTZ1dnUF9IMWRaT05jdUtoblU?oc=5",
-      "date": "Tue, 29 Dec 2026 15:28:28 GMT",
-      "description": "Is the Evolution of Technology paving the way for more Cyberattacks Cybersecurity Insiders",
-      "publisher": "Cybersecurity Insiders",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Online learning giant Blackboard forced to take systems offline following security breach - TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNX3NNSkVTenUxbnZ0LURycklxMXZGM3BWUWZOal9RNnhsNjlpMHAyVV9qTnNfREFObjM4aTRCaEhSc1MyNlhmRVZUMjhERGhQSVhCRTNVOGs4SWlOd180cXJKcng0QjFyX05xYjFrTmZOTW90SFN6SW5rRF82Z3VNVTd2TGsxaEx3SmQ1MVIzMHEwUUpNREpaQVNUZFNTT3czRlR3SVBqR0VTeGJDOUNaVGlaczBIOTFaZmN5S3Q3Y09vVVUxVm1Z?oc=5",
-      "date": "Tue, 29 Dec 2026 15:25:00 GMT",
-      "description": "Online learning giant Blackboard forced to take systems offline following security breach TechRadar",
-      "publisher": "TechRadar",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "date": "Tue, 29 Dec 2026 10:00:16 -0500",
-      "description": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "publisher": "BleepingComputer",
-      "sourceFeed": "BleepingComputer",
-      "category": "security"
-    },
-    {
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "date": "Tue, 29 Dec 2026 09:43:10 -0500",
-      "description": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-      "publisher": "BleepingComputer",
-      "sourceFeed": "BleepingComputer",
-      "category": "security"
-    },
-    {
-      "title": "Singapore data breaches hit a lottery operator, hospitals, and Endowus - The Next Web",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZUlPQkFVNVduWHUyM1FWaDV5cHd3eHozbjROSGQzVUZJNUc0WnJOT2RpT3dDMkxzUUlWcWY3dm1qTjU5RnBFZVg5dk1PbG5IUGlGYzc3bmJCY3VFQXRtNjdyc2xMbTVyaDZJOUdHRnRzWFUwWU9nb1FtODJ3cV9LWkFvdnFVQQ?oc=5",
-      "date": "Tue, 29 Dec 2026 14:18:06 GMT",
-      "description": "Singapore data breaches hit a lottery operator, hospitals, and Endowus The Next Web",
-      "publisher": "The Next Web",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Cybersecurity cover demand rises amid growing AI attacks - Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzlNWnBhRThuQmFFOTU4c0liM2czLVF3X29TN0tCN0FUYUpMS29WYVM0OWlBWmVlRk5WbDh1R3lMaHZLTE1QTUgyb0JnWU5ZLWFiUDFFZTE0YWlCeUlfVFdJWEgyVmV6WTAtU0I2bDJ1eFBjWE01MjBsUm4xMGtlU0R2NktWMEN5NkZaTnc5NmZPZEgzMXpBMXFJS2JuSVY0ampUbjU2ajFPUko1dFd5TEFyODhJV3JOenZwZmRnWklPZw?oc=5",
-      "date": "Tue, 29 Dec 2026 14:15:00 GMT",
-      "description": "Cybersecurity cover demand rises amid growing AI attacks Business Daily",
-      "publisher": "Business Daily",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Japanese government takes some online services down following My Number Portal breach - TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSHhDMHYtOXpTdzdEMk9pNEs3aDQ2V0ZjdkxGaFQ3RDRjUzE1c3hPOC0zMUVPY1dFUU9WUERLWTM1RXM2Q0xiYmhzejh0MG14RUMxMVNseHZWaXl3ZlFvV0lQTDdFRXk4SHdXSE5pUG1lMGNzSEViUGlrM0ZVS1hJZ2w2VHpVTThuNFlFWXpnZUFOMHdLblVmS0Vrdl8xSnRjeWNsNnlQWTZnamZvdUF5Q3lNV0dmRDlrY0VlQlAtZC1CZw?oc=5",
-      "date": "Tue, 29 Dec 2026 13:56:36 GMT",
-      "description": "Japanese government takes some online services down following My Number Portal breach TechRadar",
-      "publisher": "TechRadar",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach - The Record from Recorded Future News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0dlVEZVhoMC15TUZ1dkdnUXl3M0NLXzZNcWpFVHJyRFQ2bG5WYXY5RE1oV3AycERjRzFlM01RUFRZbVpKenk3VzVhM2lkVFlpMGpNWHM0bEJrZW5NU1VCVVk4MXRlWlhld21kOUdyczV5QlE2RWRUUEdFRmdxQQ?oc=5",
-      "date": "Tue, 29 Dec 2026 13:36:15 GMT",
-      "description": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach The Record from Recorded Future News",
-      "publisher": "The Record from Recorded Future News",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Citrix says breach exposed customers’ device management credentials - The Record from Recorded Future News",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZWk54RUNSN2psOU9GMHljZDhDRE5CT2Rtc3VHQjA4ajVacVFKLWszRkREWDA2QUJDeThMN0Qxc21YR013NVZVTzlXd0k0cG9SYUNTVWpBMTg3aHhiTzQ0alFjeTl6UQ?oc=5",
-      "date": "Tue, 29 Dec 2026 13:36:15 GMT",
-      "description": "Citrix says breach exposed customers’ device management credentials The Record from Recorded Future News",
-      "publisher": "The Record from Recorded Future News",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Citrix breach on Christmas Eve used a flaw known since November - The Next Web",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3NzdnVBcmpRdF9TblN0dVZHbmsxR3h3cU8weF9lZVE2Zk1PSU0zVEw3cUxKWEcyYzZSdFFmRUV3djNLQWZYTkZONHA3Y3NyZDh1RUNXTTlWUG43V3V0N1FKakZIRHZvODg5VzJMektjdTZxM0xib2NzUFhmZWw1SHNUVDliQQ?oc=5",
-      "date": "Tue, 29 Dec 2026 13:29:45 GMT",
-      "description": "Citrix breach on Christmas Eve used a flaw known since November The Next Web",
-      "publisher": "The Next Web",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Citrix reports data breach in endpoint management cloud service - SC Media",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTlZ4cldYUDZ1RXhLMzRmSm4tOFc0ZGlWdXJOOENVa1dxUDVkU0dabEc2QVJidkthelIyTzBDVWNUU0JHSURsODFwQzVJeWhMNm81RlBDSHNYUG1VVXRhTW1XVnpGQ3RKel9ZQmpndHkwbC1mdWpJTVZkQ21QTkwwY0NETjdoNmNLUDVZT3F5ejFEN0YySVlHZw?oc=5",
-      "date": "Tue, 29 Dec 2026 13:12:55 GMT",
-      "description": "Citrix reports data breach in endpoint management cloud service SC Media",
-      "publisher": "SC Media",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "date": "Tue, 29 Dec 2026 18:16:39 +0530",
-      "description": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "date": "Tue, 29 Dec 2026 18:01:15 +0530",
-      "description": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "vulnerability"
     }
   ],
   "feed_errors": []
