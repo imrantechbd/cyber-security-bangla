@@ -1,8 +1,341 @@
 {
   "academy": "IMRAN CYBER ACADEMY",
-  "updated": "2026-12-31T12:10:00.965060+00:00",
+  "updated": "2026-12-31T20:10:26.428954+00:00",
   "total": 60,
   "news": [
+    {
+      "title": "Datadog stock falls after reported data breach as cybersecurity fears grow - Invezz",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONmppTkItUEIxODh2aEhTbHNsbzVnMHJaM3ItM05pa0NYV1hmSzVWdVVzeTRyUG1KRVNIR3lsV0F3YXdNQ3kxaVZOcWNuT3YzYlpNSXkzVDlWbldlTnZwd0E3X1ZUV1BTaEkxSFFwY2p4SjU4ZElpdzJBaFE1eXJqVG1RTXZHNnh5RUw3ekwxSHdYZTZmX180Y09sMkV3QnJ5bWkyYW1udEJlcUtXUEdfb0hEOA?oc=5",
+      "date": "Thu, 31 Dec 2026 20:07:24 GMT",
+      "description": "Datadog stock falls after reported data breach as cybersecurity fears grow Invezz",
+      "publisher": "Invezz",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "YEAR-ENDER - Cyberattacks expose vulnerabilities in France's critical infrastructure - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTWYwLVlWX1BaSFJENHBnY2pFTFZDTElzSlkzeGgwS2ZOMTRzWlJ1czdkTEUzT2MwZVdkSDR1WmRFTGRaTUY0a1JGdlQtSTBOQVRaaUZIejg3b2tIQlhyUVgwSTFSNHpNcTAxNTBSZFZ3OHRYSVJmYnBxbkg0Sjh2d1VoUnJwNEw0UENzRklMVFFIN2V0Nm9IUVFFb2J2d2gwclhEX1hRckVWNGR5WVNNZFJSOWlWbFpf?oc=5",
+      "date": "Thu, 31 Dec 2026 19:45:46 GMT",
+      "description": "YEAR-ENDER - Cyberattacks expose vulnerabilities in France's critical infrastructure Anadolu Ajansı",
+      "publisher": "Anadolu Ajansı",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Basecamp Owner Reports Data Breach After Mistakenly Publishing Internal Key - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUG81VV9oQi15NTZ2NGNaTjFaZDNjQ1ZNbEc3RE5EczNUeS1MMlVvbE5mRWc0aTJWaDFWUXIwMjY5TV9kbUxqV0lFQWVjbjZOa0ZUQ25GZ0FPQU1ZcjBuenJQZUExODZDXzZyeEJ4VnFxWTVzY2NsVzdhVDVFaTM3anY0LWlGbkZzcjVEVUdkamxPWFBENVlRc1NWRElzRWdtVHhVQklDaGFKQk5Xc3BRbVJaZmpRVmlJdVc2N3RrcmRyaVZST2g3SQ?oc=5",
+      "date": "Thu, 31 Dec 2026 19:37:12 GMT",
+      "description": "Basecamp Owner Reports Data Breach After Mistakenly Publishing Internal Key Gizmodo",
+      "publisher": "Gizmodo",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Ecuador cyberattack halts national ID and passport issuance as registry denies data breach - Biometric Update",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2RESXpPZjlpWWxDVDdkdkVkbEp0SDlsQTY5UXA0SVFQdktGSVQzQjVRSTQ1YkpuUC13NXRzZEM0M3Z0Uk1SSHF1MzNFd1h5TWR6MnlxNWdkV2t1dUFPY1FRWWtmOE5scTlCVlBDN21DWnFxenMtMFVuMkhreDZ5SUEyU0o5X3VlWmQ3S0VaNTZQei1wQU1yS2U0WEVYQzAyb2NqV1RjNWRONzRCM1BqeVE2MTMtTjlkT0dsVDlEVjVSS0xSdzdxYg?oc=5",
+      "date": "Thu, 31 Dec 2026 19:11:00 GMT",
+      "description": "Ecuador cyberattack halts national ID and passport issuance as registry denies data breach Biometric Update",
+      "publisher": "Biometric Update",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRklSTWNzdmhwWnRkUU9NMWxJb3hENF9mWmFob2VyVGhycVdHQXhPUmlKYk1jTWQ0TDRRU3NRYzA3bkgxZ0lDTXprYzJLTzl2bDZkdlMyUzRfMk9TdXY1SmdKdWdHd1J1c1ZBYWRZQjNWOC05WFQxcDY0TXIxQlJHbXByNzduN1pwRlplakdmd3VqdGxyOUVKUjFYVGdIQkIzaG9pOWxvOTBXdWRGOXlMRTVwR2Vnc3liOVJkVmhOLUNaOGZydEU2dkNYTkJTZ05fcFhFX3NUd0NuMzNBR0U0?oc=5",
+      "date": "Thu, 31 Dec 2026 19:09:36 GMT",
+      "description": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Hackers breached Datadog system and accessed sensitive data, The Information reports - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+      "date": "Thu, 31 Dec 2026 18:32:35 GMT",
+      "description": "Hackers breached Datadog system and accessed sensitive data, The Information reports Reuters",
+      "publisher": "Reuters",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "France suspends ID agency's online services until Monday after data breach - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5",
+      "date": "Thu, 31 Dec 2026 17:51:33 GMT",
+      "description": "France suspends ID agency's online services until Monday after data breach Reuters",
+      "publisher": "Reuters",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Ridgeway Hospital and Bath Clinic latest victims of cyber attack - The Mirror",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb0Frc3ZYZzJkUUxUaDBQc3g4UllmZDJWUXRkZ1FFeEtpS0xTUkMycGNnRmptQXZLeGsxbUlYQ01sTkpBQnJybDNzMmlSOV9ldDhLSkJFWmd5ZUxUUWdzRjVQWFZZcTJGM25fZFIzdDBPeHc3ajJJSXVWekxucjFmV0JzX2VBakFtOXFDdXpn0gGTAUFVX3lxTE9JeVNEaVgyWm94ZmpyNGNqeVp4cGtZZWVXYnAzVFFwWnBKNS11Qm01UjhrTTdvdnBDXzgxbTl1OXplX1VzVl8xRTlWNlozcFpMZ0gtM3VIRmxUT2RMOHJ6SEFpRFl3MmR6d05rYmgtSWlSQ3ZtR3FEcWNfZmZfU001cG1hRE5QcUl6c0dkRDhsVzhhaw?oc=5",
+      "date": "Thu, 31 Dec 2026 17:48:00 GMT",
+      "description": "Ridgeway Hospital and Bath Clinic latest victims of cyber attack The Mirror",
+      "publisher": "The Mirror",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lZVItbWpHMVpBbDJJbnBPdWZVSUVXSGRGOXU5Z0FkbmRxOHR1X2FzalNycEpISTNsMVV2QXlaVDB4WktVcGlDdDVDWTNTd3IyMDdNNnVsWXQ0b19wb3kyblpfVTBuYWgtVGJLNnFZMXRjME5SUG50enpmNNIBgAFBVV95cUxNeHVicURiYVkwSnBqWDl3MGozU3AzczVMd3NNb0VpWkFkSnc5NUxiWkprNWJobkdnZ2RUMEtLSlRFbTdWVXJjQ1V6eGR4cURRTGFZSTdwRmNCcnp0RUplYUgxZWI2NE12akstTklOVmlWYTFmTWZaNkpBWjRrckk5Sw?oc=5",
+      "date": "Thu, 31 Dec 2026 17:36:54 GMT",
+      "description": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Exclusive: Hackers Breached Datadog System, Accessed Partner Data - The Information",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWW9neUlUOFVzQnVkSkVpU2xmX3p1c21tX0RIZXd2M1EwdnBnNHhnaUxVc0lYcmlMVzc1czl0LXhQOTl4TTZOVUZCdEVTWHdobVlUOVQ0czRnTC1iMEdGXzdTZXNpODhTdWZ1TkR5dGxHcmd6ZUR6Mm5Fd0Q0VllUTGU1TXJVb2xkejI2QVlBNFRoOTJ5dU5MaS1tZG45ZzR2Q0J5c19YUQ?oc=5",
+      "date": "Thu, 31 Dec 2026 17:30:00 GMT",
+      "description": "Exclusive: Hackers Breached Datadog System, Accessed Partner Data The Information",
+      "publisher": "The Information",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "France confirms data breach at driving license agency amid wave of cyberattacks - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWdqMEJDUkVsUnNnUXBLdHIxQ0tEczkzYy1OVFhSZHcxSXNkTVpORWF2M0VaQTBhZllRYTlHRUFnYU9QbTJQbWdGWWgtZlEtb19JZDVyVWZBNlJRZGFUVzU3QzNrZFRWNVJ6NmxvNDRsb0lHeHdyN1gtS1BQYXQwWFNlRnBSenZDTWlHMGhKTldGZHFaNFA3dnlkOWh0VURaSm9HTi1qX0QzcjdEek1QYUE4dldNdlBGZ0M0?oc=5",
+      "date": "Thu, 31 Dec 2026 17:20:17 GMT",
+      "description": "France confirms data breach at driving license agency amid wave of cyberattacks Anadolu Ajansı",
+      "publisher": "Anadolu Ajansı",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "France suspends national ID agency services following data breach - Latest news from Azerbaijan",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEhJLXlHLTZUNmk2QnBNUm5HN0Jxb0JneXBBYVNCaFpWQ1psTm9FRVJhNGNBTGkydnZmS0VhQi1ZN0tqLUt0VFZfaXNscEJRcGlUdXVJcFd3YTZXOTRuc1pUeU9qS0VTUkQzU1ltbUpHNW1OSWVMZms5WEFvRnZLQXZIT19rZkMxdEZ0N21uQQ?oc=5",
+      "date": "Thu, 31 Dec 2026 17:14:34 GMT",
+      "description": "France suspends national ID agency services following data breach Latest news from Azerbaijan",
+      "publisher": "Latest news from Azerbaijan",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "France suspends ID card and passport website after data breach - Le Monde.fr",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2VuMTg0X0swZmNiSUpYX05pTGpXdzNYeDJkRkVpLTVTRDRaRHpia1BwczVOSmFwY0tXckNRU0VXeUJrZkl3NVZuMGM1bTBsRkZ0WWZDSFdJbVpuRk0zc25EWW9tUHlDSFlEcGRyMmZiak9wSlM4VlZmTndCSmRKeEpJd2RKdlRDMy1BRE9fN1p4MXdhNExQclVJeFd6NjFKLVBIM3NqbkxUZ0NoMHJsTm0yRXJWSDFTMDRKOUpsQjNta2FCT3BseERB?oc=5",
+      "date": "Thu, 31 Dec 2026 16:49:36 GMT",
+      "description": "France suspends ID card and passport website after data breach Le Monde.fr",
+      "publisher": "Le Monde.fr",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Personal data compromised in recent cyberattacks on Wyoming’s state servers - NBC Montana",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFJVQURiVlA1QjhkSkZfNG1xWGtmdEp2UjN4ZUF5VUxTM3NoZ1REd01zeDN0WURCRi1ON3JCbFdsR3lKaXJ3OEM5cVVld3VCTG5qbTdlS0lVNURkTmZjdDFOVTlmVkx2Y0dvQUhHSTZNaHUzQ093Tkk4R01xWlVFZzhrWWZkbXhQdjJGREtZRnpXRUttYXRQcHdSd1lvQ3JSUUFCWTZPSjN4cTl1?oc=5",
+      "date": "Thu, 31 Dec 2026 16:39:07 GMT",
+      "description": "Personal data compromised in recent cyberattacks on Wyoming’s state servers NBC Montana",
+      "publisher": "NBC Montana",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "National Cyber Directorate issues new security alert - Globes - Israel Business News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc2xBS3pWb3YzRE85dVdHSWhtdWhrTE96UFVSbFR6ZHZCaVpNT1Q4OGZRd21HcHpMRXdleEVLS0RtcjQ1Q0ZvWVozUGdodlFwSDhmVU9aNGNEUF91VkpobE9FZFZMeGktSC1wLUM2R3oxZU1tUjMyMkJKdGlNVlBMb1FWYTdJR2J0ZFBaX09Pek1RODJVWmpVZkJRY3pYQTA?oc=5",
+      "date": "Thu, 31 Dec 2026 16:37:51 GMT",
+      "description": "National Cyber Directorate issues new security alert Globes - Israel Business News",
+      "publisher": "Globes - Israel Business News",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "date": "Thu, 31 Dec 2026 11:14:11 -0500",
+      "description": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups - TechRadar",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMFN2MzJDdEZvNE40bWtObk5Rel85bnllbU5LWC03V29KVlppRzBxNzZzVDhWZENfb2pmWldpQVRtRnZRUU55NUQ3VlFiTVVyYVNPZDZ0ODE3dEF5cjE1MkR0V3RyZHVxZEZUbTZSTDVfeklUQ3l1eXFjUnhNX1VLV211dVp6UVJMbWdGQ3c0dTBOckhBcHZFdEozNWpTdm1Ld1NGVGdzLXE2eDVmc3hiWkN5UUF0OTJRTzJ4ZE9WTDZoNElTeFMydjFIMGpRTW45QlNFQ1NjRVRHZHVZc0Jz?oc=5",
+      "date": "Thu, 31 Dec 2026 16:05:00 GMT",
+      "description": "Apache Software Foundation reveals data breach, says attackers gained access to internal systems and backups TechRadar",
+      "publisher": "TechRadar",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "date": "Thu, 31 Dec 2026 10:49:47 -0500",
+      "description": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "Breach Roundup: Suspicious Activity Disrupts Dutch Banks - BankInfoSecurity",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLThQV2g2aXZadmZoY0tiR1FKLUpoVzdDNjM1aE96WW5XazB2QWNibXV0RUNFZDNVZ1U5ay10VDQxcVhsajJRcnNzNl83aFI1TnBQVDRydXp0Q1hDV192Z1NFWlgzWXFIcnloZWtjMFNwN0lnZFhBS0ZNbFpnbmNSRTNQbU1heFVRUHo1RzhZNWtxQ3BLN3F5LVFyeDQ?oc=5",
+      "date": "Thu, 31 Dec 2026 15:27:19 GMT",
+      "description": "Breach Roundup: Suspicious Activity Disrupts Dutch Banks BankInfoSecurity",
+      "publisher": "BankInfoSecurity",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Zoho becomes victim of Social Engineering Attack N customer data compromised - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOW5lM0FFcXFQTmR1N2lWMHNoaWpIUmF3TC1sNURkVDBlSXRUb2VVVmxfSV83cHBNVXpIY3FTOXJiaUNqdzBPMFFacFpYelFqVmtBT2JlU19RSW1tZzBMVEVLYXQ3T29jTlNhNnkxXzJTblRsb04xeWtMT3Blam5Id2FVakxvYzhSMzVldVFTTEtGZFhDYlNaZkZlcVhJRTZTQmQ2U1psMFI4aHlEN1NVQmh2NXlKdlU?oc=5",
+      "date": "Thu, 31 Dec 2026 15:26:53 GMT",
+      "description": "Zoho becomes victim of Social Engineering Attack N customer data compromised Cybersecurity Insiders",
+      "publisher": "Cybersecurity Insiders",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "date": "Thu, 31 Dec 2026 20:47:26 +0530",
+      "description": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "vulnerability"
+    },
+    {
+      "title": "15 Latest Cyber Threat Trends Shaping Cybersecurity in 2026 - CloudSEK",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pb252dVRvdE50N3l5OXVvRWFqVk0wN2M5akF5Z3hudWxQblYyZjhLb3N0d05Mb2NZdll4OWY0QUgzaFZveW9ua3VhU2lPdDBibU1NWDR5c1BSeUxaa0FROGU0NnJSdlJfaF9B?oc=5",
+      "date": "Thu, 31 Dec 2026 15:03:44 GMT",
+      "description": "15 Latest Cyber Threat Trends Shaping Cybersecurity in 2026 CloudSEK",
+      "publisher": "CloudSEK",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Wedbush sees M&A driving cybersecurity as AI breach reports rise - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSWRhQ1BFQW1CTFVhQVgxZFoxaTd5d210dUZKa2R6NGhNMy04dWJqTU1lU2JRRU1fVmhZMWx5NVBMdjFLclBrOTk3NEVORjRKbXNESGdYZ1RGdlVhRnpjV0x1TUNta1JKUkJCMkEtNFdrOE9IUDdtZVNXbGw1bVhRaDl3SnJBUEg0N1F0Yi1PU01YS3YzZ3cyaE43R2R4dHdpLXF6NHZHcEhrcFlRUVo5czRxOGJ0dlFlcGxVdDFJRnNGTkU?oc=5",
+      "date": "Thu, 31 Dec 2026 15:00:32 GMT",
+      "description": "Wedbush sees M&A driving cybersecurity as AI breach reports rise Investing.com",
+      "publisher": "Investing.com",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand - The Record from Recorded Future News",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsY0lfZ0plVGlxaGRMUElQYUhRNmhweWt5cVIxR0pubU5FY3VjZHZDSktmalRaSWZqMkJDdWVDNGpBNTRnRU9pWEpMaUZSM2lqM3haWjA0d2c3VkU1NlZnMU9la1UtVDc5alBFdjlXSk1NbFNJMlFiSWVB?oc=5",
+      "date": "Thu, 31 Dec 2026 14:46:14 GMT",
+      "description": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand The Record from Recorded Future News",
+      "publisher": "The Record from Recorded Future News",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "date": "Thu, 31 Dec 2026 09:45:30 -0500",
+      "description": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSEpnbGxrdjVWdHh6dFpMR1ZYMHRGUG9SOWdtSUhoT3I5MTlpRnc4RmVrM1U0MXl0aXhwWXVhZGREVHBwcmtlRzNSaDR6a1c3VW1iSUotUkg4RTgwaW9QMWRXV3BsVk01MlVkT1dSX2RCcXJsaVdJNy1HSnpiT0lNUm9HMEFMZFVCTHlkUWVZSmZrS0lBSXMxOThFZ21rTjk0ZndJY010bTQzTi1sWWhObEV0YXBXRXk3Vm1ZaHpiOXc5NjFGeVAyTXRMUjhXUUNSc0Z4TmMzMGRKRjA0MW5oOFBydEEtRmtuT1ZfM2YyOXFGTkJEbmUtbdIB_wFBVV95cUxOZFlxWDBlRzUzNUhlbmZ2Ynh6ZlUwT20xUHVhN2EwZ1k0elpXQ19zRmFBQTZacjZDcG80OE8yRDVqeTRqYkxmM0tlSnpXckotMzcyRmhPS2dFUkZzeElZTUs2WDc3dEYyWEdMNV83bmF2YzRqQVNiN2pIcGczMS03VktqWlRhRmZUNXhGOEhNMVFWTkFXV0d4Sm1RMGFHR2dBSk9DZ2txak1FWWFMQS1VYTFrbVZfUUdjc2t3VnA2MjdQSmg1ZTlfRk01RjlURmwySHZJdnFITVpudEoyOElLNENxeUpjZjRPQzFPbC1MVmFOYW56b2diS21HT00zRU0?oc=5",
+      "date": "Thu, 31 Dec 2026 14:07:18 GMT",
+      "description": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services The Hindu",
+      "publisher": "The Hindu",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Baylor Scott & White Health Data Breach May Affect Almost 8.78M Individuals - The HIPAA Journal",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM1dsVF8yMGtYamh6T2JfZEtmdHRlOVdqTkdvaFVzZ2FJa2F0NTRJZVA2a292RVdQUHMyTHJGZkJmam9oMlFrUlFGelBJM1pLTEcyS3RaU1Baa0xuc2JxMHFfUFl2SEU3M3RINjQxUmppRDJXN2c?oc=5",
+      "date": "Thu, 31 Dec 2026 13:16:50 GMT",
+      "description": "Baylor Scott & White Health Data Breach May Affect Almost 8.78M Individuals The HIPAA Journal",
+      "publisher": "The HIPAA Journal",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Hackers Breach Airline Booking System As Passengers Warned Of Passport & Bank Details Exposure - Simple Flying",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRWGlMdF9iS1JhUm1KcXpQRUs0Y29HOUNaN3JKVUw0ZmY5ZFJfcnNVMC1NYnFMaVZZU3FMelM2aU1Lbmo1SkVVZjZJVVI4M2I4b3AtbG9hSFItNVZCNlhzeUVYVFNuNXdzclFyYUVUd3k?oc=5",
+      "date": "Thu, 31 Dec 2026 13:11:02 GMT",
+      "description": "Hackers Breach Airline Booking System As Passengers Warned Of Passport & Bank Details Exposure Simple Flying",
+      "publisher": "Simple Flying",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUm9adU9pUWd0ZE1pLVZ6cWdLR3hxNGgwdlUtMTdSXzNGZGptRXdfLTFrMWozRWNXTEdWWTJpcVlEYVJ1VUxuejdJWUhSZmJMbjZ4S0lieDFZd3A1TzdUeFdTaHpubUFDekHSAW9BVV95cUxPSjc5X3ZjdlBNVlhfZmZ0aVJaNnZfbjZQREp1enJ3WU81OERKVkNyWU5DZlFfamtZT0xianJoTmFsYk10emk4VDhURFpsS3o0X01QYmRHdGo0UjlrT0VKVkhNcVV0enlaTng1bUxhTlk?oc=5",
+      "date": "Thu, 31 Dec 2026 12:57:33 GMT",
+      "description": "Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Aussie car service giant hit by cyber attack - News24",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTGZnZEVpeG1sN3U2V1hYMGlFelpSMHBrWWQ5U3hveDU5emRmWWlVdWZkRW91TVBURVBBdXVINGxOOUk4VFc2LXFyQjdXTldON2ZscUZBU3hwdDZpbUVPUlhXU0owTDVxTGoxSkhzZHlhYTNWRmQ4bWJMVDM3bkhkcldYN1laWVgxRmlDTFZyeDJUSU9VSkRmd2x5WWlaU3FmOUV1YmtONnhoNE9CY3pxMkkzYko5WlM5czBfSjdHT25HR19qdWc3UFZxRmNHQmVoRjJHYjdERGFrOFpCTGZsRlFEYXVLRzdkdWNfMWNNUnd3UdIB9wFBVV95cUxQbUs5eVh2QVJKNW9tcTNtVVlvUWJqXzZmWTJGY3FFcndpUVB6QmIzU0pDRFFqX21YaUI3dXhpdnFrZTVwRklyMlkxUzdIYWlUcTNPb0xra1A1UERxbTBMNmoxTVhxU1c2aHdvSUo3aHN5b0lwMVhjQ2hSbkc4c0ZLZVJYX3NWT2ZRN09kZmRDOWZVZzlxNGVVNDdvSUNuTENENlVWczdEaW1vOEJTMy1JNTQzQ2Q0ZjY4X3JTSDRFaEZ4eVBCVWhPSHVEUGpIVjMtR1JEWHJheTBaUG5kLXd5ZVhmZFlFS0pqQ1hkV1p4UzhHR2xNbnAw?oc=5",
+      "date": "Thu, 31 Dec 2026 12:57:18 GMT",
+      "description": "Aussie car service giant hit by cyber attack News24",
+      "publisher": "News24",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Zoho Data Breach Exposes Customer Records After Staff Were Tricked - SQ Magazine",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PdXRrZzVwNDZLR0VNR2JnT3R4Q0M2VzVHbkZSTERfcVh4UnNTdXNGQURtQWtyWnYwUjdhTHFtd215QXFxODI5SzhEYUxxQTVhd1lpSllUVnh6OWNaTjk0akhiazRqVHZ0aGFnU1BZcHdQb1Z0N2c?oc=5",
+      "date": "Thu, 31 Dec 2026 12:44:58 GMT",
+      "description": "Zoho Data Breach Exposes Customer Records After Staff Were Tricked SQ Magazine",
+      "publisher": "SQ Magazine",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Dutch bank suspends new account applications amid cybercrime threat - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTXg1SlVsbHAxNzY1c3gweE1DSWlpUFQ2OGV4a3JXNXU1TDlMQ2FpQlF3YUV1SHdOWWJ4TGE0ekcxR1hWYV9sLUltd2lZTnVXZzhHRjA3S0k2dGZiZW5JRXV6SElZbHhTMUVSZlBGN1JIaWQ4MGk4bDJsMmx2emEybDQwb0NFRWdRUERRWlhDU09Ga2YxTUw2NGtyMWppVVJDT0t0RHl3?oc=5",
+      "date": "Thu, 31 Dec 2026 12:40:20 GMT",
+      "description": "Dutch bank suspends new account applications amid cybercrime threat Euronews.com",
+      "publisher": "Euronews.com",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQlQtQjhpU1NvUUFrWlFUN0FsdDdTMUpMbTVYVlR3QWsxdnoxbHl6LW4tNldHNDlUQXpLTXJkRUZQeDlKQkx4aktzSGtDdmI2cGg1Tk1pcG1RdnhybGFVWUZsY1RWbE1lU251NjBYemoyXzdtZVJ5M0pQT0pfdC1Tc1VfVUNXdElYZ2MxQWNickRTNmxGNjRIUzd3MGpGSTYx?oc=5",
+      "date": "Thu, 31 Dec 2026 12:39:42 GMT",
+      "description": "Google AI Breach Echoes SolarWinds. Here’s What Cybersecurity Stocks Did in the Year After. Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Galeries Lafayette warns customers of data breach exposing personal details and purchase histories - Escudo Digital",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQczBaT2RvMzJaZnpFSThOTW5pQUo4dFdBRlducXhQcFFaZTMxMHJiMk9PbklPZWpvVWNaX1Rvdi05NGNseHJQR2IxS2dHWkc3SFNuZ3BseUhaR1Nxd09laWZ3YW43NGNMX1FGUEs0Z0FwdkpNdlhwY0dZVUduZUpmWmxvZEF4WTBwUHIzN0Q3dlVFai00cnNNaUZ5aVJEWmJXdnM0UnFBejhFdXk5amR0Ul9jcUNPaVpsZm8yZk1mX2JzZE9ERThfXzgyeHQ1eGVrNHhVclFhYVJnSE43RVVyVkl5aWw?oc=5",
+      "date": "Thu, 31 Dec 2026 12:29:17 GMT",
+      "description": "Galeries Lafayette warns customers of data breach exposing personal details and purchase histories Escudo Digital",
+      "publisher": "Escudo Digital",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Google Gemini hacking attempt succeeds as Anthropic foils cyberattack targeting AI systems - https://internationalfinance.com/",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUExzSGd6WGlSNzBSTHdDdmtINnBJaUpBeUFJUFVZUWpmY1p2Z0pwSVh5Uy1qZnpFTTE2V3ZmVnp1OTYtb2pRR21jWnFXUUV0dnFaTWp2Z3J2RXByS1JuYVBLTmYyRm9WdUl6d0xoR3V1SGRMc3c3R3RzV2ZIUmZSZDlYSzREVE41YXBaSEo3QVFjYzdjWjgwTVhYeE1XZ2diOFBhclBSaUNQMnJxR2IxRFE0TXhUZi1zY2w0N2d0d1cyMnRyMkI2WFE5RTBGQQ?oc=5",
+      "date": "Thu, 31 Dec 2026 12:00:40 GMT",
+      "description": "Google Gemini hacking attempt succeeds as Anthropic foils cyberattack targeting AI systems https://internationalfinance.com/",
+      "publisher": "https://internationalfinance.com/",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "date": "Thu, 31 Dec 2026 17:24:01 +0530",
+      "description": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "security"
+    },
+    {
+      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ - MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcXNGSDlwT05LNWVFQ0dqWWk3Vm5pX3R5QXNYYXNJakY4NldkRmh1Nk1QS0hXVjgteEZLb3dMNEtxZFc5cWRyNGpuay1ZZXlHVkxhbHNEOXl4NXhFLWFKTE9KWmhocnVzQWZ2ZFJmOThPTmRNMllBTDhKMUU1UkNvVExZYmg4QU1nUDJ0bjROS2JaSHNCckIwaUpkSXRBV2x2RzdYSVpEVG4tMmI1MERJbGpELWlraDVYdGZuUmVEZkk0TEh2Y0FOTWt0dE1BNXJsYmRLektWa2hybGgxZW5FaGZmbTVZWXllczhMenJzMA?oc=5",
+      "date": "Thu, 31 Dec 2026 11:40:00 GMT",
+      "description": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ MarketWatch",
+      "publisher": "MarketWatch",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
     {
       "title": "Cyberattack exposes Platanomelón customers’ intimate purchases - Escudo Digital",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNW5IM2U0bl9YWmhFMUU2c2s1LWtXRHdPY1RORGhXYUFBNTg0WXZsU045TmRVZC15YVVUalBUa3ZLRlNUalhSSjZQQUFSVTZuTktxYzNkZ0RucUNtNkFOM2xyLUJ6bXh5Wm1nQWRIWjFoZHFpVEhEZXdHMkplek1aMEU1cUNUckh0OFFXUVljbEV5R2hoQTh5MVFHcTR6ZXpKc0NvSGRjMGdpd3pWNDdHaTE4SQ?oc=5",
@@ -11,6 +344,24 @@
       "publisher": "Escudo Digital",
       "sourceFeed": "Global Cyber News",
       "category": "security"
+    },
+    {
+      "title": "Cordlife suffers IT security incident; business app illegally accessed, Singapore News - AsiaOne.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1udmllYkNVSGJBVkxxYmhXN1c2TkhNeGxrcGhraHhDenpwaW5oVFVRc0JEUWRYd2FuMm5DbDFSTW9TSDJLSHlHVXpOOVFUdzg2VFhhalVnazhidnQySG1EY2RPWU1HUjdlSVdZSUxVaDI?oc=5",
+      "date": "Thu, 31 Dec 2026 11:19:53 GMT",
+      "description": "Cordlife suffers IT security incident; business app illegally accessed, Singapore News AsiaOne.com",
+      "publisher": "AsiaOne.com",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbHk0Qm5Md25hMXNwUURLempSNVVOVDN1VmNzbDN4X2F1bnRnTUQ1Y19pVTZIUXBvUXB2UHF3RHJxTEJtdkxqTnpJTHJnVHo5UmhWUW5fRmhRNUhUX2NoeVJ6bzZmTXVSY0hxN2pNWVdjMWt4SGN2ckdB0gF_QVVfeXFMUGhJRmcySGFlbkdnQXNnZkZRX3luMHZ3VklmcTNrZENYTWtJSVhWSjFpanQzRS11N3BHQXFfVHJsWlZRMHJNSkZsM0w2ZGxZM3VLV1M1OXZOUjFOZHpqNFZ2M204ajdBLURaTHJXSUJiNFF2XzJjSm94VGJkVktnVQ?oc=5",
+      "date": "Thu, 31 Dec 2026 11:12:33 GMT",
+      "description": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
+      "category": "vulnerability"
     },
     {
       "title": "After Google breach, Anthropic thwarts hacking attempts as AI security fears grow - Ynetnews",
@@ -31,30 +382,12 @@
       "category": "security"
     },
     {
-      "title": "Rethinking cybersecurity, data protection and trust | Hindustan Times - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa29Uam5lcHFfUVAtVWNHSUJnQ0hlOGgyaUE5MUdycWNTaW0xWlJXUWRHUjgwUUlLcldzWlFNYXY1U2gxLVA4Q1RGb2R0UXhnd2pMRmxqbUlCNFRfMWhvNmdkS1FvckhrWGVQVE5TdV9Hamc5RHhjXzFLbm1BSnBLNkJHYy15OEJqTExNWE40TG94T2g0aDA1UUhXeVBlT3ZIYTFVcWMwWWRHa0ZYSWxQdndxZl9ZNy1oWThEN05rVU1FNlXSAcgBQVVfeXFMTVEwMEFvdjFNNGtyOG1pUWlwRjlLWmpJRHVCUHNuZ01ucmxWVkQ3anVIMnpNaFFFNDgwYk1sOTltdWNWdThXYXh2ZzcweTZPdnN4S1NwenhuLW03UW5KNVBheUlpTWo3NXNQRFhDYV9nQXdvZGhrZXJvUVhRTzVweUp5VGdsYUNhR2FpdTduQnZtRENDREZ2N2NYMEtHTERRLVQ2T01RMHZqeXVTWWxYU3YyLVBMOHhlbkk0SFpxakcwNXU5WTVQOTQ?oc=5",
-      "date": "Thu, 31 Dec 2026 10:44:45 GMT",
-      "description": "Rethinking cybersecurity, data protection and trust | Hindustan Times Hindustan Times",
-      "publisher": "Hindustan Times",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yRHk5eUVkRmcwX1lBRzZnNk9NR0xRcGt2blhPQUhKM1Q0ZHVNUUNmdWJXeGFPX09DUjZBaFAyOUZQVmxLenNYY1pneVE5UWVtVXNoWWtmZzY3SHNSaXVEVlFn0gFnQVVfeXFMT0x1bm5HMXJPc0ZzSlJKcUFrTWw4WmJjWFRSVzNaWWZpYTRFMlJlMENBWmI3c3FOMXlqc0g3cWlpRUZoZjlhM2RzWWRFdzNiUXFqVFFVZHJyNVduWHcxSV9OWmFJNzA5cw?oc=5",
       "date": "Thu, 31 Dec 2026 10:37:33 GMT",
       "description": "Hackers Steal Customer Data in Cyberattack on Xchanging Affecting 30 Italian Financial Firms CyberSecurityNews",
       "publisher": "CyberSecurityNews",
       "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Tui Airline passenger data accessed in cyber attack - Travel Weekly - Home",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVkEtOFdiOXByVzZncHBfblJnNXlxVXBUV29yVFpzS0g3LVA4VDFTWlA2dEQ3aWxELTUxQ2dEWDllak5oQmdEOG00cGdELWRrMlhqaHdKREgyRGtuUzZDSllMWVcwQjREakF5SDNhcVFKZ081OGh6VkU2VzI3WGdJUmdZTGxZd1l6bEFRMg?oc=5",
-      "date": "Thu, 31 Dec 2026 10:12:00 GMT",
-      "description": "Tui Airline passenger data accessed in cyber attack Travel Weekly - Home",
-      "publisher": "Travel Weekly - Home",
-      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -76,6 +409,15 @@
       "category": "security"
     },
     {
+      "title": "Basecamp maker 37signals reports breach affecting about 76,000 accounts - Hacked.com",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3MXU4cWVjcng3UkhzMGtNalFJNmlzbVFjLUFmS1ZXdHZvVWRaWThINkoyVjlWOVBfajVYeUdjQ2hxTVZhTHVXNlUzRS1CQXYwV1lfcU1ZeFRGaHp4T3FpU2JoZkRIVHpSSnNVNHBpM1VPZ2N1Tmc?oc=5",
+      "date": "Thu, 31 Dec 2026 10:06:51 GMT",
+      "description": "Basecamp maker 37signals reports breach affecting about 76,000 accounts Hacked.com",
+      "publisher": "Hacked.com",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
       "title": "Blackboard confirms breach that hit seven customers in six countries - Pasquale Pillitteri",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmpjM3U4WXhSb3hmenc4SkdGeVVrbUN1U3djUWxXYWE2QkxCeG9hSHlwYnVrbnNEYTJhUWt5N3ktbE1iZlI5cThVUnlrbjFyTDJQY3pYb2hXUHY1QndBdnAzTEFuUGRtbUtOX0lxbW9sSk9GUEFxbWFkeXdvUXBGbnVPeEdnNGhoN2d3V09xQjhlTnBYYjZMSWs5bWhITHBhNEE?oc=5",
       "date": "Thu, 31 Dec 2026 10:04:01 GMT",
@@ -85,21 +427,30 @@
       "category": "security"
     },
     {
-      "title": "A Year in Covers - Cyber Magazine",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1h6b0t0aWV5eHUwZ0FFQllramJSQlRDaTVoOU9ldHBLNkhhM1hYRmY1M2M0QTJPMzN1azAya2txOGZzMGUwdHpzSFhSbEVtdzEyaDU3cGdfSEx0SWQ2RGVpeWVrTHJNYlluZFY0dnBENXZZMnNWX1J5RU11dWhid0sxVDQ1amlkSDRvVzNzdw?oc=5",
-      "date": "Thu, 31 Dec 2026 09:47:00 GMT",
-      "description": "A Year in Covers Cyber Magazine",
-      "publisher": "Cyber Magazine",
+      "title": "Artificial Intelligence Threatens Internet Security: The United States Raises the Alarm - FrenchBreaches",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVzBsSjVtUU9FSmVIYTJOU0RUY3lJVmpJbHlMSlNVdjl5MlI3cVV0dEIwTjRXYUNzaFZON0xGTjhaUlNTNXVyVWpRWW50SFhiSDM5VExyOTFwVTdaY25RTkJaS0EzSnNWN1JNMTJLVkVoTjlDYWZpUnlxTjJUYXc1OVpDck9RUVpuOWpWejRJYlhjWE9OTzdR?oc=5",
+      "date": "Thu, 31 Dec 2026 09:21:00 GMT",
+      "description": "Artificial Intelligence Threatens Internet Security: The United States Raises the Alarm FrenchBreaches",
+      "publisher": "FrenchBreaches",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
-      "title": "UK cybersecurity agency urges action to strengthen online data security - Free Malaysia Today",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ3A3dVpCOVZGRVFYZ1hCNk9aTFNfeXp2MG1mS2daMjhFUzZic3lkM0c1cGFwUXhJZEN2aXM3YlpVYi1yR1M5SVNOQllfa0lxaDBJMVgxazA0d0w5NUo2VC1zUUdpUHpOckJXNkp6MWVTSXBzSXFLejBMQk5yUnkyeEhCTVFrV2lZNkNUb1dqMWk5UElfT0szMEZTeDhIWGZGSmI3U1RIel94V0lQWjJjbC1GNk5YZENpaUJCLVROT295ZTZhYUtkSkRCZw?oc=5",
-      "date": "Thu, 31 Dec 2026 08:59:00 GMT",
-      "description": "UK cybersecurity agency urges action to strengthen online data security Free Malaysia Today",
-      "publisher": "Free Malaysia Today",
+      "title": "Italy's Brunello Cucinelli says data stolen in cyberattack, receives payment demand - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTNOUThscVJTUW8tVzVuOXFORmlYUVBqTldWX01YVHVJYmpVWGYwcFdmN3VaVXRrWXpFZEQtbFdtNzZSeTE0Zm5DM2k5VXNyczZkd3VmdmE1LXdtcEQxYUxGYTZWVWIzRFpaSUhSa0d6VktSU01CYmhYR0Vuc29reHhnd3JhT0ZQOGpqRzZzcldxMHlkbUMxbFoyUHBMM200Unl6NVJualpReExsZDRzdEMyNG9ubkhBMmJuWg?oc=5",
+      "date": "Thu, 31 Dec 2026 09:19:34 GMT",
+      "description": "Italy's Brunello Cucinelli says data stolen in cyberattack, receives payment demand Reuters",
+      "publisher": "Reuters",
       "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5T0VIT3VKODEtcDNuajRKZmZubDFHZ19ERVJBQVVUdFBSSnFmMGVrcmp1V2RUTVpITGVqNUgyR09QM0MzTVB2QjZPSk94YlRtaUlZWGYtakVBeUtfTllWRzA1cFAxVzBH0gFuQVVfeXFMUFFmMkRIWlJLYUpyUEUydU8wSUo5SmhJV2w1VlVuWXdmOGFfNG1EaU1mMDNRb2ZpMER4eXRsTkJSRWx6QllVekp0SnB0ZENWeGpRSXR4QjNJQTR1Z2UycHQzQ01QQXpta1R5OGs1RlE?oc=5",
+      "date": "Thu, 31 Dec 2026 09:12:33 GMT",
+      "description": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -130,39 +481,12 @@
       "category": "vulnerability"
     },
     {
-      "title": "Basecamp and HEY data breach exposes details of 76,000 accounts - Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSWpJT0E3M04zMkk4aVF3ejFCYkg5bG52SWRGRDRhUEdnMUg5SWNpTXcxLXRBeHRxNTFoNHpDM3BEbXNfcDNUb1BWWDNmUGZVazJkLVU4YWh1bXBYR3l4WEhjZEw2N1hqREZqNjZrRUNfeXpQaVNNQUdhN1F0T2p0bk45eTBpaFhSa3Rz?oc=5",
-      "date": "Thu, 31 Dec 2026 08:47:56 GMT",
-      "description": "Basecamp and HEY data breach exposes details of 76,000 accounts Pasquale Pillitteri",
-      "publisher": "Pasquale Pillitteri",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "ASN Bank Limits New Accounts Amid Dutch Cyber Threat Warning - Global Banking & Finance Review",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXhqSkZ4Wlo0dHpYSGZuT0d1TWdaM3lDQ2JyTVgxRDVHNFZQU2RkYjR6WXhvbEZkYnFEX0xWRnBfUENXQmRNbUl6ZS00YzBJT3dvQW1Xd3NrVDZ3RU9ma1Z3azBEY0FhYTVweld2bkl6c0o0T1YzMFpCX3hSODFqVjZFNWdtYnJrM1A4MVNxQTRlV05LZDVQQjhMNGVjQnNw?oc=5",
-      "date": "Thu, 31 Dec 2026 08:46:43 GMT",
-      "description": "ASN Bank Limits New Accounts Amid Dutch Cyber Threat Warning Global Banking & Finance Review",
-      "publisher": "Global Banking & Finance Review",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
       "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
       "date": "Thu, 31 Dec 2026 14:04:19 +0530",
       "description": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
       "publisher": "The Hacker News",
       "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "Tui customers warned passport and bank details were compromised in data breach - The Independent",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQmR4RXNsMzcxYXhPYk5oeXN0dkxGTHJaLVVlUXlMc2xIeW8wU2RTTkFzTTRncXIxdEdSV0Vtb3I1am05ZkMyOF9LUDNtNEVnVFpmcG1UWU5zVmZTSmRGdlhSWHVkZ1hoR2Y5VlFIdG1teXVNOG9CMVphWHQ2VVBYeHVydy16YWRMcnRhOFkzNTVGMExSSGNxaVpNMFhDR0huT1U0ZjFR?oc=5",
-      "date": "Thu, 31 Dec 2026 08:30:00 GMT",
-      "description": "Tui customers warned passport and bank details were compromised in data breach The Independent",
-      "publisher": "The Independent",
-      "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
@@ -184,12 +508,12 @@
       "category": "security"
     },
     {
-      "title": "France Cyberattack Wave: Prime Minister Warns Government Will Pull Services Offline - Tech Times",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV1ZrVl8yRERXZ251b2s3TEpURkFUUUdkZkNXT1JlbVEteWVWQV84eThDUk14cm5NVHpVT1ljU1VOSTRsdzR4UXM2VHNxOXEyN1haU2l1em5Dc2NOa1dqdndlS19FRzBHR2R3eEpVOFZfQ216bjAxWTVoZkUwSTJXWHl0NExvSV9TVFRsTU5nWnByNTdVSVFOUV94dEJtN1BvY3BwS3NEc0MxcUFDVGRFbGxaMGFnd21nNnBqX3dleVdPRWs4OWFCRmE4V1dVUEhYR3cw?oc=5",
-      "date": "Thu, 31 Dec 2026 07:50:32 GMT",
-      "description": "France Cyberattack Wave: Prime Minister Warns Government Will Pull Services Offline Tech Times",
-      "publisher": "Tech Times",
-      "sourceFeed": "Global Cyber News",
+      "title": "Travel giant TUI hit by cyber attack with customers told to stay alert as bank and passport details accessed - The Sun",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT1dGYVJnd2hoUi1TbVlxMUtkdlE1Mk5xbFZQOFpwajQxMnY0WWh2TzFyU1NzRFNlX3czcVp2b0ZTclJzSmFjWkpnb0xWaGJyQnBVcklrVUVEM0hUeVlTaUdTOER3RWEtaG9IbHNEQThNU3Z5MW5KQ0tzWFZiSWhBcUF5R24yMlk5NHA0Nl9DWQ?oc=5",
+      "date": "Thu, 31 Dec 2026 07:29:00 GMT",
+      "description": "Travel giant TUI hit by cyber attack with customers told to stay alert as bank and passport details accessed The Sun",
+      "publisher": "The Sun",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -197,15 +521,6 @@
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmlGZlRBczBQd2V3b083dmtHRDNoc3FqMTF6eFpTTXRJWUVadVJUdGhzRkVuenVlbkVQb25oNTFFdGk0Y0VtaXZzZnJMbWw5RERIOXhQVXBleWtzcWJhOVF5TDd4RzhtNnVzRWxhSUpDdTdfWGZFOVBiWkFiWHJLRGhBSXdwcXkyaVEtQWtac3Rrel9RSHFDaWM2Rkg3dlVPejRLUk9GTHZlcXZKb3RIdlpRdUpfdDVMZC1ibDgydnNYNWhBVWlYWHF1YWxBM2VEcV9OS3JaUGtSY0JfWEV2eDJWbFFrc3R2blN1dkpKeHBZaTVa0gH6AUFVX3lxTFBVRDliSVgyd1BKTDNWa2cybjUtbjJSU3FxOGlOLUtFWWZaUkM0Yk5CTzZfd0ZkTUlvLWJtNmJvYVhlNTQ0cnVXcThrN3A3aUhtQnNZTmEzZ3JDaUJpU2EyYk9PSlJHRTVHQjlpYjdVSG5IVU1qVVM5TkFEaTctYzhVeVpPWlZOWnZVVlVlWjJ2THZiOVZqQ3JVSU5nUFFISm9FbEgxMzJVRkNxcmhDTHMwVWFIVkVMWlNyV1NMSjVlUTdtV0JHOXdQd0MyZDRTYmI4TTV2OHhYU1d3RW9IbHR5dlNoQXcxaVVBZFFTdS01ZTBPeXpEelJDX0E?oc=5",
       "date": "Thu, 31 Dec 2026 07:11:11 GMT",
       "description": "Zoho flags security breach involving customer records; passwords, application data unaffected ET CISO",
-      "publisher": "ET CISO",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Cyberattack on IT provider affects dozens of Italian financial firms - ET CISO",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR3NxZ1pPNDBpNy1oOWllTkVENVFLMnp3OVJtWEFzWkZ0dkZtSmd1UFJwMmNtNjBEbmZBQnhFZWtEcjlQMlJUVlRDX0htdnlVNUozTDVqMy1QOUwtYkE4MEpPV2wwbG1CbUJuNEpyd2dOajFDMEFBajByN1VNUkxyNHotY0VENnVYQU5PMTZMVENqNnRNVjJmN3BERFExaGM3cGxQOFpKcDlsZXI2UWt4OGpmX3ViLVlxNXJ5ZWdxNWZvOTN3ajhlay1LMWtOcVhlUlBxaDR30gHbAUFVX3lxTE0tSlhBdTRhQXF5dDVLWWhKSTRzTWxmN2Y4TGtTeTBGcE9YNTdQemgxSW4wSnZxSjlOaER6RDBiMXcyMTN1cFJQTGdla0JqMEwxZVlRb3dlamhQSThxdkVjMmZ0QkRjdi1mNm1OQV9NNU9wMjhDa1VrckVDSmhBYjlnbHUyeXQ0UWNpUUUxallvS2pfOVNmWmFTVHNyMk5xVXJxaGhXSHpQSXN0cG1zS2tfcF8xcVhZbDdaOVBBZ2RkdGNqM1dsdkVMTHZ1bmJMcW04QmhPOUlSbFJJWQ?oc=5",
-      "date": "Thu, 31 Dec 2026 07:11:10 GMT",
-      "description": "Cyberattack on IT provider affects dozens of Italian financial firms ET CISO",
       "publisher": "ET CISO",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -220,326 +535,11 @@
       "category": "security"
     },
     {
-      "title": "ClearFake Amatera Stealer Deploys Hidden Chrome Browser After Stealing Data - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVbnJGSXgwdVc2ZXpKMjJaMnN2d0pUdXRhQWNXQmpIcnhkbUIzWFlmcmFJTVhsZHlLTWNXMFJULW12NU82aXBlZ3VyVmxVOUhheHBBcF92WjBTbi1lNFNzTlVFSENSREXSAWxBVV95cUxOb0xzOFNHQTFsQ0JfUnRKNnFReFlhbW9kZ1BEb2JVYXlhRnRLajRzRUFHVmVWMkdRQmdMYXh1LTNjV1JrczZTaFlhQ25fb2ZORU9GcVNVYU1tcmtBNkZBSmFBLTlPYXJoQkNYR3U?oc=5",
-      "date": "Thu, 31 Dec 2026 06:47:33 GMT",
-      "description": "ClearFake Amatera Stealer Deploys Hidden Chrome Browser After Stealing Data CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Factbox-Asian financial firms tighten online controls amid cyber threats over holidays - StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGMzQl9BcHJ4UVZySWhRSVQ5WkpRd0dwdnVnTnZxTmloZERVQzZFU1V4YUlSVDhEUjYwN21LNkxTenF0SHBraUtVWGZ6ekl2TE5JbW1aQWt3dGxsUVJyNDJzX0RBTmpaZnhKdGxSdjhKUWZMOTZLb1dRNlhIX0toR0Z1ejhySFVwS0hUTlRIb0RNRXBPNDdhXzFZeGdsdnBHeGc3a0gzTE01bVZZOTJZWEZBZmJBNTJnZTZyYnJCMy14V1pzSzF6aFFoQS14NnptbWVXcQ?oc=5",
-      "date": "Thu, 31 Dec 2026 06:14:08 GMT",
-      "description": "Factbox-Asian financial firms tighten online controls amid cyber threats over holidays StreetInsider",
-      "publisher": "StreetInsider",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Over 7 million Texans personal data potentially compromised in Baylor Scott and White Cyberattack - Cybersecurity Insiders",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVGxHVGtzdUtDX19Qem5aaTlxMXhpWUoyN1Nyc0tIeXBzWjQ0cTdWTTU3ci1IeTFCaC1TNHI3MHJJQlRNSFdNb0dpVThVdlJkWnF2bUFXY3Z6S29yekxHcERyRDRNaFZUR3diZW90RFlkX1FGdmFHR3UyMkV3RFVtMmwybm40eXZSOGtObzZkanUyS0YzWkNLZzJoMmp4ZG1lVHNfeUhzNXU4UTlZU240bkxWU2Y0VEJDSHhUXzF6QlYyT0k5cUdEMmFjNjRoNnVHVVpJ?oc=5",
       "date": "Thu, 31 Dec 2026 06:12:51 GMT",
       "description": "Over 7 million Texans personal data potentially compromised in Baylor Scott and White Cyberattack Cybersecurity Insiders",
       "publisher": "Cybersecurity Insiders",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Zoho was hit by a data breach after attackers compromised two employees' accounts through a social engineering attack. The copied information may include customers' names, job titles, email addresses, phone numbers, company details, subscription and re - Instagram",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81ZlNKSVRPMndPblhrZU9YYkE2MDJra3RxVFdHb2RCMXNYbzJUUGg5Nk51ZTJFMTg5WTZlMldyLWJPaWhoZmo5bHdMWFJtbG1jVmc?oc=5",
-      "date": "Thu, 31 Dec 2026 05:42:16 GMT",
-      "description": "Zoho was hit by a data breach after attackers compromised two employees' accounts through a social engineering attack. The copied information may include customers' names, job titles, email addresses, phone numbers, company details, subscription and re Instagram",
-      "publisher": "Instagram",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Woolworths Hack Puts Australian Cybersecurity Stocks In Focus - Yahoo Finance Australia",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON2syYkZNMWVzOHVNcm9VelhkdlQwQnlCWWUzUlNUMlJMc0JwN3VsQjkyNGpTR2xvb183VjEyT0tHUVA0d3BNbWx0UkdQaS1NVXJ5aEo3MEQ2SnBMNUFUSGZUNTk4SkJWaDVNcXpoYjVHTDBxa2pBZFB3WXdtVVRKZE91Tzd1eC1TaEU0S01RWlpXR0I0LUpoRF9B?oc=5",
-      "date": "Thu, 31 Dec 2026 05:10:00 GMT",
-      "description": "Woolworths Hack Puts Australian Cybersecurity Stocks In Focus Yahoo Finance Australia",
-      "publisher": "Yahoo Finance Australia",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Cash is king again? AI cyberattacks give physical money a new lease of life - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ3RlLXFSLVVmYnhnRWlaZDZJS0pPTWhsUGhaalQwWmlzX29LMC0zQV85NFZ5cnlzcGVkUzFuQzJoZHBMb2F4aHZXaEpVQmxHaWtmamVyaW9xNTJuY3lJeWNUcmMtOGMtZVhsd1ZfaFk5WkJYZHF2dzd6WHZTVkZPVnF1SVJzY0p3WjVsbkNxeTA5Q3hGbE9WQTlPN2JGRy1KcjRmc2psekF1cnBmT05NZjJ0QUUzc1R5dVHSAboBQVVfeXFMTkRvalBVdnZNRWJJU3F1WlNVZ2RzTDloY193dnpIbEJjLVpvQlNJaXVTY3NLTnBrS3pLb1hNMXdBUkVuOUZfalBVQXlEWHRTZmxBaFBJX3pGVWVZTEk1UjBVems2Y3U3OEJCVEZDVWtYOWFEd0JndXlCUVgzcGx5bzcxWV80NFhQWVE4Z0NfYVQxemoydjdqenZ3dnRIY1FSMnZ3anlaZmg2S0FyZXFTNVpRQi1yY2pCRWJB?oc=5",
-      "date": "Thu, 31 Dec 2026 05:00:23 GMT",
-      "description": "Cash is king again? AI cyberattacks give physical money a new lease of life South China Morning Post",
-      "publisher": "South China Morning Post",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Korea considers cybersecurity agency amid hacking wave - The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WTTI3S1NneF90eUNWUmtZMi1RM3JOcm9TTG9fVWxQS3l0R1F4Wmp2QmhIVXRiOGVCQWMwTmxkanpaLS1MX0x0ckJEdEVqT1czcmhMSmxjWQ?oc=5",
-      "date": "Thu, 31 Dec 2026 04:45:11 GMT",
-      "description": "Korea considers cybersecurity agency amid hacking wave The Korea Herald",
-      "publisher": "The Korea Herald",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Linux BunkerBuster Flaw Lets Hackers Access SSH Ports Blocked by Firewalls - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56ZG1HUV9iX29QMm1YX016djJyTVAydGtWZjgydkdWaGxBZklIcEF3cHprOF9YbW1rRTRDYklwOTd6a1RBSHI2NDI5WUxxUzN5THJ1dlVmY2hxTGlFUEw3TnhCNDjSAWpBVV95cUxNOFNobW45UTYxdE5JS1BVTlhSb2NQUnFTYkNFaS01VUc5VWUyV2FUYW5qdDdXN3ZDUWVrYUx2UkJVQnVyYWRQLXY5UzF3WlJwU1dQVkhWZ3dhQ25JVUxUZ3dzS2YtaW1Ma3Zn?oc=5",
-      "date": "Thu, 31 Dec 2026 04:37:32 GMT",
-      "description": "Linux BunkerBuster Flaw Lets Hackers Access SSH Ports Blocked by Firewalls CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfaGctaXNLalFqd0R4dEhwMEhUS3pmYlhnZlgwYzl2Ul81QUMyOEFNV3czbkNMZjZpMGFZY2xrUmpYbzAyck5fSGVTTmIxdUVtVjVic1g0R3EtU0HSAWBBVV95cUxPRzUzRTVkMmVldjEtZHQxUWZiMWJZemdFTFprM3lMVVdDYURSMzRTSWJ5TFBPZkdKNk50QzZ1dTNYeUJWRlJhSlNwazFTZXp2ZE5lMGRzSkhSLUtWQXBzdFA?oc=5",
-      "date": "Thu, 31 Dec 2026 04:32:32 GMT",
-      "description": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-      "date": "Thu, 31 Dec 2026 03:49:07 GMT",
-      "description": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says Reuters",
-      "publisher": "Reuters",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "State says personal data compromised in cyberattacks on government servers - WJHG",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYlMtQnJ5cDEzUThJcVI1M2RZWHp4T0FVb01BYUJ6M2M4SmlaMHRrWjAzaWw5UGhBMWNCSVozc0pKc29KUkVncDNTZ0s1eWNwMWJqMzNRc0VFUl8xeEM0MU9YR1RoOU1raThWX0U4VXQtWFJPLXMtQTBjOVN4b2wwRXNKVXd4cUxRNmtJY1JJQ21wenlhVURRNm9DRlZhZXJzZTBz0gG3AUFVX3lxTE1QWXVNZjZPZ2Jsem1QbUotQ0JTMzdCcVFWY29rZ0xjV3d2Q0YyUzA1dWdoeWJRX3Z3bFIxOVlMU2lhMzdVV3lQZmlLMlNmNDZuRjA2VmJjZDF2SGV3dnN5OGJxSE9lVTFSZXlzNkl2RFgyMUFfZFVjQ2VQREd2a20ycFhOMnFJREttMGhRQTJPVFg1MV9yMkhZcXdpczYtNnpKOUtDWGE0dG5wbFdkWnNMMy10My1Gdw?oc=5",
-      "date": "Thu, 31 Dec 2026 02:18:00 GMT",
-      "description": "State says personal data compromised in cyberattacks on government servers WJHG",
-      "publisher": "WJHG",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "date": "Thu, 31 Dec 2026 07:47:50 +0530",
-      "description": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "eSIM নিলে কি physical SIM বন্ধ হয়ে যাবে? বাংলাদেশে কার জন্য ভালো - Trickbd.com",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fVGp0NkVCXzZFRDlSZm9QZFpaajQ4UDlQV1oyZ3BNeG5NU3h3WmxoWWlIa3Fwb1VRSXFRUDNUbmFUVTFLVV8yZTc5NzFhS3VzQmlr0gFYQVVfeXFMTjNQd3JNb2tNS3J4SEFsVGFRWkZyQjNSOE9rRXpOZzFvc0ZxRjc0RDNQSWU0UkhFdHdvckxHMHBwa3JVZ08weHRfV3pyOVNudk0xS2REdTNfTA?oc=5",
-      "date": "Thu, 31 Dec 2026 02:16:56 GMT",
-      "description": "eSIM নিলে কি physical SIM বন্ধ হয়ে যাবে? বাংলাদেশে কার জন্য ভালো Trickbd.com",
-      "publisher": "Trickbd.com",
-      "sourceFeed": "Bangladesh Cyber News",
-      "category": "bangladesh"
-    },
-    {
-      "title": "UA 'cannot confirm' if student, faculty data stolen in cybersecurity breach - Tucson Sentinel",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQVNQdFFRd3ZSQ0xkSTlKVVprR1puNFdwU3JhWC1aZkI1cXRpU1h1YXFxekFuOTJ0ZXVBVEF3X19ydHl3ZU5iYzNJcUk3YklWU3EwME4zbGdVc2tfdXVCV090M1d4MVJvazc1OEg4Z1pTa01hLU1tdXBmNTB1THBXSWFBbkhEcDdfUDFQTVg4VXp2NnVJTUtnWDdkTlZramtGZ2pScGQxTXR4NGJKOEx4OFlQTGpWMTJMSjVHRzRKYlZRY0U2bEJkZ0o4T1VrZFROaGZz?oc=5",
-      "date": "Thu, 31 Dec 2026 01:57:00 GMT",
-      "description": "UA 'cannot confirm' if student, faculty data stolen in cybersecurity breach Tucson Sentinel",
-      "publisher": "Tucson Sentinel",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "date": "Thu, 31 Dec 2026 06:48:44 +0530",
-      "description": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "date": "Thu, 31 Dec 2026 06:44:13 +0530",
-      "description": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "Hackers Hide Malware Servers in Nike and Facebook Logos to Steal iPhone Passwords - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yRHpqZnY2QWs1TXdwdnlnV1daOFhmNHFJYV9fX2t2U2JubzlqS20tRmY3N1BHT3hoOUl2NXZ5Y1QzUFBsRzcxc1VIU0tRaHk2TzgxTm4wX0ZwWHhFUUlWcnFreXFNTW5pX3VkSUVR0gFzQVVfeXFMTng5amhhblFtVzlyNkRNb0V6M1lFWi1jOG9GTDdHNU9QUTRuS3dCcWYxRzdqQWg5Y0tlZlhiY3ZNWjBJOVFSQm9HNzJyS2FyVG8zYVFmRzJQd1lxb0JhZTJ0eHY5OFFTSVh3cldSN2xwSlVrRQ?oc=5",
-      "date": "Thu, 31 Dec 2026 00:51:56 GMT",
-      "description": "Hackers Hide Malware Servers in Nike and Facebook Logos to Steal iPhone Passwords CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Empower FCU Discloses Data Breach; 345,000 Reportedly Affected - CU Today",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanN6VHpmbTJiUGxMT3c2NTN5NndVZm9WNENIQXRkdG5DY1RkSmFILTJVRzRNRVB5VWhvVTloWU9JdzVYMDV5V0wwUlNKVUxLX2xUWTNBNTZVX0NZRWdGbTB2Y29xZnA2SHljZk0tS2FNZ3ZKc2xkajJIRERJa21yWUp0QWFnWGRSRDFDT0E4QWhvOF9PLUxabXAtZVdISWs?oc=5",
-      "date": "Thu, 31 Dec 2026 00:36:24 GMT",
-      "description": "Empower FCU Discloses Data Breach; 345,000 Reportedly Affected CU Today",
-      "publisher": "CU Today",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Cyber attacks have shut down billing services in TN and KY cities - WBKO",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHp6ZGVEcFNwcTVMZFBmNWExZ0NmTjdJc29CVGZ1LUw5TGNoVXpEWDdBZDFLNWhLTUJhLWg1bVdKUEpCcnVNR2dEZ3FnT1hPQlF5bjAya3pVXzZCa1A1cTF3cW1RdWd3R2JYSU1rbHdMb0o0d3FlT05iZV9BNUdpZFR3TWY5ZGx3NHdBVDRLa3pIRlpHMm8wTFNvNHBRdw?oc=5",
-      "date": "Thu, 31 Dec 2026 00:01:00 GMT",
-      "description": "Cyber attacks have shut down billing services in TN and KY cities WBKO",
-      "publisher": "WBKO",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Five cybersecurity predictions for 2027 - Hacked.com",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ubDhOc1lxaU50dmpxRXFQSVdjTHVsR1A2RmxSSzMtVElIUzcwVTA5NGkwTUJhVGVRNHRnc3I0YU10UUtxZnY5T3pGVzg0SWp0ckZjRnl5ZGNncU1nblZYaw?oc=5",
-      "date": "Wed, 30 Dec 2026 23:23:42 GMT",
-      "description": "Five cybersecurity predictions for 2027 Hacked.com",
-      "publisher": "Hacked.com",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "SQDC website down after cybersecurity incident with supplier - Montreal Gazette",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ25haXY5bGZiNmEzS0JuWE1MVFNHWGY4WXNRdzhVWjdoaUpqcE8xOEdqQTAzX0l4Z0Fqb0NvQ0ZCZFdDUk5tbnhWZ1JaeUpxWEtnSElZSXBaQW56ZXVUdzF5aGNTOEsydGF5TDdVRGg1SFMtaFZfUV9wU29jSy1OR0M0N05tY244U0tTWVJyRkI0eW5vbERDZHBINkhyUVFYcW1jd2c0NFBqUmdKaUtv?oc=5",
-      "date": "Wed, 30 Dec 2026 22:53:55 GMT",
-      "description": "SQDC website down after cybersecurity incident with supplier Montreal Gazette",
-      "publisher": "Montreal Gazette",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "date": "Wed, 30 Dec 2026 17:47:28 -0500",
-      "description": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
-      "publisher": "BleepingComputer",
-      "sourceFeed": "BleepingComputer",
-      "category": "security"
-    },
-    {
-      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcXNGSDlwT05LNWVFQ0dqWWk3Vm5pX3R5QXNYYXNJakY4NldkRmh1Nk1QS0hXVjgteEZLb3dMNEtxZFc5cWRyNGpuay1ZZXlHVkxhbHNEOXl4NXhFLWFKTE9KWmhocnVzQWZ2ZFJmOThPTmRNMllBTDhKMUU1UkNvVExZYmg4QU1nUDJ0bjROS2JaSHNCckIwaUpkSXRBV2x2RzdYSVpEVG4tMmI1MERJbGpELWlraDVYdGZuUmVEZkk0TEh2Y0FOTWt0dE1BNXJsYmRLektWa2hybGgxZW5FaGZmbTVZWXllczhMenJzMA?oc=5",
-      "date": "Wed, 30 Dec 2026 22:42:00 GMT",
-      "description": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ MarketWatch",
-      "publisher": "MarketWatch",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Monroe Township Police Notify Residents About Data Breach - News12 | New Jersey",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNC1UQVdxLVpqWndLQXJaempaRkFrVjdMZFhsYWJVMVNhTWhNVzFtVk1ROTFPeEtmcE9aaTZlTGtldHQ1S3puY2JFTk5CWjRaX25jbEpWRlBLZGx6TVZ4UkdSMC05Tk1MM1ZPdW5zQUlsd015UkZtcVBJZWtNd0Z2ei0tRzlOX1Fnc2xucjRlSl8tZUpyYjQ1Q04zUWsycXM4QVdHMU9lM3FnWTB5QlU2eUtoN3JJQlljdWZzcw?oc=5",
-      "date": "Wed, 30 Dec 2026 22:18:22 GMT",
-      "description": "Monroe Township Police Notify Residents About Data Breach News12 | New Jersey",
-      "publisher": "News12 | New Jersey",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Italy logs more data breach reports in two months than in all of 2025 - Pasquale Pillitteri",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSzdBZnNsWkM1RWxXU3NUMjduUEltQi1FOUdXUzVkMGtEOHktRGc5ZzhLV084Zk5NWDMxWGtLZGNaY2JhN09TaHFld28zdGJDQ0dsaHd5cEp0bjlBYWZ6Y2RaQ2pyek9TWU56WkVJNFc5X3V1VWxzckNmWHYtTTE0Zk80aWZkcXFFUWpXM2JXZno?oc=5",
-      "date": "Wed, 30 Dec 2026 21:25:59 GMT",
-      "description": "Italy logs more data breach reports in two months than in all of 2025 Pasquale Pillitteri",
-      "publisher": "Pasquale Pillitteri",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Cyber attack hits Spanish Football Federation: new breach raises fears of data leak - Goal.com",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSG1hZWdlNUstUUlTQmp4eEc5Vk1LaURwRGpRMWNXY2JsQW9vSHZOb0czTTVSbkMzbHg2c1dQdnVlcS1OczNyTVkwdkFVQnFYSUNRUnBjVG8wdndtbm9RcmNRSmlKOE1VaU1GVElIdTRiT2Z5OXNzRkRRNTFVWWZZZHB5T3Bna3EtcjI3ZGJ0UjB0WDFSaVZ3MTkyT0VqNzMydWgwdlNXc25IWVBtUHJOaEdzb19ZNmVoVEU2VHZIVVVNLTFvdlBTOGJiTQ?oc=5",
-      "date": "Wed, 30 Dec 2026 20:44:44 GMT",
-      "description": "Cyber attack hits Spanish Football Federation: new breach raises fears of data leak Goal.com",
-      "publisher": "Goal.com",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "US banks increase cybersecurity spending as AI-powered cyberattacks accelerate - Beinsure",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfcnRubEVtV2h4bmkxOFdiSnc2Zk1zV3h0cUlpS3lxWV8yaE1HdWNPUW9zNWdQVlNwNXQzejRtT2lERS0tUG0wNkJmZGV5a0ppMFVIRHN1RDlQaWYxcnpoTkE3dV8xcnJpRTlON1g0OHBLb3dBZWc?oc=5",
-      "date": "Wed, 30 Dec 2026 20:33:57 GMT",
-      "description": "US banks increase cybersecurity spending as AI-powered cyberattacks accelerate Beinsure",
-      "publisher": "Beinsure",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Rhode Island cancels New Year court dates after cyberattack - The Record from Recorded Future News",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16NlRmVXNrNm5ZYlBsS3pHQ0ZIXzRXUTZxTlpBNnRuTFdYR1FiRVNDWTZqM0VRU1NIV0wwZmVoQTdJRkhLYUxsTWdfZFFxdkZVQUNWV3Jkc3d5elpOXy03RnFTQnB4bTZfbzhEUDhFTVZ6WThRM194UDZwcw?oc=5",
-      "date": "Wed, 30 Dec 2026 20:06:35 GMT",
-      "description": "Rhode Island cancels New Year court dates after cyberattack The Record from Recorded Future News",
-      "publisher": "The Record from Recorded Future News",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Cybersecurity firms are turning away new clients as surge in AI-powered cyberattacks pushes them to capacity - TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNemtYUmhoUHhBdUR5ZmdZdVEyLWdwRld1WkNTYjdFb0llTmxlZVBNaS0zWW9FTUN3ZjlmV29iRlBuY0s1SFBlclVBUW5WRUV5a3AzTUVJdE9sZURxdTBpbXlMZmdVTFpXVGRZaXhiRWp6OGdCODJCZXE4Uldva3M3ZjItbGNzZG5ha2xONC1NVHVZMW5Za0hCbEVORFdsMXRJYzN2SDBtTGVBdFJMZ3lxUTFFTXlsLU96dFRBNzNMdE5lMjI2elBBQ2I2cHBHMlBtdk1YYkZsUmtVQVUxRExlVQ?oc=5",
-      "date": "Wed, 30 Dec 2026 20:05:00 GMT",
-      "description": "Cybersecurity firms are turning away new clients as surge in AI-powered cyberattacks pushes them to capacity TechRadar",
-      "publisher": "TechRadar",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Cyber attacks have shut down billing services in TN and KY cities. Here’s what to know - WSMV",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd0Z5ZXJkZGh3ZzlDZl9Kd3JfQWc0Y2lkTEwzREV4Z18waUlnZ01qRXdHSE5xUTZwc0dISE1GWGtuUkJLSl9EdG1tb21kX1BRczYwRWNlMHVadmpleDZvbTVSQ2lLWTYyNEJ6VE9FbFYzZk5qZTNrZFRJc3dxQVV1RERkUFdZQXBTV0J2ZUczYlZldXVBTnR1MWFNWG14WXZrV0F3OXZ5d2tYWFU?oc=5",
-      "date": "Wed, 30 Dec 2026 19:35:00 GMT",
-      "description": "Cyber attacks have shut down billing services in TN and KY cities. Here’s what to know WSMV",
-      "publisher": "WSMV",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Banks across Europe and Asia tighten cyber defenses after AI-driven attack wave disrupts services - CEO Economy",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaU1hSmlGZHAzWm1ZMmVjTklzX2VGdWp4NDg3MkJ4c09MY3ZCMFFiQlljSGpUaXlMdUxPcTBGdXlOc0plQXR4cXVieHBHMHBRMWFORnpvQUNGRkJFWFJfSUVDZS1ZU3paRENPWGRBa0diMzUxN1BUSzduei0ycmI1d0NsUGFLMXQteTExYzB3eUpCZkcyYXZkREJkZXJfZXl4bHB3?oc=5",
-      "date": "Wed, 30 Dec 2026 19:26:55 GMT",
-      "description": "Banks across Europe and Asia tighten cyber defenses after AI-driven attack wave disrupts services CEO Economy",
-      "publisher": "CEO Economy",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Deloitte Japan confirms data breach affecting 1,604 recruitment records - https://www.big4news.com/",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSMmZJTTFEVkFaNnl4bVhmTGllQnZ4dUQ1SEUxbUpHbWs4c3RNalM4elNRNkQzRlRXRTI4VENKODF4cHZ0YnRBVXM4b1lYYzlHN3BrMUs1ZjNqcVFiQWZRNTBZbldUM3J3cUV0UTJCdWFEM28?oc=5",
-      "date": "Wed, 30 Dec 2026 18:44:27 GMT",
-      "description": "Deloitte Japan confirms data breach affecting 1,604 recruitment records https://www.big4news.com/",
-      "publisher": "https://www.big4news.com/",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "CLIMAX INC claims cyberattack on Fujifilm and threatens to leak 17.5 GB of stolen data - Escudo Digital",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTZ4NDFQazkweTdRb0J4QTRPVkxZdmwtUEtJa09nb294UmR0MmVkalpRSnY2Q1NyMm1lblh3cVptVlJUWGpydkRTOFVxbGNtdTdmTktCeWNJeWJ6eGNCUXV6WVdsODZoWl90N2hWRWRwODQ5Mk9Bc3NHMEdBeVRZeHBueF9UV19EU1o2ZHVaaG9Ia1QxdGRrUXphU2NrTXpJblJnYUdHWjZWRTFkMGU1cmVqam1nSWlkeC05ZEFULXQ4WjU3SlAyZVNBNEpOYTh2MUVV?oc=5",
-      "date": "Wed, 30 Dec 2026 18:18:24 GMT",
-      "description": "CLIMAX INC claims cyberattack on Fujifilm and threatens to leak 17.5 GB of stolen data Escudo Digital",
-      "publisher": "Escudo Digital",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Cybersecurity’s New Job in 2027 Is Protecting Revenue - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2dIMExLV1hjQ21MT2pfMWF5UEJxZWpBWDctZ09oOS1nRGxoQTM0RDMxb3NxeGs0Z2hCU0VwZE5BOXFZemxTOUdiRzZzRFhfUkIyWjVmMnN5QXFLN2ktQXluaElmRkRtOWFyYklHZXFuMGpSLTVORUZ4b2RuRXNnMm96R1JJcnBadUFVVGNwSlQ2X2NaNV8xSXVGOA?oc=5",
-      "date": "Wed, 30 Dec 2026 17:59:51 GMT",
-      "description": "Cybersecurity’s New Job in 2027 Is Protecting Revenue PYMNTS.com",
-      "publisher": "PYMNTS.com",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "The worst hacks, breaches, and cyberattacks of 2026 - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTkI0bTg1Q2hEVGs1b1pLWlpULWRzdmFYWllPVnJMdHZIVFJxUFFhUEtNOUdsQTRhNVNxT1UzcDZrMWlNekJNc1V1N1pkT2FWUHkwa0l1Vy1HQW5MVHRRSmZoQlRrYzJibWFobktEU3VPcmRnV0U5ZUFSWXdxWFNuYmJocXMwZUFLZzR5eg?oc=5",
-      "date": "Wed, 30 Dec 2026 17:05:00 GMT",
-      "description": "The worst hacks, breaches, and cyberattacks of 2026 TechCrunch",
-      "publisher": "TechCrunch",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "The biggest data breaches of 2026 and what the numbers miss - Hacked.com",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TUkM0MXpnbU53dS1HYWZ0QldTc3lGS2lmanVYMjRWZUREOFdfRWZaenhGNEl1ckIwTkprVV9FTi1rdmlYQ2RaNWUwRGtWWGFUeVdXOXAzQzZoOFVKa1lEa1ZTRmJOX2t3Qnc?oc=5",
-      "date": "Wed, 30 Dec 2026 16:40:04 GMT",
-      "description": "The biggest data breaches of 2026 and what the numbers miss Hacked.com",
-      "publisher": "Hacked.com",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     }
