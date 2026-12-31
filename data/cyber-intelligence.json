@@ -6,7 +6,7 @@
   "catalog_version": "2026.12.30",
   "catalog_date": "2026-12-30T15:51:05.4745Z",
   "total": 100,
-  "updated": "2026-12-30T19:37:19.231604+00:00",
+  "updated": "2026-12-31T06:29:55.908540+00:00",
   "note": "CISA KEV lists vulnerabilities known to have been exploited. It is not a live attack map.",
   "vulnerabilities": [
     {
