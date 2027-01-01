@@ -1,12 +1,174 @@
 {
   "academy": "IMRAN CYBER ACADEMY",
-  "updated": "2026-12-31T20:10:26.428954+00:00",
+  "updated": "2027-01-01T01:37:08.371374+00:00",
   "total": 60,
   "news": [
     {
+      "title": "Idaho Fish and Game reports data breach on third-party vendor website - NonStop Local KHQ",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONWV4UzVlbkRrNlFtSmxEU00xcEtGYzVHVkIxNENlcnBDd29fWDdsV1p1SVlOdlRSV1FhSjQyZHp3aEZyR1lrOXhHWHBjM2RzU3lEZGxjUjBoNzdVemd4M2RwVTRaNXM5ZU5MbHVob0hlOEV2OUt6aGt5MEU3MWdFRTVzYjBzeERkMG5aVjRTVXJlcUVGSS0waVBUUTMxNGd6T0N3RnRIbUVsekp2aDRiVTIwc3VzNGkwTXBmYUp2dVJxbXRWVFM2VkQ0N1gxazZsbGNwTDV4azVaLTN1ZENwUXJmdU5NSFVDWTBR?oc=5",
+      "date": "Fri, 01 Jan 2027 01:14:00 GMT",
+      "description": "Idaho Fish and Game reports data breach on third-party vendor website NonStop Local KHQ",
+      "publisher": "NonStop Local KHQ",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Cybersecurity expert shares best ways to protect data following BS&W data breach - kcentv.com",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZElGaldSQlVrR1F5Q2piUDVJaWEyVUVvaS1Mb1pqc201UmpzNGlwYUhGMHBPR3lHaEt3cUhZbkxlUm1KaUNSbUN5Q18wdGdGakttVDRFbU9XRnEyQk5DUTR0MnlhekJyNVRQTGs0dWxpR3M4MGVhdTVuVkF2bEVrZW5vQ1BFdUhUdzZLSFJwUTBfblVWaVhkazdBVVQ1RmI2bFZUWVpZX1pCMzQ5VWhkR1h0T0cwX1dFMC1hVzh2OVFIZUJKeGgtWG8xMjIxSlJMX2tESGN1U1ZwamUzZFZoQ1pCY2FJQ0FHZWdzRm40LXFrLVl4QjRmWE5n?oc=5",
+      "date": "Fri, 01 Jan 2027 00:34:32 GMT",
+      "description": "Cybersecurity expert shares best ways to protect data following BS&W data breach kcentv.com",
+      "publisher": "kcentv.com",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Virginia declares cyber emergency after hackers reach SNAP card data - Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnNsZUVUWEVrWHZoQ0VWQ3ZDejRCZE1jTVJlckdsOVgtb25oZEVGUFdxUmxMeDV5M01iQTlwaktuN3NlLVMxamdQOXo2RE53YjNIcUtkMjlDZXhNVHZQRG1RRjFHNTZMalRoc2lnYXZpdmtHUVpoaDF0M1lOZzZGcVpiZC1OYWl2N3dJcFJpRDRGQlRxclRneHdLV0w?oc=5",
+      "date": "Thu, 31 Dec 2026 23:20:16 GMT",
+      "description": "Virginia declares cyber emergency after hackers reach SNAP card data Startup Fortune",
+      "publisher": "Startup Fortune",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Billionaire Lew’s Peter Alexander, Smiggle retail chains suffer hack - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSUxDSnhrNFBQQUVZTjM5c3kxTUVzYjZqM2R4allCT19fcUlwV3g2LWZvNDZDd0gxa3FqN1lTWDFkUTh1SDhSdkZaUjIta2xFSDdtN2RHUW5sUHVrbnhQVUlXZ1NlMzVDb1IwN01MM1R6dGJBSmNFcm9wcF9OcEFGUHNIVjNkLXpYem1wMXlKWlVfckVDMUVIX1c4amk0d3BqOFp5NlFCdk8wUFZ3Zjgtb2VVSUFEMUNFcVJPYU9oUVNpVlVzbGo1LUVIQ0ZfaTN4QkpFN0M2WmIySDNzNk1INS1LWEY1YVp2dllCTGdMb1hBdDc1U1JRbnRn?oc=5",
+      "date": "Thu, 31 Dec 2026 23:17:00 GMT",
+      "description": "Billionaire Lew’s Peter Alexander, Smiggle retail chains suffer hack The Australian",
+      "publisher": "The Australian",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "TriHealth's computer systems breached in cyberattack - WLWT",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5",
+      "date": "Thu, 31 Dec 2026 23:15:00 GMT",
+      "description": "TriHealth's computer systems breached in cyberattack WLWT",
+      "publisher": "WLWT",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Datadog confirms leaked employee credentials gave hackers access to partner accounts - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTA5ZGRRcksxN1dIOG42YU1wUkdKVk1GSktDWGl0UnpLc3NjMG9mSmFBNzJDdF9TNnF0NmdSeVJ2M3Qzd2VYRW1Bd3JXN0ptN1h0R2o4Vm9sUk51UzBtNlJPX2VTVTRpSjMxRnZsNDdVRTdrTDRsQ3ZkbkZuUEhSSk83cDg5aDhIVXd6NGV5X3NGWmQ4SFdoeDlERTV4Q1JROE5QRUhnaS14cmdLS0tlY3cyaU5hdF9ja0V3MW9R?oc=5",
+      "date": "Thu, 31 Dec 2026 22:59:00 GMT",
+      "description": "Datadog confirms leaked employee credentials gave hackers access to partner accounts SiliconANGLE",
+      "publisher": "SiliconANGLE",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+      "date": "Thu, 31 Dec 2026 22:27:29 GMT",
+      "description": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials Reuters",
+      "publisher": "Reuters",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Data breach exposes abuse histories, mental health records of Oregon foster kids - OregonLive.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPalNvVE5BREpzaFRuTnhvc2RSR2V1anB4cmV0R0RQWko3Rl9FcjJYREJfa3JMSy0yWWlndXJNZU9sR3RVcXI4V3VaMUg1MlZGc2JMb2IweEdIWlhnaGJZUGNhM2hxeVJUYjc4RUZUMlZxdDg0ZWU2M2g1dzgxRWo2dnY5U2Z1bVlmT254Q3VXb3pjdTMtcUhMSFJWTWVIUVVIeEg1SXNxZUJtU2hEcU9TbE8yMXBrZm9FdTk0THN2RjhSVGxD?oc=5",
+      "date": "Thu, 31 Dec 2026 22:27:00 GMT",
+      "description": "Data breach exposes abuse histories, mental health records of Oregon foster kids OregonLive.com",
+      "publisher": "OregonLive.com",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Datadog discloses breach of partner data, stock slides as hack details emerge - CEO Economy",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeFhsYzVnb0lCVkdlR1lBQVVLc3dFajFxWS1VeGtOZ01jLVBvbUhvUHlLVnBFd3hIZmVRZ2Eya3I3WVp0dklNNlRFeC1GNHB4TkVWM3BUeEhoZTM4MkZtd3FObHFveEFiSTVZcUdjemlNLXR5OVpMYmJmU1ZibVBjZTFMUDlzTE9pT1ZEQVJYMFdENmVMd0R6WldkU3RrdDNrbVE?oc=5",
+      "date": "Thu, 31 Dec 2026 22:06:19 GMT",
+      "description": "Datadog discloses breach of partner data, stock slides as hack details emerge CEO Economy",
+      "publisher": "CEO Economy",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Mycar latest to be hit by cyber attack, customer details compromised - WhichCar",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWZuQjdHNl9jR3A5MDMwZHpzMDV6UER3TXhVaE5WVl96eGZDelpaZURyRjlCb0lWYS1MekpGanBoR28xVHlmX3c5anNyOTlDRVVCUEZsSU5LZ01XMWtqRUhSN2w5Zjlvc2tTVXdXdTlEUEoyR0JPVmREblZXYURYdWV5MjRJRG1rNDdoVA?oc=5",
+      "date": "Thu, 31 Dec 2026 22:04:36 GMT",
+      "description": "Mycar latest to be hit by cyber attack, customer details compromised WhichCar",
+      "publisher": "WhichCar",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing - CNA",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb2Y3eWhHU3UzSjVBbEJRbTNLODRWSUZCSGR4cFJFNV9ITXJYaGF5eVZsLThHZmFkTlNqZkFTNTR2X096bTZicDh0ZnZjSDUyakt5UnZ4YUtVQlcxcnVCM1M3bnJhYlVKU2VsWm1rTXY1Wm9tUS0tOTlvajEtMUtQck5BRHBMS204WVJkNTJQajlqNHZRci1hQjZxTDE?oc=5",
+      "date": "Thu, 31 Dec 2026 22:00:00 GMT",
+      "description": "Commentary: Thinking of stashing cash under your mattress amid cyberattacks? You're worrying about the wrong thing CNA",
+      "publisher": "CNA",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Ontario's new data breach rules take effect Jan. 1: What happens when your personal information is exposed? - Yahoo News Canada",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVFg2c0MzRVlvQURaa3F2bUhjeTR6Y2FNZGJmQnNxZDd5TUxjbXlNR3dlaWJ3RXVBVzVfLTBFLTdqeTZjaGttUVpCNC1LZkFwYnl1aTZreEZqblJrbU9oeGhreV8tUjNIdU55ay1wN05zaVphamxIcGJXcDJIM2RqdWJ4bFlZd1JVM001NWZrdE1sLVFiMTZMZU96U0tFdEJDS0sxSjVMUDZrbkNFZ1dQb3MtdDZGamlWbnpmdVJZZG9rNlVYSEtoVmxoaWROQVIwQlNJcVExWjd5RjAy?oc=5",
+      "date": "Thu, 31 Dec 2026 21:17:39 GMT",
+      "description": "Ontario's new data breach rules take effect Jan. 1: What happens when your personal information is exposed? Yahoo News Canada",
+      "publisher": "Yahoo News Canada",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "CommSec cyberattack exposes customer IDs after third-party data breach - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmtMaVFma0REQ1NtSXd2SkJzdXd0TGRnVkgzX1hLTE9USVpZeTZVMWdfdlZ3UXg5VUtwX19pcWdXRUxKRXlBaFIzeUNhc0xkaW81TFJHX2pSVVhMX1FlbGxDcVNVTnlxRWc4bjFYc2p5d01OdVc3RVlneFltMzdseXhlcTVFUEd4ZUNXdXpxSXRLVDdtUkxVOXh3VlppQQ?oc=5",
+      "date": "Thu, 31 Dec 2026 21:02:29 GMT",
+      "description": "CommSec cyberattack exposes customer IDs after third-party data breach Beinsure",
+      "publisher": "Beinsure",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "date": "Thu, 31 Dec 2026 15:56:54 -0500",
+      "description": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "publisher": "BleepingComputer",
+      "sourceFeed": "BleepingComputer",
+      "category": "security"
+    },
+    {
+      "title": "TUI Airways data breach exposes passenger passport and banking details - Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZllPRzBVWWRMN0VBOWJ2NFVya1VwUUFQMHlaTEFtZ0ZHcjVZczUwVFpmUzFnNFZyVnMtVEotbVZtenVweFcxUUFockllNlFlSll2dC1KUjZWSk9lbTNFVGg2R0tzM1lqY3pWR1RLLXZOa2xvRWdSOHNIR2FlUDBoYk5uR0V4VEVKZndESWh3NjdITUhBZ3FYVkhUZDBFQQ?oc=5",
+      "date": "Thu, 31 Dec 2026 20:52:28 GMT",
+      "description": "TUI Airways data breach exposes passenger passport and banking details Beinsure",
+      "publisher": "Beinsure",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Apache Software Foundation data breach exposed backups and credentials - CSO Online",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcEFVOUx5WmNhb2R3bk8zN1lZQ1R0dVZRNEJJTjVUTjRoSzktS3hybGFNX3ZHRl9jZlZmRmxEZG9JdUFrS2ZISHZ1ZW9QeWtfWjJTZjJfczJ0NmhHb0dqenR5c19UdHMwaDhzSjRib01WSHFlakszaUhuUnRwMzNSak42VV9kamRCdTQxcVo3TG5XTHVlWG5GaTV4MjV2MXFtZ25CM3dXTXd4SDJDZVJMeG9sdy1DNzEx?oc=5",
+      "date": "Thu, 31 Dec 2026 20:44:50 GMT",
+      "description": "Apache Software Foundation data breach exposed backups and credentials CSO Online",
+      "publisher": "CSO Online",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Baylor Scott & White experiences data breach | Dallas News Live - FOX 4 News Dallas-Fort Worth",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4VDRKX05fNm5fcVA4MElySEg3dlpVWEJqMzBoeEZkNThhT1MtU2NnelQ3azNMSXZ3VUpaWFQwaHJzbkNNbVV4T3Z3d3VLMUdrekdvblV6WlRRaWRJVmlpVNIBZkFVX3lxTE4yeVNmSFc1R3hpUWVLbmZtWTRjckY3MnFra0dBdXhyelB2UUVqWEp1NFZHZjYzTVAwOXN3WDM2OW9oZDZXRVNZLS1XOFJxaWdleVhXeG9sX0kyNEpqTFd6UDhINkZxUQ?oc=5",
+      "date": "Thu, 31 Dec 2026 20:10:24 GMT",
+      "description": "Baylor Scott & White experiences data breach | Dallas News Live FOX 4 News Dallas-Fort Worth",
+      "publisher": "FOX 4 News Dallas-Fort Worth",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Baylor Scott & White data breach exposes personal info of nearly 8 million Texans - FOX 4 News Dallas-Fort Worth",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGdBMjB0SWVFQ3gtcnplaU5yOXltVGQ5VUlCTWZwWkdNSklqbmliMlM3Z054LXdLLWViRTFlZmhCSmZRXzIyRmtKbDFmbGl1SU5hLVZQX2ZsUGZ6STdqMjYwclBCN09kUEFkUWU2WmIta19Dc3M3NTZFX1Z6V0NTVHFhV29BWk11MkVseFNobGRKZkcwRGlmTHJQZmJpUlRCUE9wZlpCZG1OUdIBrwFBVV95cUxNU3NyRDRXV2NjR0pEc1NDMWJXRjFXTWt5TVdzVGFCRnJVY3FEQVVjcFQ0S0dYMW1WUmdoY2J2QU1wQzNwcmpDQ1BQX1R6T0k4NEsyWU12dEhfWm9XRGlBQk55dzM0SVN5NWU2M2dUMXJ5UU85MWc2VjdWODdfSzBkWHJGbDNSeUpGczA2VVBIOUVha1ZNYVZyOTlzUmRkbE9XWVUybFJ4OFQwM2J3ejB3?oc=5",
+      "date": "Thu, 31 Dec 2026 20:07:18 GMT",
+      "description": "Baylor Scott & White data breach exposes personal info of nearly 8 million Texans FOX 4 News Dallas-Fort Worth",
+      "publisher": "FOX 4 News Dallas-Fort Worth",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
       "title": "Datadog stock falls after reported data breach as cybersecurity fears grow - Invezz",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONmppTkItUEIxODh2aEhTbHNsbzVnMHJaM3ItM05pa0NYV1hmSzVWdVVzeTRyUG1KRVNIR3lsV0F3YXdNQ3kxaVZOcWNuT3YzYlpNSXkzVDlWbldlTnZwd0E3X1ZUV1BTaEkxSFFwY2p4SjU4ZElpdzJBaFE1eXJqVG1RTXZHNnh5RUw3ekwxSHdYZTZmX180Y09sMkV3QnJ5bWkyYW1udEJlcUtXUEdfb0hEOA?oc=5",
-      "date": "Thu, 31 Dec 2026 20:07:24 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXM3UnlmUGxBNERXNHh6czZ3RUVaRWVIM3pxTmpQb3FacjlWa2FZRmRoV2xsVDVyT3lJTmlMVlgwa1BWRmNtTl9wbFZJbG5DSGpBWlpUNDVWbzVKYjZHemlJYU9mSEQtaGhzMUVrYnNTNXczR0RybmxHTHROUVRfUnFuN0hJY3NveXowazlTOUhEZ2h3TEVmTzVETWpoM2tScXpQbWtRd1BPdDAwZ3ZQdXYyRQ?oc=5",
+      "date": "Thu, 31 Dec 2026 20:03:22 GMT",
       "description": "Datadog stock falls after reported data breach as cybersecurity fears grow Invezz",
       "publisher": "Invezz",
       "sourceFeed": "Global Cyber News",
@@ -18,15 +180,6 @@
       "date": "Thu, 31 Dec 2026 19:45:46 GMT",
       "description": "YEAR-ENDER - Cyberattacks expose vulnerabilities in France's critical infrastructure Anadolu Ajansı",
       "publisher": "Anadolu Ajansı",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Basecamp Owner Reports Data Breach After Mistakenly Publishing Internal Key - Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUG81VV9oQi15NTZ2NGNaTjFaZDNjQ1ZNbEc3RE5EczNUeS1MMlVvbE5mRWc0aTJWaDFWUXIwMjY5TV9kbUxqV0lFQWVjbjZOa0ZUQ25GZ0FPQU1ZcjBuenJQZUExODZDXzZyeEJ4VnFxWTVzY2NsVzdhVDVFaTM3anY0LWlGbkZzcjVEVUdkamxPWFBENVlRc1NWRElzRWdtVHhVQklDaGFKQk5Xc3BRbVJaZmpRVmlJdVc2N3RrcmRyaVZST2g3SQ?oc=5",
-      "date": "Thu, 31 Dec 2026 19:37:12 GMT",
-      "description": "Basecamp Owner Reports Data Breach After Mistakenly Publishing Internal Key Gizmodo",
-      "publisher": "Gizmodo",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
@@ -45,15 +198,6 @@
       "date": "Thu, 31 Dec 2026 19:09:36 GMT",
       "description": "Datadog stock hit after a reported breach, as hackers come for the cybersecurity watchdogs Yahoo Finance",
       "publisher": "Yahoo Finance",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Hackers breached Datadog system and accessed sensitive data, The Information reports - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
-      "date": "Thu, 31 Dec 2026 18:32:35 GMT",
-      "description": "Hackers breached Datadog system and accessed sensitive data, The Information reports Reuters",
-      "publisher": "Reuters",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
@@ -85,21 +229,12 @@
       "category": "security"
     },
     {
-      "title": "Exclusive: Hackers Breached Datadog System, Accessed Partner Data - The Information",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWW9neUlUOFVzQnVkSkVpU2xmX3p1c21tX0RIZXd2M1EwdnBnNHhnaUxVc0lYcmlMVzc1czl0LXhQOTl4TTZOVUZCdEVTWHdobVlUOVQ0czRnTC1iMEdGXzdTZXNpODhTdWZ1TkR5dGxHcmd6ZUR6Mm5Fd0Q0VllUTGU1TXJVb2xkejI2QVlBNFRoOTJ5dU5MaS1tZG45ZzR2Q0J5c19YUQ?oc=5",
-      "date": "Thu, 31 Dec 2026 17:30:00 GMT",
-      "description": "Exclusive: Hackers Breached Datadog System, Accessed Partner Data The Information",
-      "publisher": "The Information",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "France confirms data breach at driving license agency amid wave of cyberattacks - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWdqMEJDUkVsUnNnUXBLdHIxQ0tEczkzYy1OVFhSZHcxSXNkTVpORWF2M0VaQTBhZllRYTlHRUFnYU9QbTJQbWdGWWgtZlEtb19JZDVyVWZBNlJRZGFUVzU3QzNrZFRWNVJ6NmxvNDRsb0lHeHdyN1gtS1BQYXQwWFNlRnBSenZDTWlHMGhKTldGZHFaNFA3dnlkOWh0VURaSm9HTi1qX0QzcjdEek1QYUE4dldNdlBGZ0M0?oc=5",
-      "date": "Thu, 31 Dec 2026 17:20:17 GMT",
-      "description": "France confirms data breach at driving license agency amid wave of cyberattacks Anadolu Ajansı",
-      "publisher": "Anadolu Ajansı",
-      "sourceFeed": "Global Cyber News",
+      "title": "GitHub Warns Security Flaw Could Let Hackers Hijack Actions Workflows - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Oa1c4MDM3d3FPdDVubUEwdkE5Ym03OF9TbDZOUWNpczhIS2M3TElCNjZGTktFcUdIT0hnY05pMWNNVHJGTHY1S1BzSVJzbnRwUDFQVXhwMUhjb2NsQy1FYUZXMWlqQVJzd0s00gFwQVVfeXFMTUxhRHhYNlFpUlZtQkV0dV9tX2VIRG4yY1Y3aGN4WnkxSVdmY2poR2xoNW9JVHBJN0xSRzBJN0dRRGFiZnhyUHVyYW0yWklZTlQyNnp0cHh1Tk1jTUxjSjV5LUxEV3ZKdzNVWlU1LVpUbw?oc=5",
+      "date": "Thu, 31 Dec 2026 17:22:33 GMT",
+      "description": "GitHub Warns Security Flaw Could Let Hackers Hijack Actions Workflows CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -136,6 +271,15 @@
       "description": "National Cyber Directorate issues new security alert Globes - Israel Business News",
       "publisher": "Globes - Israel Business News",
       "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "UCHealth Notifies Individuals of Data Security Incident - UCHealth",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFExclJ4cFJoemRHd092dkFtamVaZjhUb3phcF9jcmtPZC02WW5jUGtnYnBHQmlac1NpSEIzdXJENHdBMGpXRUUteTVrOFJBcFRKZUlfMTFGTDV5ek1pUm93U2hvckRYOXBkRzkwUFlVR2JndmxJSG5QYlRHemwwTVRMSHU2NFgycXRaR0NNS2d2OXM4M05ZdTJCSQ?oc=5",
+      "date": "Thu, 31 Dec 2026 16:16:13 GMT",
+      "description": "UCHealth Notifies Individuals of Data Security Incident UCHealth",
+      "publisher": "UCHealth",
+      "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
@@ -202,15 +346,6 @@
       "category": "security"
     },
     {
-      "title": "Wedbush sees M&A driving cybersecurity as AI breach reports rise - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSWRhQ1BFQW1CTFVhQVgxZFoxaTd5d210dUZKa2R6NGhNMy04dWJqTU1lU2JRRU1fVmhZMWx5NVBMdjFLclBrOTk3NEVORjRKbXNESGdYZ1RGdlVhRnpjV0x1TUNta1JKUkJCMkEtNFdrOE9IUDdtZVNXbGw1bVhRaDl3SnJBUEg0N1F0Yi1PU01YS3YzZ3cyaE43R2R4dHdpLXF6NHZHcEhrcFlRUVo5czRxOGJ0dlFlcGxVdDFJRnNGTkU?oc=5",
-      "date": "Thu, 31 Dec 2026 15:00:32 GMT",
-      "description": "Wedbush sees M&A driving cybersecurity as AI breach reports rise Investing.com",
-      "publisher": "Investing.com",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand - The Record from Recorded Future News",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsY0lfZ0plVGlxaGRMUElQYUhRNmhweWt5cVIxR0pubU5FY3VjZHZDSktmalRaSWZqMkJDdWVDNGpBNTRnRU9pWEpMaUZSM2lqM3haWjA0d2c3VkU1NlZnMU9la1UtVDc5alBFdjlXSk1NbFNJMlFiSWVB?oc=5",
       "date": "Thu, 31 Dec 2026 14:46:14 GMT",
@@ -229,39 +364,12 @@
       "category": "security"
     },
     {
-      "title": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSEpnbGxrdjVWdHh6dFpMR1ZYMHRGUG9SOWdtSUhoT3I5MTlpRnc4RmVrM1U0MXl0aXhwWXVhZGREVHBwcmtlRzNSaDR6a1c3VW1iSUotUkg4RTgwaW9QMWRXV3BsVk01MlVkT1dSX2RCcXJsaVdJNy1HSnpiT0lNUm9HMEFMZFVCTHlkUWVZSmZrS0lBSXMxOThFZ21rTjk0ZndJY010bTQzTi1sWWhObEV0YXBXRXk3Vm1ZaHpiOXc5NjFGeVAyTXRMUjhXUUNSc0Z4TmMzMGRKRjA0MW5oOFBydEEtRmtuT1ZfM2YyOXFGTkJEbmUtbdIB_wFBVV95cUxOZFlxWDBlRzUzNUhlbmZ2Ynh6ZlUwT20xUHVhN2EwZ1k0elpXQ19zRmFBQTZacjZDcG80OE8yRDVqeTRqYkxmM0tlSnpXckotMzcyRmhPS2dFUkZzeElZTUs2WDc3dEYyWEdMNV83bmF2YzRqQVNiN2pIcGczMS03VktqWlRhRmZUNXhGOEhNMVFWTkFXV0d4Sm1RMGFHR2dBSk9DZ2txak1FWWFMQS1VYTFrbVZfUUdjc2t3VnA2MjdQSmg1ZTlfRk01RjlURmwySHZJdnFITVpudEoyOElLNENxeUpjZjRPQzFPbC1MVmFOYW56b2diS21HT00zRU0?oc=5",
-      "date": "Thu, 31 Dec 2026 14:07:18 GMT",
-      "description": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services The Hindu",
-      "publisher": "The Hindu",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
       "title": "Baylor Scott & White Health Data Breach May Affect Almost 8.78M Individuals - The HIPAA Journal",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM1dsVF8yMGtYamh6T2JfZEtmdHRlOVdqTkdvaFVzZ2FJa2F0NTRJZVA2a292RVdQUHMyTHJGZkJmam9oMlFrUlFGelBJM1pLTEcyS3RaU1Baa0xuc2JxMHFfUFl2SEU3M3RINjQxUmppRDJXN2c?oc=5",
       "date": "Thu, 31 Dec 2026 13:16:50 GMT",
       "description": "Baylor Scott & White Health Data Breach May Affect Almost 8.78M Individuals The HIPAA Journal",
       "publisher": "The HIPAA Journal",
       "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Hackers Breach Airline Booking System As Passengers Warned Of Passport & Bank Details Exposure - Simple Flying",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRWGlMdF9iS1JhUm1KcXpQRUs0Y29HOUNaN3JKVUw0ZmY5ZFJfcnNVMC1NYnFMaVZZU3FMelM2aU1Lbmo1SkVVZjZJVVI4M2I4b3AtbG9hSFItNVZCNlhzeUVYVFNuNXdzclFyYUVUd3k?oc=5",
-      "date": "Thu, 31 Dec 2026 13:11:02 GMT",
-      "description": "Hackers Breach Airline Booking System As Passengers Warned Of Passport & Bank Details Exposure Simple Flying",
-      "publisher": "Simple Flying",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LUm9adU9pUWd0ZE1pLVZ6cWdLR3hxNGgwdlUtMTdSXzNGZGptRXdfLTFrMWozRWNXTEdWWTJpcVlEYVJ1VUxuejdJWUhSZmJMbjZ4S0lieDFZd3A1TzdUeFdTaHpubUFDekHSAW9BVV95cUxPSjc5X3ZjdlBNVlhfZmZ0aVJaNnZfbjZQREp1enJ3WU81OERKVkNyWU5DZlFfamtZT0xianJoTmFsYk10emk4VDhURFpsS3o0X01QYmRHdGo0UjlrT0VKVkhNcVV0enlaTng1bUxhTlk?oc=5",
-      "date": "Thu, 31 Dec 2026 12:57:33 GMT",
-      "description": "Google to Secure Android 12+ App Connections Against Future Quantum Computing Attacks CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -346,33 +454,6 @@
       "category": "security"
     },
     {
-      "title": "Cordlife suffers IT security incident; business app illegally accessed, Singapore News - AsiaOne.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1udmllYkNVSGJBVkxxYmhXN1c2TkhNeGxrcGhraHhDenpwaW5oVFVRc0JEUWRYd2FuMm5DbDFSTW9TSDJLSHlHVXpOOVFUdzg2VFhhalVnazhidnQySG1EY2RPWU1HUjdlSVdZSUxVaDI?oc=5",
-      "date": "Thu, 31 Dec 2026 11:19:53 GMT",
-      "description": "Cordlife suffers IT security incident; business app illegally accessed, Singapore News AsiaOne.com",
-      "publisher": "AsiaOne.com",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PbHk0Qm5Md25hMXNwUURLempSNVVOVDN1VmNzbDN4X2F1bnRnTUQ1Y19pVTZIUXBvUXB2UHF3RHJxTEJtdkxqTnpJTHJnVHo5UmhWUW5fRmhRNUhUX2NoeVJ6bzZmTXVSY0hxN2pNWVdjMWt4SGN2ckdB0gF_QVVfeXFMUGhJRmcySGFlbkdnQXNnZkZRX3luMHZ3VklmcTNrZENYTWtJSVhWSjFpanQzRS11N3BHQXFfVHJsWlZRMHJNSkZsM0w2ZGxZM3VLV1M1OXZOUjFOZHpqNFZ2M204ajdBLURaTHJXSUJiNFF2XzJjSm94VGJkVktnVQ?oc=5",
-      "date": "Thu, 31 Dec 2026 11:12:33 GMT",
-      "description": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
-      "category": "vulnerability"
-    },
-    {
-      "title": "After Google breach, Anthropic thwarts hacking attempts as AI security fears grow - Ynetnews",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wY2xzanBoLU5OQm8xSENCMUVJOGlOWUJFRnJQSXp4WFQ5TjZBWXRxNkhybllPdlgyWTB3M2FqRmdQWU84TmoxdmRDRnRSckNjdWV4MUhhOUFLREZZZEhYRXpMWTFITnNRbEhKUQ?oc=5",
-      "date": "Thu, 31 Dec 2026 11:05:28 GMT",
-      "description": "After Google breach, Anthropic thwarts hacking attempts as AI security fears grow Ynetnews",
-      "publisher": "Ynetnews",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Gandi: the French hosting provider with 200,000 websites faces a security incident - FrenchBreaches",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZl96NkZEZ0Yxc1h5RDdNeVU3S29DYUZBMGtnU3kxRUk4S1YtMFBjNkJzcUpVc1hzb19USlk5MndSZ180ZzRpTHc2cXlhblBuQlhOajN5R2tlQW1PYkRnSEdpVVVBc29QN0FMLXFtdDB5OHR0alRxTVVfRHNXZC1WeWMyaDU2RFlxN1RTR0oxOGJsNkJ1RlB2S2RQbzNNeXAzMFlLVlo2TFN2S1FiempubFVsOWVUYWc?oc=5",
       "date": "Thu, 31 Dec 2026 10:55:44 GMT",
@@ -427,29 +508,20 @@
       "category": "security"
     },
     {
+      "title": "A Year in Covers - Cyber Magazine",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1h6b0t0aWV5eHUwZ0FFQllramJSQlRDaTVoOU9ldHBLNkhhM1hYRmY1M2M0QTJPMzN1azAya2txOGZzMGUwdHpzSFhSbEVtdzEyaDU3cGdfSEx0SWQ2RGVpeWVrTHJNYlluZFY0dnBENXZZMnNWX1J5RU11dWhid0sxVDQ1amlkSDRvVzNzdw?oc=5",
+      "date": "Thu, 31 Dec 2026 09:47:00 GMT",
+      "description": "A Year in Covers Cyber Magazine",
+      "publisher": "Cyber Magazine",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
       "title": "Artificial Intelligence Threatens Internet Security: The United States Raises the Alarm - FrenchBreaches",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVzBsSjVtUU9FSmVIYTJOU0RUY3lJVmpJbHlMSlNVdjl5MlI3cVV0dEIwTjRXYUNzaFZON0xGTjhaUlNTNXVyVWpRWW50SFhiSDM5VExyOTFwVTdaY25RTkJaS0EzSnNWN1JNMTJLVkVoTjlDYWZpUnlxTjJUYXc1OVpDck9RUVpuOWpWejRJYlhjWE9OTzdR?oc=5",
       "date": "Thu, 31 Dec 2026 09:21:00 GMT",
       "description": "Artificial Intelligence Threatens Internet Security: The United States Raises the Alarm FrenchBreaches",
       "publisher": "FrenchBreaches",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Italy's Brunello Cucinelli says data stolen in cyberattack, receives payment demand - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTNOUThscVJTUW8tVzVuOXFORmlYUVBqTldWX01YVHVJYmpVWGYwcFdmN3VaVXRrWXpFZEQtbFdtNzZSeTE0Zm5DM2k5VXNyczZkd3VmdmE1LXdtcEQxYUxGYTZWVWIzRFpaSUhSa0d6VktSU01CYmhYR0Vuc29reHhnd3JhT0ZQOGpqRzZzcldxMHlkbUMxbFoyUHBMM200Unl6NVJualpReExsZDRzdEMyNG9ubkhBMmJuWg?oc=5",
-      "date": "Thu, 31 Dec 2026 09:19:34 GMT",
-      "description": "Italy's Brunello Cucinelli says data stolen in cyberattack, receives payment demand Reuters",
-      "publisher": "Reuters",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5T0VIT3VKODEtcDNuajRKZmZubDFHZ19ERVJBQVVUdFBSSnFmMGVrcmp1V2RUTVpITGVqNUgyR09QM0MzTVB2QjZPSk94YlRtaUlZWGYtakVBeUtfTllWRzA1cFAxVzBH0gFuQVVfeXFMUFFmMkRIWlJLYUpyUEUydU8wSUo5SmhJV2w1VlVuWXdmOGFfNG1EaU1mMDNRb2ZpMER4eXRsTkJSRWx6QllVekp0SnB0ZENWeGpRSXR4QjNJQTR1Z2UycHQzQ01QQXpta1R5OGs1RlE?oc=5",
-      "date": "Thu, 31 Dec 2026 09:12:33 GMT",
-      "description": "Anthropic Confirms Hackers Tried to Breach Its Systems Amid Google Gemini Code Theft CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
@@ -469,78 +541,6 @@
       "description": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
       "publisher": "The Hacker News",
       "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "date": "Thu, 31 Dec 2026 14:18:35 +0530",
-      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "vulnerability"
-    },
-    {
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "date": "Thu, 31 Dec 2026 14:04:19 +0530",
-      "description": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
-      "publisher": "The Hacker News",
-      "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "date": "Thu, 31 Dec 2026 03:15:23 -0500",
-      "description": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-      "publisher": "BleepingComputer",
-      "sourceFeed": "BleepingComputer",
-      "category": "vulnerability"
-    },
-    {
-      "title": "New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fX1RacWgwQkItaHdJWjNKUGo1UERsU1kxOE9WUk54NG1CSVZPZnY1NkFJSE9Gb3FiOTVQc1M0cUZSaUxfQTJqQl9Bc3lUZF9tNVE2SXF3MVR5SWxBVW5QekMzSjQxMzU3N2R0Z9IBckFVX3lxTFBJMVRXX05IbUZlTnBGekJRak9YRUg2bnBSS2U4cWV5SXB3bDBJS08tVVBDOFdPajdveUtDTFRxVVI5dEIwNHRmSzRNOHJlTE5oYTgzLW9BdXFUaFQxOVZDOVptb2Y0VGJzdDM5ci1pN3lBdw?oc=5",
-      "date": "Thu, 31 Dec 2026 07:57:34 GMT",
-      "description": "New Tarantula Stealer Malware Targets 30 Browsers to Steal Passwords and Login Sessions CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Travel giant TUI hit by cyber attack with customers told to stay alert as bank and passport details accessed - The Sun",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT1dGYVJnd2hoUi1TbVlxMUtkdlE1Mk5xbFZQOFpwajQxMnY0WWh2TzFyU1NzRFNlX3czcVp2b0ZTclJzSmFjWkpnb0xWaGJyQnBVcklrVUVEM0hUeVlTaUdTOER3RWEtaG9IbHNEQThNU3Z5MW5KQ0tzWFZiSWhBcUF5R24yMlk5NHA0Nl9DWQ?oc=5",
-      "date": "Thu, 31 Dec 2026 07:29:00 GMT",
-      "description": "Travel giant TUI hit by cyber attack with customers told to stay alert as bank and passport details accessed The Sun",
-      "publisher": "The Sun",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Zoho flags security breach involving customer records; passwords, application data unaffected - ET CISO",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmlGZlRBczBQd2V3b083dmtHRDNoc3FqMTF6eFpTTXRJWUVadVJUdGhzRkVuenVlbkVQb25oNTFFdGk0Y0VtaXZzZnJMbWw5RERIOXhQVXBleWtzcWJhOVF5TDd4RzhtNnVzRWxhSUpDdTdfWGZFOVBiWkFiWHJLRGhBSXdwcXkyaVEtQWtac3Rrel9RSHFDaWM2Rkg3dlVPejRLUk9GTHZlcXZKb3RIdlpRdUpfdDVMZC1ibDgydnNYNWhBVWlYWHF1YWxBM2VEcV9OS3JaUGtSY0JfWEV2eDJWbFFrc3R2blN1dkpKeHBZaTVa0gH6AUFVX3lxTFBVRDliSVgyd1BKTDNWa2cybjUtbjJSU3FxOGlOLUtFWWZaUkM0Yk5CTzZfd0ZkTUlvLWJtNmJvYVhlNTQ0cnVXcThrN3A3aUhtQnNZTmEzZ3JDaUJpU2EyYk9PSlJHRTVHQjlpYjdVSG5IVU1qVVM5TkFEaTctYzhVeVpPWlZOWnZVVlVlWjJ2THZiOVZqQ3JVSU5nUFFISm9FbEgxMzJVRkNxcmhDTHMwVWFIVkVMWlNyV1NMSjVlUTdtV0JHOXdQd0MyZDRTYmI4TTV2OHhYU1d3RW9IbHR5dlNoQXcxaVVBZFFTdS01ZTBPeXpEelJDX0E?oc=5",
-      "date": "Thu, 31 Dec 2026 07:11:11 GMT",
-      "description": "Zoho flags security breach involving customer records; passwords, application data unaffected ET CISO",
-      "publisher": "ET CISO",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "More than 100 UK public sector websites face New Year cyber security deadline - THINK Digital Partners",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaHc1cWdPVHZzOE4zRzg3SEx4STZUcWc0Z2xtc1drR1ZuaGI1cktGVXlIWWFoQkJSVnk1aW9uakhzZWtsb0FNMEVuaG53c1o4U05pQnhoalhmVmN0R0VyRnJQTFh1SkY1YlNObkxnUUo1Mk5KSXYxOFB4WXNxd0l1YW9zYmJPRWtMTjBRaWQ1QmkzazlheThzMXhqTXJkTVFwbGY1MlJuOU9SVENQaFJyeHpYODF5WU9iTmVhd2hkYXZZRkpBN1VQTVRMSQ?oc=5",
-      "date": "Thu, 31 Dec 2026 07:01:04 GMT",
-      "description": "More than 100 UK public sector websites face New Year cyber security deadline THINK Digital Partners",
-      "publisher": "THINK Digital Partners",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "Over 7 million Texans personal data potentially compromised in Baylor Scott and White Cyberattack - Cybersecurity Insiders",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVGxHVGtzdUtDX19Qem5aaTlxMXhpWUoyN1Nyc0tIeXBzWjQ0cTdWTTU3ci1IeTFCaC1TNHI3MHJJQlRNSFdNb0dpVThVdlJkWnF2bUFXY3Z6S29yekxHcERyRDRNaFZUR3diZW90RFlkX1FGdmFHR3UyMkV3RFVtMmwybm40eXZSOGtObzZkanUyS0YzWkNLZzJoMmp4ZG1lVHNfeUhzNXU4UTlZU240bkxWU2Y0VEJDSHhUXzF6QlYyT0k5cUdEMmFjNjRoNnVHVVpJ?oc=5",
-      "date": "Thu, 31 Dec 2026 06:12:51 GMT",
-      "description": "Over 7 million Texans personal data potentially compromised in Baylor Scott and White Cyberattack Cybersecurity Insiders",
-      "publisher": "Cybersecurity Insiders",
-      "sourceFeed": "Global Cyber News",
       "category": "security"
     }
   ],
