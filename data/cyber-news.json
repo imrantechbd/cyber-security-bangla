@@ -1,8 +1,116 @@
 {
   "academy": "IMRAN CYBER ACADEMY",
-  "updated": "2027-01-02T03:21:27.031571+00:00",
+  "updated": "2027-01-02T10:46:01.492343+00:00",
   "total": 60,
   "news": [
+    {
+      "title": "Breach Roundup: Suspicious Activity Disrupts Dutch Banks - BankInfoSecurity",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLThQV2g2aXZadmZoY0tiR1FKLUpoVzdDNjM1aE96WW5XazB2QWNibXV0RUNFZDNVZ1U5ay10VDQxcVhsajJRcnNzNl83aFI1TnBQVDRydXp0Q1hDV192Z1NFWlgzWXFIcnloZWtjMFNwN0lnZFhBS0ZNbFpnbmNSRTNQbU1heFVRUHo1RzhZNWtxQ3BLN3F5LVFyeDQ?oc=5",
+      "date": "Sat, 02 Jan 2027 09:28:31 GMT",
+      "description": "Breach Roundup: Suspicious Activity Disrupts Dutch Banks BankInfoSecurity",
+      "publisher": "BankInfoSecurity",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Plaud was breached. Were your conversations exposed? - yespress.io",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1dWJFSVVtbV9McFNSMFVRV0IzazNqdm1uZG1KUjZVUGZKSEZBUmxwWEplSVdld1VrNDlXV3dCbUtCYjR2b0p3MDBUaHBnVDg3VHhaSXFEUzRLY3R6dldPeG5RUnhRQlk?oc=5",
+      "date": "Sat, 02 Jan 2027 08:58:51 GMT",
+      "description": "Plaud was breached. Were your conversations exposed? yespress.io",
+      "publisher": "yespress.io",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Michelin Isolates IT Systems After Cybersecurity Incident - SQ Magazine",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15Qy02UVdRYW1tWG5RRG5tdHY3MnFZNUF1YVhjd2xwVjc0aVNrNmpUb1VxRW9TY2diN1VwU1NiNFlfOFhoOWU3aXpZMG9pdWo1MDZncWVsOUFzZ0sxWnlCVVBQWXhBSUVfTGNZbWdqUHFqWFE?oc=5",
+      "date": "Sat, 02 Jan 2027 08:37:24 GMT",
+      "description": "Michelin Isolates IT Systems After Cybersecurity Incident SQ Magazine",
+      "publisher": "SQ Magazine",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Major Cyberattacks and Data Breaches That Defined 2026 - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMXZBUEs0b1htREhOT3lQYW5KZ2pBWmJ4Z3hwanAyVjFILWpvRmNmb2VoeWQ3VHpuNmVGZnBLTVFjVEFPUi1SZDIwdVZGdkJKbTlJRGJHR285eG1pRndSTDZPRW56SWt4TE9sMUxmOGVEOGJ3eEp0NmZFZkg0NEJXajNvUmtDN1BHNXhrUXFDWUc0YmlFc0daN0piS3dYLV8yTDdoQ1BsV01KYlR3VWlVVGFIdw?oc=5",
+      "date": "Sat, 02 Jan 2027 08:16:00 GMT",
+      "description": "Major Cyberattacks and Data Breaches That Defined 2026 NewsBreak: Local News & Alerts",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Foxit Breach May Have Exposed Credentials at Up to 5,000 Organizations - SQ Magazine",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QSDF6SGhPVUx3TUUwRWRUV1ZvOEpiNUxyLUJrNVRJckE2UEpKRGluVVFpektNU3JKUXcxRWtJQVdDUjFQdENKbzdqSU5YM3ktTUZTX3V0blFNX0xyU2VHT3M0TEg4ZFJSNTVqbldBYzdlUGp4aUVnYw?oc=5",
+      "date": "Sat, 02 Jan 2027 08:15:52 GMT",
+      "description": "Foxit Breach May Have Exposed Credentials at Up to 5,000 Organizations SQ Magazine",
+      "publisher": "SQ Magazine",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Cybercriminals are moving faster. Can security teams keep up? - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRExKay0xaGdWNWtBSmdQT19WSkpGVkplVFItM21VTVh4bU15NDRPRVh5aXRxb3h3aEZNbjBFa19yYkM5dzhkLW05YzRQZ3JzSUJ0ZnZvdW9IRW1IdnRVQkFZTjJKdFNnVmJGd29COVF4X3pJem83c2c5STdVRXpXeHFBMHJwcmFNN21fblg0SHVtZ3cwbHd3cERfb3JZYVFq?oc=5",
+      "date": "Sat, 02 Jan 2027 07:54:00 GMT",
+      "description": "Cybercriminals are moving faster. Can security teams keep up? Cybersecurity Insiders",
+      "publisher": "Cybersecurity Insiders",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Cybersecurity: DigitalSignage.com Data Breach Affects 349,000 Users - Sixteen:Nine",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT0VIZU5IQTRVWHRWTWpOV3l4Q0xjWWhuMWpvSDlKbVY2QjAxMTY0UnJfMFU5VlBteEhhT2RGN0lWSHF2RzJTTGZ1R0hHMGNJeXdOU29FSHp4RHpLMVktRHI4dmlBWC14R0MzSm5qdDFSTWh4SjFsRWRGUmdfVnZIZlBRTDVweWFqRlhjTk9ZQUEzUFo4RWZyOTlRREoyajg4?oc=5",
+      "date": "Sat, 02 Jan 2027 07:32:45 GMT",
+      "description": "Cybersecurity: DigitalSignage.com Data Breach Affects 349,000 Users Sixteen:Nine",
+      "publisher": "Sixteen:Nine",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Veracode security breached, IT admin claims - Neowin",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUWQya3lrZGgwRVozbWdGbkRBSFUwSnNOcG00OUJGZnhXRUdVYWVkbllIS3NDRkJBZnJTbFU5RmxFX3pEaGtMWUFxY1lPcXNBZmU1bHp0SFhiWXZscElYUXVSUnA2VDJ5T1I4cGNVX3V1N3U5eHUzSnREUQ?oc=5",
+      "date": "Sat, 02 Jan 2027 07:22:01 GMT",
+      "description": "Veracode security breached, IT admin claims Neowin",
+      "publisher": "Neowin",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Fraudulent Hires and Identity Risk: What Security Teams Are Missing - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcjB4dkVLVVJ2eDk3NUJvTnhGZUlfdXo3S0h6SERNelhXelEtV2Y4cUpESWhjMXlyYWNqU2V2UUtwVGtCVzRKeEpabFRTUks0enF4Z0h4V3dwWFdDZDVhQjlaVDk5SjcybHlrQ3E2RTZMWUVaOGFjUTRSZm9GVG5MeVp5UE8wenFNS2RuNnZsMWNQMlhjbHFDaUhVaFJxbENqUVJZMERtTnJyZw?oc=5",
+      "date": "Sat, 02 Jan 2027 07:21:08 GMT",
+      "description": "Fraudulent Hires and Identity Risk: What Security Teams Are Missing Cybersecurity Insiders",
+      "publisher": "Cybersecurity Insiders",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Five Security Gaps That Open When You Change Email Provider - Cybersecurity Insiders",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDdhdEtQc1lybTQ0QXEwZ2ZjUW54a0VzSmRxVXdaWlh0c0owMzZ6NDcydWRiUFZYVDRCcUlTRlV1dzFwTHdSVnBnSU82b0NNRDZUeW93d1ZLRDZGNlplVXhWLUhBZFVyb1JBMXhIaVBoUF9Jck9NQlYtWEtoR2hZcExBU3RyWkN0WWRtWHBnaGFxWG50NlhoVGhlNTRzQURw?oc=5",
+      "date": "Sat, 02 Jan 2027 06:23:23 GMT",
+      "description": "Five Security Gaps That Open When You Change Email Provider Cybersecurity Insiders",
+      "publisher": "Cybersecurity Insiders",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Michelin Confirms Cybersecurity Incident, Isolates IT Systems as Services Face Disruption Risk - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOTjAxRVBLWjBhVUk4Z1pFVDN5WU9NQ25BYmJBR2FYZExFT2pIcENxbzZzYktvcmF1ZXdsRElOaXRXMWpqWjN1eTllMTZvWnAzcG9sSWlNUFNlbFI4S2s1WlpVcVR0eHUtN0JqN3V0RdIBdEFVX3lxTE1FUjFKRzhCT1VteDZuTDlCQ3NjVnZqSkstd3lFLUxtUnZvdUpKLTVnMTFIUXZVMWN0Wl92TXZPWklsVmpJNlZkVFlxcEdZQ0pIc3ZqaVpXd2xNYW9hSVVWeVlod0VWclVYeEpZQ1hQZTEzYkhV?oc=5",
+      "date": "Sat, 02 Jan 2027 03:40:34 GMT",
+      "description": "Michelin Confirms Cybersecurity Incident, Isolates IT Systems as Services Face Disruption Risk CyberSecurityNews",
+      "publisher": "CyberSecurityNews",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "TriHealth warns patients after recent data breach - WHIO TV",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlg1NWVkRm5VZ0FVMUJHbHJpeTF0M0l5SkRBMnd5RlFxZmdKRHFPQnNZZHBRQ0FHYzVwSFdEUm9taVptQUNOdVNHUDc0ZmRSM3UxNE94MDladWF2SFdaSkdPODhRRHRoWGZJZnZnMmppYTBNTnI0bEQzNGh6Yy1MVl81amVIOG9IR2FuVTBaVTI2NWRvWWZzV0pGUl93VWk2b19CNTdBTUVHV0NER0HSAcIBQVVfeXFMTS1oN0RxN0lsaWhRMTdMTEM5Yk16dm81VW9DZmJTN2lZRjlMcXhyclplVFhKMzFuT3NJcjh1cy1ZUDV4aWpVUlpIYlZjdEpKaVpKSUpTN0g2a3dKOVZIMTI1ZzFGbjBuX0xSY25WNzZoenVwUjQtT1c1aHA1cUFWN3ZQUU96SUxYVmt1anlTc0hpaHVzZUZoLXZBT2J1VWpBMXVHbmJOc1J1QS1TNWR4MFl3WWpEZld5Qld5QVF4UUZHemc?oc=5",
+      "date": "Sat, 02 Jan 2027 03:11:00 GMT",
+      "description": "TriHealth warns patients after recent data breach WHIO TV",
+      "publisher": "WHIO TV",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
     {
       "title": "Virginia Cyber Emergency: 3,000% Spike in IR Calls - shattered.io",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUS1saV84dFpXT3JwTHZwdlFKS0ZyWEFzLS1rR3NyWW9DczJGZXpKT3BCWVA1TWktQVQ0RmE3Vnc0SGZqT25reXFubUt4STVkR2NQZHhjS013TU1zMmF3SWEwT2lHSk04dzd0RGtnekh5ODhQclpNNmZDUDFFWGJ6NlJFdmdkSXNLbmc2Q3FXU2xURERlVmIyWWE0c3BrQmdZ?oc=5",
@@ -22,15 +130,6 @@
       "category": "vulnerability"
     },
     {
-      "title": "Trust at Machine Speed: Four Cybersecurity Trends That Will Shape Telecom in 2027 - The Fast Mode",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY1Z4R0puV0lSa0VQZm1NQ3BWTXducExISURRUm9IQVlrYUdSaHk4ZU8yQlFEUThXcXgtWWJTanJ1Mko0dzFZeHAtdl95N0RpRzhEVjhqeVpVVGlqaWVVbmlxem55OERxSVdsdS04TGRpSUxCSlV3YUplbkNYaUVBak93blkydXBBYlRnclZRVEZOWnF2WEFubDE3SHplYzQ2VnBfZkVNT2ZjajNiMWJqcTBmb0RnNGZQM3JRU19MWDIxQmVJTUtWMQ?oc=5",
-      "date": "Sat, 02 Jan 2027 01:31:07 GMT",
-      "description": "Trust at Machine Speed: Four Cybersecurity Trends That Will Shape Telecom in 2027 The Fast Mode",
-      "publisher": "The Fast Mode",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Data Breaches Mount over Christmas and New Year Period - Mirage News",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGhHZjFSTDBVTnRBdGlETVhVN3RmZXd4M2tRMm1SZzk2VU9vNGl2V2h3LTVqTlBiX1NMVW5mTkFxOHFIX2k5Nm1rX3pYbW1QTkhTMGlKbGVkbFVWQ1BvZENlTDhZbEZSQUVCVUNWdHpJR3o3Z1ZmZ0dBN095QWM1NlU3V1ZTd29JN2JV?oc=5",
       "date": "Sat, 02 Jan 2027 01:15:00 GMT",
@@ -42,7 +141,7 @@
     {
       "title": "Pennsylvania Small Business Cybersecurity Costs and Breach Reporting - finchannel",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYU5SSTJodFlPVkRTQTEwRzI3bGRnY0tWYjBGc3EzSUlnMWpuMmJvNkNSVHdwYmlMYnNmVFRickRFTVhtbi01WWtVNWlyT05nLUNuaWZNeTBsd1dhQ2cybS1JeEFXZUFNN3YyTlhBZEZOeTAxWllKdmFqRzlWYmhWTy1LRDVNVk1WOFNMLWhyc0FoZm93Qm9jb2s2RzdoWEhTeGxhejUydnZDeEpxbUJjclpOWXZLbV9zZVBlMVpUYXFFdw?oc=5",
-      "date": "Sat, 02 Jan 2027 00:11:04 GMT",
+      "date": "Sat, 02 Jan 2027 00:17:50 GMT",
       "description": "Pennsylvania Small Business Cybersecurity Costs and Breach Reporting finchannel",
       "publisher": "finchannel",
       "sourceFeed": "Global Cyber News",
@@ -55,15 +154,6 @@
       "description": "Cybersecurity experts weigh in after TriHealth warns patients of recent data breach WLWT",
       "publisher": "WLWT",
       "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Update after Aussie pharmacy giant hacked - News24",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPejRsYUpRV3VGb0VXcTBwM3VkM0dNUjFockY2SUUwNmdiSC1DelpMNXRZLTBkT3BhTG1La1ZwczBOQnpEVVVFUDltWlpxY3Z0b3pqS0xadElrMUNwYmZHbW1wcnRVN3Rmc1BMRzROeW1xdjhoZXR0Umd3T1pPei1Ea0kyYmZvQndLNjFVU3hxNThidkdtczNBdkxleFkzODdHRWFuVlBtejJ3TjlrWVlDN3pMVEZla3FwSE0yX2ZSQ21iTUhRb3AtRGE1U210SGtZZEcwc3E1bzF6MFZuYkh4R0UwLWF6bVFoLUJOVTJ1c1JfX2N4MkM2VmJB0gH_AUFVX3lxTE5EYWtrcEVRT004SUlqN1cxWkRjMGZKVjdCWTBpUnp1Q3U5SGx0WG9FQWdIel9tZ0JCOVQzTndnUHRod3ZjaTlCSXJhNEFDbGFHWGo5OXVEZmtMMi1rRUgwdWo1NXlfbXlZcTV5S2VFME1UejlaY1FrSGhYa0hHcDN4WU45ekc2ZXhUMTZEaGQyVnFRRWxtdEs0bjh2WDhqVmNpUFhPaUM4QVhMT2VBWXZyVUhYcXhpUnVwa0pyLU5wUXJ4RDVIZXpmYjk3ZVdrUjZyZWEteWRxVmQybkxadjVObVlvMURIWWUwSkdUSlhyMkNHa2FlVmwtR3R5VUVoOA?oc=5",
-      "date": "Fri, 01 Jan 2027 23:18:49 GMT",
-      "description": "Update after Aussie pharmacy giant hacked News24",
-      "publisher": "News24",
-      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -94,10 +184,10 @@
       "category": "security"
     },
     {
-      "title": "Multiple Cybersecurity incidents reported worldwide as 2027 starts - The Tanzania Times",
+      "title": "Multiple Cybersecurity incidents hit major organizations around the world at the start of 2027 - The Tanzania Times",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbU90cjkySmlUU0ZKVUhBTEc2aUd6ZVFNeDlHNEkxTGFaNWlEV1dVdVcwdUsyM1FacTdQWno2cE9zVmV1TVcyRE43ZXdWTVZjVGJmOGptX0FfbkNHRE9xc21icXZsRlBrckxfTkFncUFtQUhzRl83NU1BXzgxc2pIbVItNS1nenlWWmxvdDVoYm1wQVM1RElNa0FfbjNQV05RNC1GY004NVA1bW5DYjE5RTBpSUtpSjR3YzVHMQ?oc=5",
       "date": "Fri, 01 Jan 2027 20:47:19 GMT",
-      "description": "Multiple Cybersecurity incidents reported worldwide as 2027 starts The Tanzania Times",
+      "description": "Multiple Cybersecurity incidents hit major organizations around the world at the start of 2027 The Tanzania Times",
       "publisher": "The Tanzania Times",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -108,7 +198,7 @@
       "date": "Fri, 01 Jan 2027 20:27:30 GMT",
       "description": "Chemist Warehouse security outage: cyberattack affects customers in Australia and New Zealand Beinsure",
       "publisher": "Beinsure",
-      "sourceFeed": "Global Cyber News",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -157,30 +247,12 @@
       "category": "security"
     },
     {
-      "title": "Protect your data if a company reports a cybersecurity incident - Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ0hWVWVMQnlTZFJ4TmpSakhSdkg1MU5Cek4tdjdHc3FIVFJNUnE1V2dULS0zdnphMEM1Z1h3aXh3UUVZaHNia01rOHRNbXllWWZCUW5SNll6QWVtaXpJNW9DSjc1ZzJ0U0YzT3FrZDBVYm9WcWlLaE4tQjZNNUgtbFFObmpMMmR0QlBNYWpTVzRfM2E1N3JUcFY4V1VRNjE3ZUdmLU5n?oc=5",
-      "date": "Fri, 01 Jan 2027 17:33:18 GMT",
-      "description": "Protect your data if a company reports a cybersecurity incident Yahoo Tech",
-      "publisher": "Yahoo Tech",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Zoho Breach Began With 2 Phished Staff, Nothing 4c $250 - shattered.io",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkI1MWRWbnhjQWR3cTNyNUUxWmF2dFhENklWbE5ybzBVbXk0R01nM0dTWHBlNTlOTktSWWtkZndCakppc1o5WDRycFQwSWJwSFhwWms0T09sYnlQU2hGNFJSVEJTQkZMWENjczltWkhMMGFmLTBHd3NDSkswaTZHaDB0dzVjU2RJMDNzbGhoaE8xdkswSVJqNQ?oc=5",
       "date": "Fri, 01 Jan 2027 17:29:58 GMT",
       "description": "Zoho Breach Began With 2 Phished Staff, Nothing 4c $250 shattered.io",
       "publisher": "shattered.io",
       "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "PTSB becomes latest Irish company to be hit by cyberattack - Business Post",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWk0yclFDZ3JJa0pqeldJR3lHWloxRk5YQzE2M054d2ZMZ2VieFNGeFFOdHk1Z0pjT2VHMDUyaHBrbmp2bUk3bzBnc3k2QXk5bXdaSkJXU3pMQzFGd3lacVlJcWNOcHZjUU1qMDluZ1V2Y3ZpV3dZTXpQdUVjSm9RVEE3ODlFd0sxdm5CTFlrNUdLQ2hOQWlKbURVdw?oc=5",
-      "date": "Fri, 01 Jan 2027 17:05:37 GMT",
-      "description": "PTSB becomes latest Irish company to be hit by cyberattack Business Post",
-      "publisher": "Business Post",
-      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -211,15 +283,6 @@
       "category": "security"
     },
     {
-      "title": "TriHealth warns patients of data breach; unclear if personal information compromised - WLWT",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5",
-      "date": "Fri, 01 Jan 2027 15:48:00 GMT",
-      "description": "TriHealth warns patients of data breach; unclear if personal information compromised WLWT",
-      "publisher": "WLWT",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Coupler.io expands breach alerts after Salesforce suspends app access - Hacked.com",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GOWV4YzJEeDdyNHFWYXRYVDVmZ2hlc1lPcWQ2ZU11LVl0YW44aGcycWxvNWpwZUJmQ1UtaEpCNmxsbTNQODJRTHYyZU5mRVI3aWNvZWpzUTk3ZmZCLVg2VFRLNVVlRUVvaUVMNVpUQTNlUQ?oc=5",
       "date": "Fri, 01 Jan 2027 15:41:06 GMT",
@@ -238,10 +301,10 @@
       "category": "security"
     },
     {
-      "title": "Turkish scholarship breach affects applicants and their references - Hacked.com",
+      "title": "Turkish scholarship breach may affect 78,915 people, including applicants’ references - Hacked.com",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tTjQ5NXN6eEpSV2VMMDlmWTh0dE82VG9sdFFlaTJuSHNzUmNIR2w1MnBOZEprbGZmdTNsYkp6NDBFeW1LcHg5VldsblhwMHNYNi1wMU1QeGtBenNiVnlUN3hISmRfeDZ4S1JZcEtVdGpqMUdFRmN5a3hR?oc=5",
       "date": "Fri, 01 Jan 2027 15:41:04 GMT",
-      "description": "Turkish scholarship breach affects applicants and their references Hacked.com",
+      "description": "Turkish scholarship breach may affect 78,915 people, including applicants’ references Hacked.com",
       "publisher": "Hacked.com",
       "sourceFeed": "Global Cyber News",
       "category": "security"
@@ -292,12 +355,12 @@
       "category": "vulnerability"
     },
     {
-      "title": "When a Hospital Goes Dark, Where Does the Ambulance Go? - Cybersecurity Insiders",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBc3pBWk1QaUpBdG1PLUhybEU4aVdfeXlWbXR0R3dWYkdSUWFrUTc1ck5fNFVGM2pCa0dqYnJfcWREd2hnTkp0WjJZQVVPQ1hDZlFEU0RMalh4T2MwOEVub2lIaHJUV1pzYlZqeXhDUTZiSWtzQk1qNlI1QWhJOGtRcDh4cmdJbGQ5UVdfbmlKbmhXTzQ3Yg?oc=5",
-      "date": "Fri, 01 Jan 2027 12:53:45 GMT",
-      "description": "When a Hospital Goes Dark, Where Does the Ambulance Go? Cybersecurity Insiders",
-      "publisher": "Cybersecurity Insiders",
-      "sourceFeed": "Global Cyber News",
+      "title": "New iPhone Attack Warning—How Fast Can You ‘Update Now’ - Yahoo Tech",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRjlycndIMXB5TlExbElGWVdJZUFJSFRBaUE0X0lCak1jN01ZbC1oTzB4MmRSVUVtaGxnNmQyTXA2ZWtKd0MyRm84VTZwT0tpTkhubWw0b1RNOTVBZ1pVcXZGV3NXQ1BfZi1vQWhKZEdMcmxXcnhwLVBobnI2YVBJVFNxN2dJRmxzTFh6MWdKdFhTaUNYRXc?oc=5",
+      "date": "Fri, 01 Jan 2027 11:55:50 GMT",
+      "description": "New iPhone Attack Warning—How Fast Can You ‘Update Now’ Yahoo Tech",
+      "publisher": "Yahoo Tech",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -337,48 +400,12 @@
       "category": "vulnerability"
     },
     {
-      "title": "Cybersecurity News: GitHub workflow flaw, European banks shutdown, Zoho suffers breach - CISO Series",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSWNpbmlqY3pyR3E4emVYZ1JlZzcyMmxjblJ2dzhNYmI2TTVicnBtQjItX0F5ckZob2JCMHFzVzRkNmtWS3loRndWcHd4Rjd6MXJKN3NmUDdvUkpVZFVBb1FRdVozMmtrNWZudGUxR19sMFd0T3QybXpMTXc1YTkzZ2NmcWpsTE9WTjd6bzlaRTExbnlzN1VMZld1V01KS0lsTHBMR2lxa2lhcFE?oc=5",
-      "date": "Fri, 01 Jan 2027 11:00:00 GMT",
-      "description": "Cybersecurity News: GitHub workflow flaw, European banks shutdown, Zoho suffers breach CISO Series",
-      "publisher": "CISO Series",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
       "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "date": "Fri, 01 Jan 2027 16:02:44 +0530",
       "description": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
       "publisher": "The Hacker News",
       "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "What an OpenAI agent’s breach of an Australian Medicare portal means for banking security - Cybersecurity Insiders",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQnd3cldRQzM4a014QmMxbUdIc0dUUTE2VDNyOEZncVh2VVdDRmtTbHprLXlDWVp1d2VTdVBxRXNvU1pid3pSUzdjVEc2UmhDdkw5eVpBa3B2c0VtOWVZdGI1eF8xS0N5YUotMjVENTczRXU5eVo1X0M4MmpKYk95amtUbGZRWHFDTWJ3Tlo5U2x4THdlcmw2OC1XSGE1cXhpbWNzelZTbXhGQmlkU3dFZkRpb0pqUkkzc1M5bTAxWExNQnZNM0o4?oc=5",
-      "date": "Fri, 01 Jan 2027 10:05:56 GMT",
-      "description": "What an OpenAI agent’s breach of an Australian Medicare portal means for banking security Cybersecurity Insiders",
-      "publisher": "Cybersecurity Insiders",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "A New Year's privacy reset guide for 2027: reduce your risk of data breaches, shrink your digital footprint, and more - TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUFJlVE44eEJEN3FFOGVwRkFmNGh1bVVuNzJ6VzJjaWRSY0E4d2FCUS1zQjV4XzN2b000RmxTOW5UNHdXQlpGa0hiLVBCUlNOcEVpamNER2hxRHhSREFDeXduYUsxLXdHZlhGQUtSaUc2VjBLdUxYY1hGMEVmLVdWVkQxeGVVTXV2RFZFUm5qNDZ5Vkt4UUpULVlaeS1UMF9nUTlBenNLcVRFQURYblZ0dTVpcVdlSURaQWV1ejMwd3l1bFBJeTRlOTliOXg5d1AtNG1HaWRZQmhTaDA2TUxQeUl4ckhDSDZacGw5eHJIWlJySk9MMTk4UUNYWTRtZw?oc=5",
-      "date": "Fri, 01 Jan 2027 10:00:00 GMT",
-      "description": "A New Year's privacy reset guide for 2027: reduce your risk of data breaches, shrink your digital footprint, and more TechRadar",
-      "publisher": "TechRadar",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "New AI Tools Could Cut Bank Costs and Speed Up Security Fixes - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU3owMTJXcWpEUm5ILTdrN1YwM3hlZ2dpRmY1dFR6Y2N4UExzMktPVDVudTBIRVp1Z2tvblp4MUhnUEtPYVU3dlU4UmM3cGRBaDJHdFFRUl9DMVJUZm02RVJfeXk5M0FRS000WWc2bllJcXV2VUQ2M1RDZzNPbVZ3aUI3cy1va18tbW1CTmJJT2w1NFlTNjUyRUpSSDI0bi1yZ0JhSVE5MDE0N0RrcjR0RzF2ZnpyZTVNS3Y4?oc=5",
-      "date": "Fri, 01 Jan 2027 09:19:45 GMT",
-      "description": "New AI Tools Could Cut Bank Costs and Speed Up Security Fixes PYMNTS.com",
-      "publisher": "PYMNTS.com",
-      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -406,15 +433,6 @@
       "description": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
       "publisher": "The Hacker News",
       "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "Cyberattacks complicate Unemployment Claim Benefits Data in the United States - Cybersecurity Insiders",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVVItX3dEZVA5aFRFUG1XQzBCRVNwbTBJYzVUUlh3QWtJdDJUTVIyb2lwM2Vaa0NpcEhQYlpyNXhoX2tCVExPLWtIaVM1MmwwNFlyZEdXYnR1MDZ4cmNWVVdfaFlkOEZwUmJQdllrel9JT3ltcDc0ay1CcVNoR0ZNUUtWcU8xSXJGSUpKeXlsdVY2WW02bE1mRHdDVFBERzJ0NFR1d2JVY1BjNmZ0NC1sazBNaXBpNWl1?oc=5",
-      "date": "Fri, 01 Jan 2027 06:48:59 GMT",
-      "description": "Cyberattacks complicate Unemployment Claim Benefits Data in the United States Cybersecurity Insiders",
-      "publisher": "Cybersecurity Insiders",
-      "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
@@ -454,15 +472,6 @@
       "category": "security"
     },
     {
-      "title": "AI cyberattacks expose Dutch banks' vulnerability as ASN halts new account openings - ET CISO",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMl9naWtxWnBnR2FmdDdBZU5Yb0FhYy1qWG16dEdZM0Y4NW9RbWhDQ0s4YzlpVjhYNVViM1VnQ3d5R0ROZkFfX0dVV01qdXFvNVl3OVFtcDN0dU56TVUxcHkxTkVZNzBEc2k4bGhSU29OM0N4QV9oakdESVlTRXN6c1N2S1FZX3FLbUtVTXE4dmRuUVhQdE5aOUxvd2M0bWxaTDlMdFdrN0RKaGY2ZFNKNkpEcURnSDRpZGRKcldBNFpORUhEbVFYWHA2N3N2N3Vac3dzWHYzR3N4N2d5MGNwazlaVjhTTU9WdjdDMNIB8gFBVV95cUxOSmFZWURvLU5JMWI1N3JqSG4ySk9UN3FGeXhHdlRYNXFzbndWR1NPNElmRFFwTmN6MVoyemZMRUVIRWM3cGpXUGxScldydGd4XzQtYnBXcTdBVUNmTU9oS28wWnhqUGdnS3BMZC1sQWtONTJxVk9FaU9objBoR09SWkVtN2cyY2x5c3V2Nm1nQk1aVUZWWjRybUIyaDYxbEpkczkyM21VZHdXdW0tMnUtYjhiUW5QVExRbTA2d1lMR055NFdNSG5NUEVGZm84NHQzRTlXa3pYeHJVbmNfbG4tV21JTnRINTdVajBNczBNdmFidw?oc=5",
-      "date": "Fri, 01 Jan 2027 04:52:30 GMT",
-      "description": "AI cyberattacks expose Dutch banks' vulnerability as ASN halts new account openings ET CISO",
-      "publisher": "ET CISO",
-      "sourceFeed": "Google Cyber Security",
-      "category": "vulnerability"
-    },
-    {
       "title": "Cyber safety and security a priority for the new year amid growing attacks - Daily Herald",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUV3REpiQ2g3MVBDMTlCVk1vcGFreGZFNFMzb0hjN2xyMjFvRlk1QVFRN1NnNUpEd3ZlbVZrdEhQeXcyWEcwa01vLXVKNHowYVFyWEhod2Rsd19Yb1ZCcTVkZXNnVThuSm9feUZoQ0NUdUpSMGxidEFvQzJWOEotVWlYWnk1cmZmQnVSaGIxUy02T2Jmd1RJOWh2ZXo2Tnl2M3hKUGxkcXpUTXlxRF9Ba1pzclk?oc=5",
       "date": "Fri, 01 Jan 2027 04:23:58 GMT",
@@ -472,12 +481,21 @@
       "category": "security"
     },
     {
+      "title": "TriHealth warns patients of data breach; unclear if personal information compromised - WLWT",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5",
+      "date": "Fri, 01 Jan 2027 04:22:25 GMT",
+      "description": "TriHealth warns patients of data breach; unclear if personal information compromised WLWT",
+      "publisher": "WLWT",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
       "title": "Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle - ABC News & Headlines – Australian Broadcasting Corporation",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQajkwYm9sQVRJd1dkWlZ4MUpoUFRQNFR6WDhQZ2F6R1VYUHN0cmdXSnpDQWJjSHBSNkNmQzhKNXZlREZ1NkZvNzByd3JWdVZEQmZCWVk3OEdDdm5lWmVHLXRfMk5HWkdlOHdURHcyY00yMG56MzAzU2JRWDhLcjFHR0xTYzBvc1lBcVRHUnlTTjRmZ2RuMWZoalN5eUFGa0E?oc=5",
       "date": "Fri, 01 Jan 2027 04:01:08 GMT",
       "description": "Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle ABC News & Headlines – Australian Broadcasting Corporation",
       "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "sourceFeed": "Global Cyber News",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -523,24 +541,6 @@
       "description": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
       "publisher": "The Hacker News",
       "sourceFeed": "The Hacker News",
-      "category": "security"
-    },
-    {
-      "title": "Cybersecurity expert shares best ways to protect data following BS&W data breach - kcentv.com",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZElGaldSQlVrR1F5Q2piUDVJaWEyVUVvaS1Mb1pqc201UmpzNGlwYUhGMHBPR3lHaEt3cUhZbkxlUm1KaUNSbUN5Q18wdGdGakttVDRFbU9XRnEyQk5DUTR0MnlhekJyNVRQTGs0dWxpR3M4MGVhdTVuVkF2bEVrZW5vQ1BFdUhUdzZLSFJwUTBfblVWaVhkazdBVVQ1RmI2bFZUWVpZX1pCMzQ5VWhkR1h0T0cwX1dFMC1hVzh2OVFIZUJKeGgtWG8xMjIxSlJMX2tESGN1U1ZwamUzZFZoQ1pCY2FJQ0FHZWdzRm40LXFrLVl4QjRmWE5n?oc=5",
-      "date": "Fri, 01 Jan 2027 00:34:32 GMT",
-      "description": "Cybersecurity expert shares best ways to protect data following BS&W data breach kcentv.com",
-      "publisher": "kcentv.com",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Why the cyberattack on Maybank Singapore has security experts worried - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTzhHUDI3MldycHlRckR1dEFKNDkyVFFJaWVYa0VyS2d6X21qekRVdGNObEVwYzNMOEtXWk5tU1dzd2N2TjBBUDU3Ni1DcDRDeTY2WFYwTTRUcnpnMGFESDF4S0NLUU5SMXVmZk1NVDE5QW1jZXRKREd2b2phRGxmSXk2eVhNdDI4ZHhQUnJhMVdlX2NQdVJjd1VJWUJqclptMTVORDNZUDZIT0NZUHppQnhzenQ3R2ZCa0FPZDB0aE1YeWpXZk9TUVdqZ3dpMGxZ0gHQAUFVX3lxTE1kV0tCaGNlQTl1a3R2MHRsLVdWb2ItNlFfZ0xVa2lDbjR5cjFfV1E0N2p2R1RRR0s1U1JFQXpMUG4yZ2JPSEEwN19oREMwSkdzeDlXT2ZqYWN1TXVmZkIzcE1jaXpMN2dlWHY0WHFBRlo1ak1hOEUzU2F6X0VMY0FEcE5WT1lkZTNOZDRucEtXb0dMTUpUZjgzeGQ3a2g5LU9ibXRiUU1YSE50WkZ2TE0wVzhaZVBqbTRIb0tiT1p4SFNzZXBQQ1d6dHNZS2NNSFM?oc=5",
-      "date": "Fri, 01 Jan 2027 00:00:16 GMT",
-      "description": "Why the cyberattack on Maybank Singapore has security experts worried South China Morning Post",
-      "publisher": "South China Morning Post",
-      "sourceFeed": "Global Cyber News",
       "category": "security"
     }
   ],
