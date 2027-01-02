@@ -1,8 +1,80 @@
 {
   "academy": "IMRAN CYBER ACADEMY",
-  "updated": "2027-01-01T22:52:02.835366+00:00",
+  "updated": "2027-01-02T03:21:27.031571+00:00",
   "total": 60,
   "news": [
+    {
+      "title": "Virginia Cyber Emergency: 3,000% Spike in IR Calls - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUS1saV84dFpXT3JwTHZwdlFKS0ZyWEFzLS1rR3NyWW9DczJGZXpKT3BCWVA1TWktQVQ0RmE3Vnc0SGZqT25reXFubUt4STVkR2NQZHhjS013TU1zMmF3SWEwT2lHSk04dzd0RGtnekh5ODhQclpNNmZDUDFFWGJ6NlJFdmdkSXNLbmc2Q3FXU2xURERlVmIyWWE0c3BrQmdZ?oc=5",
+      "date": "Sat, 02 Jan 2027 03:00:58 GMT",
+      "description": "Virginia Cyber Emergency: 3,000% Spike in IR Calls shattered.io",
+      "publisher": "shattered.io",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "date": "Sat, 02 Jan 2027 07:22:58 +0530",
+      "description": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "publisher": "The Hacker News",
+      "sourceFeed": "The Hacker News",
+      "category": "vulnerability"
+    },
+    {
+      "title": "Trust at Machine Speed: Four Cybersecurity Trends That Will Shape Telecom in 2027 - The Fast Mode",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPY1Z4R0puV0lSa0VQZm1NQ3BWTXducExISURRUm9IQVlrYUdSaHk4ZU8yQlFEUThXcXgtWWJTanJ1Mko0dzFZeHAtdl95N0RpRzhEVjhqeVpVVGlqaWVVbmlxem55OERxSVdsdS04TGRpSUxCSlV3YUplbkNYaUVBak93blkydXBBYlRnclZRVEZOWnF2WEFubDE3SHplYzQ2VnBfZkVNT2ZjajNiMWJqcTBmb0RnNGZQM3JRU19MWDIxQmVJTUtWMQ?oc=5",
+      "date": "Sat, 02 Jan 2027 01:31:07 GMT",
+      "description": "Trust at Machine Speed: Four Cybersecurity Trends That Will Shape Telecom in 2027 The Fast Mode",
+      "publisher": "The Fast Mode",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Data Breaches Mount over Christmas and New Year Period - Mirage News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGhHZjFSTDBVTnRBdGlETVhVN3RmZXd4M2tRMm1SZzk2VU9vNGl2V2h3LTVqTlBiX1NMVW5mTkFxOHFIX2k5Nm1rX3pYbW1QTkhTMGlKbGVkbFVWQ1BvZENlTDhZbEZSQUVCVUNWdHpJR3o3Z1ZmZ0dBN095QWM1NlU3V1ZTd29JN2JV?oc=5",
+      "date": "Sat, 02 Jan 2027 01:15:00 GMT",
+      "description": "Data Breaches Mount over Christmas and New Year Period Mirage News",
+      "publisher": "Mirage News",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Pennsylvania Small Business Cybersecurity Costs and Breach Reporting - finchannel",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYU5SSTJodFlPVkRTQTEwRzI3bGRnY0tWYjBGc3EzSUlnMWpuMmJvNkNSVHdwYmlMYnNmVFRickRFTVhtbi01WWtVNWlyT05nLUNuaWZNeTBsd1dhQ2cybS1JeEFXZUFNN3YyTlhBZEZOeTAxWllKdmFqRzlWYmhWTy1LRDVNVk1WOFNMLWhyc0FoZm93Qm9jb2s2RzdoWEhTeGxhejUydnZDeEpxbUJjclpOWXZLbV9zZVBlMVpUYXFFdw?oc=5",
+      "date": "Sat, 02 Jan 2027 00:11:04 GMT",
+      "description": "Pennsylvania Small Business Cybersecurity Costs and Breach Reporting finchannel",
+      "publisher": "finchannel",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Cybersecurity experts weigh in after TriHealth warns patients of recent data breach - WLWT",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWNuRWJHYTFROTR2ODI3MkRTYUZDaktWblFnTDdiem81cThqM0JRN3V6Z0ItdGRnZ05YZDVDNlI3dUY5bUtxeFc0dG1VR3RXUUpWUGhWWXRiX0RFXzVNckZRWTVtLVE0azJfRldybnpxYWF0b2NJTi1FZjlKZWhTRUZoejF2MmJ1MXJ0cVdwanJCemI4YmQtT1o3YXNUYlFFTFFFeVdQTi0?oc=5",
+      "date": "Fri, 01 Jan 2027 23:34:11 GMT",
+      "description": "Cybersecurity experts weigh in after TriHealth warns patients of recent data breach WLWT",
+      "publisher": "WLWT",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Update after Aussie pharmacy giant hacked - News24",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPejRsYUpRV3VGb0VXcTBwM3VkM0dNUjFockY2SUUwNmdiSC1DelpMNXRZLTBkT3BhTG1La1ZwczBOQnpEVVVFUDltWlpxY3Z0b3pqS0xadElrMUNwYmZHbW1wcnRVN3Rmc1BMRzROeW1xdjhoZXR0Umd3T1pPei1Ea0kyYmZvQndLNjFVU3hxNThidkdtczNBdkxleFkzODdHRWFuVlBtejJ3TjlrWVlDN3pMVEZla3FwSE0yX2ZSQ21iTUhRb3AtRGE1U210SGtZZEcwc3E1bzF6MFZuYkh4R0UwLWF6bVFoLUJOVTJ1c1JfX2N4MkM2VmJB0gH_AUFVX3lxTE5EYWtrcEVRT004SUlqN1cxWkRjMGZKVjdCWTBpUnp1Q3U5SGx0WG9FQWdIel9tZ0JCOVQzTndnUHRod3ZjaTlCSXJhNEFDbGFHWGo5OXVEZmtMMi1rRUgwdWo1NXlfbXlZcTV5S2VFME1UejlaY1FrSGhYa0hHcDN4WU45ekc2ZXhUMTZEaGQyVnFRRWxtdEs0bjh2WDhqVmNpUFhPaUM4QVhMT2VBWXZyVUhYcXhpUnVwa0pyLU5wUXJ4RDVIZXpmYjk3ZVdrUjZyZWEteWRxVmQybkxadjVObVlvMURIWWUwSkdUSlhyMkNHa2FlVmwtR3R5VUVoOA?oc=5",
+      "date": "Fri, 01 Jan 2027 23:18:49 GMT",
+      "description": "Update after Aussie pharmacy giant hacked News24",
+      "publisher": "News24",
+      "sourceFeed": "Google Cyber Security",
+      "category": "security"
+    },
+    {
+      "title": "Texas megachurch 'not aware' of data breach affecting members after church software incident - Christian Post",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzNkb3ROSFJTQUt4WjJSUVVvbWF0N0JZLXZsTzhMTi1lU2Y1ODI0aHFobDRMSmk1dkhiZ0YwQldEWmltYTVVaml5bTZ2bURTM3BYdHNKZndoaTgzRDZaYlFhZVlzbDNaVDJtU1AtYlpITE1RREkzdWdhSlFIQjgwN3BMVFFUcllRQnJKdFRxY0xiaHVDNmVOeWNWUmFBWEo5MVE?oc=5",
+      "date": "Fri, 01 Jan 2027 22:53:59 GMT",
+      "description": "Texas megachurch 'not aware' of data breach affecting members after church software incident Christian Post",
+      "publisher": "Christian Post",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
     {
       "title": "Plaud confirms a data breach that exposed its users’ private recordings, transcripts, and AI summaries - Digital Trends",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlFPZmtLWUs1eG1RUVpYNnNWZzlHcmNKcHpNb3dIbXpMbGNxMEtVRlZTWDNYTWJUSjJqdzdPeWxnQm5uc1lQaElLcXh4b2lwTmVVRXVDbU10M2g5UUp2eW12VjVpbHktNVV3enVISnZhbDVGdmZQdmV4aWtwU2R5cjFjbw?oc=5",
@@ -76,12 +148,12 @@
       "category": "security"
     },
     {
-      "title": "Boynton Beach rules out cybersecurity breach following New Year's Eve outage - WPEC",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOYXV4SUdjeXJvRzNKOVJ1dDNZY01Nb09VRnBaTWRhNGdhQW1aOGNYVWgxUXRBUURNNlFZYnp2NURtWWh3V3RUS1ZyRTV0MkEzRDJNU1R0cFdobmVkTEVPbUNjeS1YYjFCWjRwcnp1d3dGQjZQbkdCanhVV3JFNFNlM3Rhdy1haGJjNTlSNzFYMkdkQWdhaVp0QzZMVUwzSTB3WERnSlNON19Lei1idUN4b1JGbXpSaV94TGQ4bkppdDNOaGFDejl1dDBqLVdZbVNjYnVoc2FuNjFlSGhRRGp2RmY3cTRBTGsyWUhoTVo3ZnhpdGJFQUxfeVFNczdvVFo2TlROUVZwSmZpOENaaHZnV2k4Zkw3OVZyUHp4Ynp4Q0tpSUFxWnF3Wkx5Xzk?oc=5",
-      "date": "Fri, 01 Jan 2027 18:09:34 GMT",
-      "description": "Boynton Beach rules out cybersecurity breach following New Year's Eve outage WPEC",
-      "publisher": "WPEC",
-      "sourceFeed": "Global Cyber News",
+      "title": "Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSlVGWXNVYjRJTUVtVWVJeGlsWG5vWUhyQnRSY05QRTVTbGtzeHpDNmswUkcxdXdWSm9JakZhVzlTMFFhbjh6bFFRUV9vMkRPeUMzdDNOT012TXFsVzNrZXU2N0ZPMDZBQ3Y2ZmlDeHJmY29zaE5lYmVpbVFNSEVLanNLcUpKWEc3N25neGF2UEh0LTJXWEFqSXBOVzNvaXlRc1djU1dYaUI5aUhiUDFNeGwzbmk?oc=5",
+      "date": "Fri, 01 Jan 2027 18:09:28 GMT",
+      "description": "Virginia Becomes the Latest State to Declare a State of Emergency Over Cyberattacks Gizmodo",
+      "publisher": "Gizmodo",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -121,11 +193,29 @@
       "category": "security"
     },
     {
+      "title": "Kela data breach compromises information of 8,000 employees - Helsinki Times",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY0NfeFo4eFlVdHpFYVZLNlZxVGRwRW1IUmlnWS1GTWVlZHZjR2dQZ3k1TFRPbDE4eE5rR0IwZEFFUDVWQUJVWVRmQ2pucDhpaU5YeXdFOWJLU0lHWHF0eGQ0bF9VcHNBLTFKb0VVTTJLVE9Ma3dTSGFOc3hvaFd1V3pVTkQwUkt2WVV6TUVPbEtiTWtWT0xuSXNpTDNncjc2cDM4MWEwRkVVcnUwMmJzeEhqWkY5a05qMDU4QTI4bXlEWFZma1A0bzN3?oc=5",
+      "date": "Fri, 01 Jan 2027 16:23:42 GMT",
+      "description": "Kela data breach compromises information of 8,000 employees Helsinki Times",
+      "publisher": "Helsinki Times",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
       "title": "Plaud says data breach compromised user recordings and AI transcripts - 9to5Google",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFNVZHhtWmkwOE5CSDVPaEVtem8xdXYtaTItSlFtcHRDZktoMi0yT1BBWjE2SUI3YnBUU3R1c3NON0hHdW4wVFRQRGxHOFlxUWY5dk56NkFkeTVMdkVFeXFka0tteUlHaHhVZHA5akwtOWNCcGp0QVl1U19YVDZmWnltZ1VzZ0dVMEVTSGRlNGVTeEpVN29jbHVqY3NsNEYzelJ4dzVOcw?oc=5",
       "date": "Fri, 01 Jan 2027 16:18:00 GMT",
       "description": "Plaud says data breach compromised user recordings and AI transcripts 9to5Google",
       "publisher": "9to5Google",
+      "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "TriHealth warns patients of data breach; unclear if personal information compromised - WLWT",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5",
+      "date": "Fri, 01 Jan 2027 15:48:00 GMT",
+      "description": "TriHealth warns patients of data breach; unclear if personal information compromised WLWT",
+      "publisher": "WLWT",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     },
@@ -166,15 +256,6 @@
       "category": "security"
     },
     {
-      "title": "What 3,728 AI-Built Apps Look Like From the Outside - Cybersecurity Insiders",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnpwTTc5akJ2UDBOaXJ4NG5PMTNTTTlhcHFqWDJxamNEbGZXWDlnWFBCRktITlBLSjlLTmNDRVUtMERkRnJ6YUdlVmpmTXZPVzZiNFJpV0JpV1BILVR2RjROYjFFblJDendPNmxxNmlncnZwOU1QbmpwQjh1QjE1Mm9PRnBMYmJVTXBtbTlWUkpCa3Ut?oc=5",
-      "date": "Fri, 01 Jan 2027 14:50:01 GMT",
-      "description": "What 3,728 AI-Built Apps Look Like From the Outside Cybersecurity Insiders",
-      "publisher": "Cybersecurity Insiders",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "PowerSchool to pay $1.2 million after data breach exposed 1.48 million New Yorkers - WGRZ",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY2YxQlA4U015M3FDWXFiNWw4WUkzaGltZl9yX2l5MzdJLVd5Y1hyRnBPQVdvWnJ2QzJfaXNjZXBveHRnQ29ITlEzN2p6ZGYtR014aThmTDVKQ3duVXdNVGFaMzVjNElvODNDZEdBYU9ZV2I3ekUwcDFhR0ctei1Fc0MxUHpZdkM0eXE1dDdmU1pLREdlZEx1WDExQTd1Uy1qRXlTaEotVHN2eG9aLXNRVjlZZXhhbVE3Yzh4ZDJIVTBYLV9sUU5WU2pEQWNnRnMtMjJ6UE5Gel92cHA2QnVhQ0Y1alBCRng2?oc=5",
       "date": "Fri, 01 Jan 2027 14:05:00 GMT",
@@ -211,15 +292,6 @@
       "category": "vulnerability"
     },
     {
-      "title": "Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials - GBHackers News",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QZmJIdG9PNlZ4Y3d0Z2o4b3hVUG0xOWF0S1NEZnFSa0VwQTNQZzc1aWFnU0R2TkxxRW5uSUJoZXZZNklEX1lMckJ0d0pRQ09KY0I00gFYQVVfeXFMTTlyMHFRa3NueDEtOGdtNFBUZTlZNXZBTjQ2eFlEWEZQaHN3VjFhbldaNmRIQ3lnZ2stNGJiclJCYWdFQzZxdldscHotUWlaeVZLMWxINUhRcg?oc=5",
-      "date": "Fri, 01 Jan 2027 13:02:21 GMT",
-      "description": "Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials GBHackers News",
-      "publisher": "GBHackers News",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "When a Hospital Goes Dark, Where Does the Ambulance Go? - Cybersecurity Insiders",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPclZBc3pBWk1QaUpBdG1PLUhybEU4aVdfeXlWbXR0R3dWYkdSUWFrUTc1ck5fNFVGM2pCa0dqYnJfcWREd2hnTkp0WjJZQVVPQ1hDZlFEU0RMalh4T2MwOEVub2lIaHJUV1pzYlZqeXhDUTZiSWtzQk1qNlI1QWhJOGtRcDh4cmdJbGQ5UVdfbmlKbmhXTzQ3Yg?oc=5",
       "date": "Fri, 01 Jan 2027 12:53:45 GMT",
@@ -229,19 +301,19 @@
       "category": "security"
     },
     {
-      "title": "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iYlE4SGhkc0F6MXljVGlwbXg2RFNsbkF5d3pVTzVvM0RGUlpMRUZsNnJITGZmRFFQM2ZkNEQ5ZktzeEd2a3ZfcWtTQjl3bmV4RjJDTnFvV3Q5d3R1WXVsZkEyeUx0azdNUG0wbU1VYmFILXA2bDZqLUVVdTNrd1HSAYQBQVVfeXFMUDRWR3JTRDNLS3VDUERVbmU4YnNZNGdGMmxjTFdiUklzMUlEWVlPQVBBMEhKNlhUZWFreUQwTUFWNTcxdXhhc3ZCeUtObk1wRXdHLTBRLXRlU2FBVGNaVFhYM2toUWF4QVRMaVYxQ29oT2o3V3VET09udlljeGtab1Y2cFJM?oc=5",
+      "title": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMd1I5ZGNRamoyUlRHMkZjNGxMOFQ1dUZXWGdrbVV3UzZ5ek4tdzFsOUFTSGUxS1QxeUdKa1BYakEzc05MVlZ4bVlDdWQyUEVGc09qQmpzeGRNd1pPdmgwZmQwcm5JUGY1OG1nY3BWTy12UdIBd0FVX3lxTFBLTmxmVHhNLVJIVTNubkk1Q1ptSURHU0x1X3RuTjdQcml1dFJhbFp2OFJtZWhFZGZBQ1gyb25uLUtjZXM1b0Z4NFc1YUJtQnpVT1pOWnZIOGx4c0liZkRxMzJTX2t6d3MtcXNFY3B3T0xZS1lHOXJF?oc=5",
       "date": "Fri, 01 Jan 2027 11:48:35 GMT",
-      "description": "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes CyberSecurityNews",
+      "description": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years CyberSecurityNews",
       "publisher": "CyberSecurityNews",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
-      "title": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMd1I5ZGNRamoyUlRHMkZjNGxMOFQ1dUZXWGdrbVV3UzZ5ek4tdzFsOUFTSGUxS1QxeUdKa1BYakEzc05MVlZ4bVlDdWQyUEVGc09qQmpzeGRNd1pPdmgwZmQwcm5JUGY1OG1nY3BWTy12UdIBd0FVX3lxTFBLTmxmVHhNLVJIVTNubkk1Q1ptSURHU0x1X3RuTjdQcml1dFJhbFp2OFJtZWhFZGZBQ1gyb25uLUtjZXM1b0Z4NFc1YUJtQnpVT1pOWnZIOGx4c0liZkRxMzJTX2t6d3MtcXNFY3B3T0xZS1lHOXJF?oc=5",
+      "title": "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes - CyberSecurityNews",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iYlE4SGhkc0F6MXljVGlwbXg2RFNsbkF5d3pVTzVvM0RGUlpMRUZsNnJITGZmRFFQM2ZkNEQ5ZktzeEd2a3ZfcWtTQjl3bmV4RjJDTnFvV3Q5d3R1WXVsZkEyeUx0azdNUG0wbU1VYmFILXA2bDZqLUVVdTNrd1HSAYQBQVVfeXFMUDRWR3JTRDNLS3VDUERVbmU4YnNZNGdGMmxjTFdiUklzMUlEWVlPQVBBMEhKNlhUZWFreUQwTUFWNTcxdXhhc3ZCeUtObk1wRXdHLTBRLXRlU2FBVGNaVFhYM2toUWF4QVRMaVYxQ29oT2o3V3VET09udlljeGtab1Y2cFJM?oc=5",
       "date": "Fri, 01 Jan 2027 11:48:35 GMT",
-      "description": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years CyberSecurityNews",
+      "description": "ProjectDiscovery Red Team Test Exposes CI/CD Secrets and Ships Signed Nuclei Probes CyberSecurityNews",
       "publisher": "CyberSecurityNews",
       "sourceFeed": "Google Cyber Security",
       "category": "security"
@@ -292,15 +364,6 @@
       "category": "security"
     },
     {
-      "title": "Texas megachurch 'not aware' of data breach affecting members after church software incident - Christian Post",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzNkb3ROSFJTQUt4WjJSUVVvbWF0N0JZLXZsTzhMTi1lU2Y1ODI0aHFobDRMSmk1dkhiZ0YwQldEWmltYTVVaml5bTZ2bURTM3BYdHNKZndoaTgzRDZaYlFhZVlzbDNaVDJtU1AtYlpITE1RREkzdWdhSlFIQjgwN3BMVFFUcllRQnJKdFRxY0xiaHVDNmVOeWNWUmFBWEo5MVE?oc=5",
-      "date": "Fri, 01 Jan 2027 10:04:10 GMT",
-      "description": "Texas megachurch 'not aware' of data breach affecting members after church software incident Christian Post",
-      "publisher": "Christian Post",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "A New Year's privacy reset guide for 2027: reduce your risk of data breaches, shrink your digital footprint, and more - TechRadar",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUFJlVE44eEJEN3FFOGVwRkFmNGh1bVVuNzJ6VzJjaWRSY0E4d2FCUS1zQjV4XzN2b000RmxTOW5UNHdXQlpGa0hiLVBCUlNOcEVpamNER2hxRHhSREFDeXduYUsxLXdHZlhGQUtSaUc2VjBLdUxYY1hGMEVmLVdWVkQxeGVVTXV2RFZFUm5qNDZ5Vkt4UUpULVlaeS1UMF9nUTlBenNLcVRFQURYblZ0dTVpcVdlSURaQWV1ejMwd3l1bFBJeTRlOTliOXg5d1AtNG1HaWRZQmhTaDA2TUxQeUl4ckhDSDZacGw5eHJIWlJySk9MMTk4UUNYWTRtZw?oc=5",
       "date": "Fri, 01 Jan 2027 10:00:00 GMT",
@@ -328,15 +391,6 @@
       "category": "security"
     },
     {
-      "title": "Cyberattack latest: Chemist Warehouse shuts website, confirms sensitive customer data stolen in latest cyberbreach - 7NEWS",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNc3JMM2paNzBwcEd6cWZJQzlJOHkyWGh4bkJBY3A4UzNaYjFPS0g5Y25PbzZxcHFDczBEYW5wbktTUndKQzVaMjd4ZmxIM083UVNidm9YN3lFVHpEODVGTGZIVVdKbWRpc2hrQ0ItWW1WbWVyV2kzcGd1dF9CX1dtVnI5M0Y3am15WGQ4eWp3ZHhGMkZhSzBtVnRmcVpVV2poVFhkOVZtQ2xKMHUxZUR1eVhsdU9wT2F6UGFTSDdFcEZROWJzX2pyVDFOZzQ3NW9kODVTbW5MRDBvVkp0NkwtQS1Lc3V5UVpJQnlmbk5lcFlEMzhkcXUtNWJlc9IBgAJBVV95cUxORDZvWGFpTXhvbl8tNjR3Y19LMENNUTF0SDI2VTl3SUEwYkctUFhwMXBqU2FGTlItalFFMFZtVVRfb0phNG1NNC1GV0k3WWw2UXhCOFhjWVlzejdHUXBKaHh5dTdMVGdSUW1UakdGdUVhV0JxRHM1SS01NEd4ai1vWUQ0Y0tCRTdTWVN1ZUxuM3NuZEk5NWFpbXcwSm80Z3NBSWNlcENyOHBEYXhubXd4bC1NLXpJZE5MZDJFX2I1cmd1WmVSSzZmbkVic205T1ZmZWpDakV2UllQX2EwS3ZibWRfRGRwWmdYRWJLV3d1Z1o3aHFjYWpncUJ2QnBWUUZ4?oc=5",
-      "date": "Fri, 01 Jan 2027 07:38:00 GMT",
-      "description": "Cyberattack latest: Chemist Warehouse shuts website, confirms sensitive customer data stolen in latest cyberbreach 7NEWS",
-      "publisher": "7NEWS",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "date": "Fri, 01 Jan 2027 12:32:29 +0530",
@@ -344,15 +398,6 @@
       "publisher": "The Hacker News",
       "sourceFeed": "The Hacker News",
       "category": "vulnerability"
-    },
-    {
-      "title": "Your Sensitive Data Is Already in AI; Your DLP May Not Know It - Cybersecurity Insiders",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTE5oemFoTWhhMDJ5cDVYS2N1d2hJaVRQQlR1cll6WGs0U1pENHdhRU1ZY2gzeXFCdndPa2hLLXVGMTJZclh3YTVQb1ZxQ01pWEc1bDlua2JqVll4ZHRqeC1CSXlhbWlmc3ptaWNRcHlpUHVUQzJYS2ZwanNDalFva05PaUV5bFgxQ1ROcWFlWk1xSnJBbXlMSklBemVBTzlNQjZ3?oc=5",
-      "date": "Fri, 01 Jan 2027 06:56:17 GMT",
-      "description": "Your Sensitive Data Is Already in AI; Your DLP May Not Know It Cybersecurity Insiders",
-      "publisher": "Cybersecurity Insiders",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
     },
     {
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
@@ -418,30 +463,12 @@
       "category": "vulnerability"
     },
     {
-      "title": "Chemist Warehouse confirms 4300 customers impacted by breach - SMH.com.au",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRE1jeVpmLUpPYTZfYjVTWTB3MmhSS1NpaFVVMmNpakw3a0NEUGNuZ3k1R2NxUXp0MXpmOUkxRkg2aWlrdkJWSVdlR0I0QzlGa1BPbG15V2tpWFFVbkNzQVVzTmpOalRqazR3OGdWUXJibDl1aVpxM3VTdkxvd1Y0dk5OSV83aDJMMlEzckF3dXlVRUF6eHM3NzVqOG9GOFc4dlFXcnZVMUhWMlNWMzdLMEZnRXlUZ0dOdC1za2xnZHE?oc=5",
-      "date": "Fri, 01 Jan 2027 04:41:39 GMT",
-      "description": "Chemist Warehouse confirms 4300 customers impacted by breach SMH.com.au",
-      "publisher": "SMH.com.au",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
       "title": "Cyber safety and security a priority for the new year amid growing attacks - Daily Herald",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUV3REpiQ2g3MVBDMTlCVk1vcGFreGZFNFMzb0hjN2xyMjFvRlk1QVFRN1NnNUpEd3ZlbVZrdEhQeXcyWEcwa01vLXVKNHowYVFyWEhod2Rsd19Yb1ZCcTVkZXNnVThuSm9feUZoQ0NUdUpSMGxidEFvQzJWOEotVWlYWnk1cmZmQnVSaGIxUy02T2Jmd1RJOWh2ZXo2Tnl2M3hKUGxkcXpUTXlxRF9Ba1pzclk?oc=5",
       "date": "Fri, 01 Jan 2027 04:23:58 GMT",
       "description": "Cyber safety and security a priority for the new year amid growing attacks Daily Herald",
       "publisher": "Daily Herald",
       "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "TriHealth warns patients of data breach; unclear if personal information compromised - WLWT",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5",
-      "date": "Fri, 01 Jan 2027 04:22:25 GMT",
-      "description": "TriHealth warns patients of data breach; unclear if personal information compromised WLWT",
-      "publisher": "WLWT",
-      "sourceFeed": "Global Cyber News",
       "category": "security"
     },
     {
@@ -454,21 +481,21 @@
       "category": "security"
     },
     {
-      "title": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach - CyberSecurityNews",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lZVItbWpHMVpBbDJJbnBPdWZVSUVXSGRGOXU5Z0FkbmRxOHR1X2FzalNycEpISTNsMVV2QXlaVDB4WktVcGlDdDVDWTNTd3IyMDdNNnVsWXQ0b19wb3kyblpfVTBuYWgtVGJLNnFZMXRjME5SUG50enpmNNIBgAFBVV95cUxNeHVicURiYVkwSnBqWDl3MGozU3AzczVMd3NNb0VpWkFkSnc5NUxiWkprNWJobkdnZ2RUMEtLSlRFbTdWVXJjQ1V6eGR4cURRTGFZSTdwRmNCcnp0RUplYUgxZWI2NE12akstTklOVmlWYTFmTWZaNkpBWjRrckk5Sw?oc=5",
-      "date": "Fri, 01 Jan 2027 03:58:35 GMT",
-      "description": "France Shuts Down Passport, ID and Tax Websites Amid Cyberattacks and Data Breach CyberSecurityNews",
-      "publisher": "CyberSecurityNews",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
       "title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations - CyberSecurityNews",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04N3hrTGoxb2VYZ0t0RFhDS2QweWNvamlmWnJsUnNvdjNBU19hNWxHOVh1OEhxcUpmX2FRa1ZiWXFOVjFXQWpGVmNKMjlvNFJVODhYSEJtc3hjbFFzWlHSAWNBVV95cUxQYjNid1BNdUZSdENuYlB4SGQtUGxSXzlYRTM5WmtQMEJUQU9ScFpWNWppZVVMNUpxYmhubGxXcHp3RTJGbWExUWNKUFVZZXNZVmE2SVNWUlBnTWFpRi1SV1NHaUE?oc=5",
       "date": "Fri, 01 Jan 2027 03:36:57 GMT",
       "description": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations CyberSecurityNews",
       "publisher": "CyberSecurityNews",
       "sourceFeed": "Global Cyber News",
+      "category": "security"
+    },
+    {
+      "title": "Cyberattack latest: Chemist Warehouse shuts website, confirms sensitive customer data stolen in latest cyberbreach - 7NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNc3JMM2paNzBwcEd6cWZJQzlJOHkyWGh4bkJBY3A4UzNaYjFPS0g5Y25PbzZxcHFDczBEYW5wbktTUndKQzVaMjd4ZmxIM083UVNidm9YN3lFVHpEODVGTGZIVVdKbWRpc2hrQ0ItWW1WbWVyV2kzcGd1dF9CX1dtVnI5M0Y3am15WGQ4eWp3ZHhGMkZhSzBtVnRmcVpVV2poVFhkOVZtQ2xKMHUxZUR1eVhsdU9wT2F6UGFTSDdFcEZROWJzX2pyVDFOZzQ3NW9kODVTbW5MRDBvVkp0NkwtQS1Lc3V5UVpJQnlmbk5lcFlEMzhkcXUtNWJlc9IBgAJBVV95cUxORDZvWGFpTXhvbl8tNjR3Y19LMENNUTF0SDI2VTl3SUEwYkctUFhwMXBqU2FGTlItalFFMFZtVVRfb0phNG1NNC1GV0k3WWw2UXhCOFhjWVlzejdHUXBKaHh5dTdMVGdSUW1UakdGdUVhV0JxRHM1SS01NEd4ai1vWUQ0Y0tCRTdTWVN1ZUxuM3NuZEk5NWFpbXcwSm80Z3NBSWNlcENyOHBEYXhubXd4bC1NLXpJZE5MZDJFX2I1cmd1WmVSSzZmbkVic205T1ZmZWpDakV2UllQX2EwS3ZibWRfRGRwWmdYRWJLV3d1Z1o3aHFjYWpncUJ2QnBWUUZ4?oc=5",
+      "date": "Fri, 01 Jan 2027 03:00:00 GMT",
+      "description": "Cyberattack latest: Chemist Warehouse shuts website, confirms sensitive customer data stolen in latest cyberbreach 7NEWS",
+      "publisher": "7NEWS",
+      "sourceFeed": "Google Cyber Security",
       "category": "security"
     },
     {
@@ -508,38 +535,11 @@
       "category": "security"
     },
     {
-      "title": "NSA issues rare public warning on AI's threat to digital security - PBS",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmdNSTRmNG9VU1YyN0I3dUVZTUV6VHBYdlpLTzFDMVp2YnR2V1JDMWMwaURlTl9aOTlMaFV6X2k4QU83ZEt5LXd6ZHdaTnd5VEZSQUhXR01pbjdYbGJRZEhnY0pKSTk3bG1kcWVSaTVNc0FsdVRFQ3dOSmV3VG44cXdrSk9oZm1OVjRoblR1M2xPZUhKMWFIVjdOMkdfLWFsT1ZBQkNQNnY2eWFvVVE?oc=5",
-      "date": "Thu, 31 Dec 2026 23:55:39 GMT",
-      "description": "NSA issues rare public warning on AI's threat to digital security PBS",
-      "publisher": "PBS",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "TriHealth hit with cybersecurity breach, patient care and operations unaffected - FOX19 | Cincinnati",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRkNLSmRYeU9FNl8tM2FjUXBfT2wzX09yRVBMM3pFdEp3NEMtWFBlZkExeHRUa3FaTHV0ei1uV1ZwRUVYN0pDNWV5VGdMRVh0aTBXYnlCSktkM3ZoUGVUZXRUNk5SZ092WkRncnlQbWZaSFJNb2d1WTBVeURIMW5IQTJiS0xldk1DVFJ1X0ZiRFNreW5XelFnLWF4bXkzRUQybUt1bThXYWxwcTZ0?oc=5",
-      "date": "Thu, 31 Dec 2026 23:51:00 GMT",
-      "description": "TriHealth hit with cybersecurity breach, patient care and operations unaffected FOX19 | Cincinnati",
-      "publisher": "FOX19 | Cincinnati",
-      "sourceFeed": "Global Cyber News",
-      "category": "security"
-    },
-    {
-      "title": "Mycar latest to be hit by cyber attack, customer details compromised - WhichCar",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWZuQjdHNl9jR3A5MDMwZHpzMDV6UER3TXhVaE5WVl96eGZDelpaZURyRjlCb0lWYS1MekpGanBoR28xVHlmX3c5anNyOTlDRVVCUEZsSU5LZ01XMWtqRUhSN2w5Zjlvc2tTVXdXdTlEUEoyR0JPVmREblZXYURYdWV5MjRJRG1rNDdoVA?oc=5",
-      "date": "Thu, 31 Dec 2026 22:04:36 GMT",
-      "description": "Mycar latest to be hit by cyber attack, customer details compromised WhichCar",
-      "publisher": "WhichCar",
-      "sourceFeed": "Google Cyber Security",
-      "category": "security"
-    },
-    {
-      "title": "‼️ Zoho Confirms Data Breach After Hackers Compromise Employee Accounts In Social Engineering Attack - LinkedIn",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkczMHpQQUw2eDhKTEVDZHJ0Z3V3cTdBX3FGam50bjBsZG5fS0tGRi0waDVEd3ZJUUkwUFlodkJPOGhyZDJNdHlRNWN2QnVmSU1RTm8xMy1iOThmdGFlQ2lMTTdWalFiWm1LZVNRSlpRQnJoUXJQYTdCanRyRlJ4R1lpVHJPNEI5RmQzbkttbzA?oc=5",
-      "date": "Thu, 31 Dec 2026 22:00:06 GMT",
-      "description": "‼️ Zoho Confirms Data Breach After Hackers Compromise Employee Accounts In Social Engineering Attack LinkedIn",
-      "publisher": "LinkedIn",
+      "title": "Why the cyberattack on Maybank Singapore has security experts worried - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTzhHUDI3MldycHlRckR1dEFKNDkyVFFJaWVYa0VyS2d6X21qekRVdGNObEVwYzNMOEtXWk5tU1dzd2N2TjBBUDU3Ni1DcDRDeTY2WFYwTTRUcnpnMGFESDF4S0NLUU5SMXVmZk1NVDE5QW1jZXRKREd2b2phRGxmSXk2eVhNdDI4ZHhQUnJhMVdlX2NQdVJjd1VJWUJqclptMTVORDNZUDZIT0NZUHppQnhzenQ3R2ZCa0FPZDB0aE1YeWpXZk9TUVdqZ3dpMGxZ0gHQAUFVX3lxTE1kV0tCaGNlQTl1a3R2MHRsLVdWb2ItNlFfZ0xVa2lDbjR5cjFfV1E0N2p2R1RRR0s1U1JFQXpMUG4yZ2JPSEEwN19oREMwSkdzeDlXT2ZqYWN1TXVmZkIzcE1jaXpMN2dlWHY0WHFBRlo1ak1hOEUzU2F6X0VMY0FEcE5WT1lkZTNOZDRucEtXb0dMTUpUZjgzeGQ3a2g5LU9ibXRiUU1YSE50WkZ2TE0wVzhaZVBqbTRIb0tiT1p4SFNzZXBQQ1d6dHNZS2NNSFM?oc=5",
+      "date": "Fri, 01 Jan 2027 00:00:16 GMT",
+      "description": "Why the cyberattack on Maybank Singapore has security experts worried South China Morning Post",
+      "publisher": "South China Morning Post",
       "sourceFeed": "Global Cyber News",
       "category": "security"
     }
